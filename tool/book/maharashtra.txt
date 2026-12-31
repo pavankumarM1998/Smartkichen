@@ -1,0 +1,216 @@
+# misal_pav | Maharashtrian | bs | 2 20 35 5 | curry | A83A15
+T Misal pav | మిసల్ పావ్ | मिसल पाव | மிசல் பாவ் | ಮಿಸಳ್ ಪಾವ್
+= moth_bean 250 g; onion 3 pc; tomato 1 pc; coconut 0.3 pc; ginger 15 g; garlic 10 pc; chilli_powder 1 tbsp; coriander_powder 1.5 tbsp; garam_masala 1.5 tsp; turmeric 0.5 tsp; mustard 0.5 tsp; cumin 0.5 tsp; curry_leaf 10 pc; tamarind 10 g; jaggery 10 g; sev 100 g; lemon 1 pc; pav 8 pc; coriander 15 g; oil 6 tbsp; salt 1.75 tsp
+! Soak the moth beans overnight, drain and keep in a wet cloth for a day until they sprout. | మటకీ రాత్రంతా నానబెట్టి, తడి గుడ్డలో ఒక రోజు మొలకెత్తనివ్వండి. | मटकी रात भर भिगोएँ, निथारकर गीले कपड़े में एक दिन अंकुरित करें। | மொச்சைப் பயறை (மட்கி) இரவு ஊற வைத்து, ஈரத் துணியில் ஒரு நாள் முளை விட வைக்கவும். | ಮಡಕೆಕಾಳನ್ನು ರಾತ್ರಿ ನೆನೆಸಿ, ಒದ್ದೆ ಬಟ್ಟೆಯಲ್ಲಿ ಒಂದು ದಿನ ಮೊಳಕೆ ಬರಿಸಿ.
+pressure moth_bean,turmeric,salt ^3/2 @8m
+frygrind onion,tomato,ginger,garlic,coconut @9m
+temper oil > mustard,cumin,curry_leaf
+pastefry @4l
+spice chilli_powder,coriander_powder,garam_masala
+! Add four cups of hot water, the tamarind, jaggery and salt and boil hard until red oil floats. This is the kat. @9h | నాలుగు కప్పుల వేడి నీళ్ళు, చింతపండు, బెల్లం, ఉప్పు వేసి ఎర్ర నూనె తేలే వరకు మరిగించండి. ఇదే కట్. | चार कप गरम पानी, इमली, गुड़ और नमक डालकर लाल तेल ऊपर आने तक तेज़ उबालें। यही कट है। | நான்கு கப் சுடுநீர், புளி, வெல்லம், உப்பு சேர்த்துச் சிவந்த எண்ணெய் மிதக்கும் வரை கொதிக்க விடவும். இதுவே கட். | ನಾಲ್ಕು ಕಪ್ ಬಿಸಿನೀರು, ಹುಣಸೆ, ಬೆಲ್ಲ, ಉಪ್ಪು ಹಾಕಿ ಕೆಂಪು ಎಣ್ಣೆ ತೇಲುವವರೆಗೆ ಕುದಿಸಿ. ಇದೇ ಕಟ್.
+! In each bowl: sprouts, sev, raw onion and coriander leaves, then the boiling kat. Eat with pav and lemon juice. | ఒక్కో గిన్నెలో మొలకలు, సేవ్, పచ్చి ఉల్లి, కొత్తిమీర వేసి పైన మరిగే కట్ పోయండి. పావ్, నిమ్మరసంతో తినండి. | हर कटोरी में अंकुरित मटकी, सेव, कच्चा प्याज़, हरा धनिया और ऊपर उबलता कट डालें। पाव और नींबू के साथ खाएँ। | ஒவ்வொரு கிண்ணத்திலும் முளைப்பயறு, சேவ், வெங்காயம், கொத்தமல்லி போட்டு, மேலே கொதிக்கும் கட் ஊற்றவும். பாவ், எலுமிச்சையுடன் சாப்பிடவும். | ಪ್ರತಿ ಬಟ್ಟಲಲ್ಲಿ ಮೊಳಕೆಕಾಳು, ಸೇವ್, ಹಸಿ ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿ ಹಾಕಿ, ಮೇಲೆ ಕುದಿಯುವ ಕಟ್ ಸುರಿಯಿರಿ. ಪಾವ್, ನಿಂಬೆಯೊಂದಿಗೆ ತಿನ್ನಿ.
+* Kolhapur makes it for tears, Pune for a smile. Choose your chilli. | కొల్హాపూర్‌లో కన్నీళ్ళు తెప్పించేలా, పూణేలో నవ్వించేలా చేస్తారు. కారం మీ ఇష్టం. | कोल्हापुर वाले आँसू निकालते हैं, पुणे वाले मुस्कान। मिर्च आपकी मर्ज़ी। | கோலாப்பூரில் கண்ணீர் வர, புனேயில் புன்னகை வர. காரம் உங்கள் விருப்பம். | ಕೊಲ್ಹಾಪುರದಲ್ಲಿ ಕಣ್ಣೀರು, ಪುಣೆಯಲ್ಲಿ ನಗು. ಖಾರ ನಿಮ್ಮಿಷ್ಟ.
+# vada_pav | Maharashtrian | s | 2 20 15 4 | flat | D2963A
+T Vada pav | వడా పావ్ | वड़ा पाव | வடா பாவ் | ವಡಾ ಪಾವ್
+= potato 5 pc; besan 180 g; pav 8 pc; garlic 15 pc; ginger 10 g; green_chilli 8 pc; mustard 0.5 tsp; curry_leaf 10 pc; turmeric 0.5 tsp; hing 0.1 tsp; coriander 15 g; coconut 0.1 pc; peanut 20 g; chilli_powder 1 tbsp; oil 300 ml; salt 1.75 tsp
+boil potato
+! Heat two spoons of oil, crackle the mustard, curry leaves and hing, fry half the garlic with the ginger and green chillies, add turmeric, salt, coriander leaves and the mashed potatoes. @4m | రెండు చెంచాల నూనెలో ఆవాలు, కరివేపాకు, ఇంగువ వేసి, సగం వెల్లుల్లి, అల్లం, పచ్చిమిర్చి వేయించి, పసుపు, ఉప్పు, కొత్తిమీర, చిదిమిన ఆలూ కలపండి. | दो चम्मच तेल में राई, करी पत्ता, हींग चटकाएँ, आधा लहसुन, अदरक, हरी मिर्च भूनें, फिर हल्दी, नमक, हरा धनिया और मसले आलू मिलाएँ। | இரண்டு ஸ்பூன் எண்ணெயில் கடுகு, கறிவேப்பிலை, பெருங்காயம் தாளித்து, பாதி பூண்டு, இஞ்சி, பச்சை மிளகாய் வதக்கி, மஞ்சள், உப்பு, கொத்தமல்லி, மசித்த உருளை சேர்க்கவும். | ಎರಡು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಸಾಸಿವೆ, ಕರಿಬೇವು, ಇಂಗು ಸಿಡಿಸಿ, ಅರ್ಧ ಬೆಳ್ಳುಳ್ಳಿ, ಶುಂಠಿ, ಹಸಿಮೆಣಸು ಹುರಿದು, ಅರಿಶಿನ, ಉಪ್ಪು, ಕೊತ್ತಂಬರಿ, ಹಿಸುಕಿದ ಆಲೂ ಸೇರಿಸಿ.
+balls
+batter besan,salt
+dip dumplings
+deepfry oil @7m
+! For the dry chutney, roast the rest of the garlic with the coconut and peanuts and grind with the chilli powder and salt. @3l | పొడి చట్నీకి మిగతా వెల్లుల్లి, కొబ్బరి, వేరుశనగలు వేయించి, కారం, ఉప్పుతో పొడి చేయండి. | सूखी चटनी के लिए बचा लहसुन, नारियल और मूंगफली भूनकर लाल मिर्च और नमक के साथ पीसें। | உலர் சட்னிக்கு மீதிப் பூண்டு, தேங்காய், வேர்க்கடலையை வறுத்து மிளகாய்த்தூள், உப்புடன் பொடிக்கவும். | ಒಣ ಚಟ್ನಿಗೆ ಉಳಿದ ಬೆಳ್ಳುಳ್ಳಿ, ತೆಂಗು, ಶೇಂಗಾ ಹುರಿದು ಖಾರದ ಪುಡಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ಪುಡಿ ಮಾಡಿ.
+! Split the pav, dust with chutney and press a hot vada inside. | పావ్ చీల్చి, చట్నీ చల్లి, వేడి వడ లోపల నొక్కండి. | पाव चीरकर चटनी छिड़कें और गरम वड़ा दबाएँ। | பாவைப் பிளந்து, சட்னி தூவி, சூடான வடையை அழுத்தி வைக்கவும். | ಪಾವ್ ಸೀಳಿ, ಚಟ್ನಿ ಉದುರಿಸಿ, ಬಿಸಿ ವಡೆ ಒತ್ತಿ ಇಡಿ.
+serve gchutney
+* Save the besan crumbs from the oil. Mumbai vendors give them free, and people fight for them. | నూనెలోని శనగపిండి చూరా దాచండి. ముంబైలో ఉచితంగా ఇస్తారు, దాని కోసం పోటీ. | तेल में बना बेसन का चूरा बचाएँ। मुंबई में मुफ़्त मिलता है और उसी के लिए लड़ाई होती है। | எண்ணெயில் மிதக்கும் கடலை மாவுத் தூளை வைக்கவும். மும்பையில் இலவசம், அதற்கே போட்டி. | ಎಣ್ಣೆಯ ಕಡಲೆಹಿಟ್ಟಿನ ಚೂರು ಇಟ್ಟುಕೊಳ್ಳಿ. ಮುಂಬೈನಲ್ಲಿ ಉಚಿತ, ಅದಕ್ಕೇ ಜಗಳ.
+# puran_poli | Maharashtrian | ls | 3 30 30 5 | flat | DDA443
+T Puran poli | పూరణ్ పోళీ | पूरन पोली | பூரண் போளி | ಪೂರಣ ಪೋಳಿ
+= chana_dal 250 g; jaggery 230 g; atta 200 g; maida 100 g; cardamom 5 pc; nutmeg 0.25 pc; turmeric 0.25 tsp; ghee 5 tbsp; oil 3 tbsp; salt 0.25 tsp
+pressure chana_dal ^3/4 @13m
+! Drain the dal and keep the water for katachi amti. Cook the dal with the jaggery until thick, pass it through a sieve and add the cardamom and nutmeg. @13l | పప్పు వంపి, ఆ నీళ్ళు ఆమ్టీకి ఉంచండి. పప్పు, బెల్లం చిక్కబడే వరకు ఉడికించి జల్లెడలో మెదిపి, యాలకులు, జాజికాయ కలపండి. | दाल निथारें, पानी कटाची आमटी के लिए रखें। दाल और गुड़ गाढ़ा होने तक पकाकर छलनी से निकालें, इलायची-जायफल मिलाएँ। | பருப்பை வடித்து, அந்த நீரை ஆம்டிக்கு வைக்கவும். பருப்பு, வெல்லத்தைக் கெட்டியாகும் வரை கிளறி, சல்லடையில் மசித்து, ஏலக்காய், ஜாதிக்காய் சேர்க்கவும். | ಬೇಳೆ ಬಸಿದು, ಆ ನೀರನ್ನು ಆಮ್ಟಿಗೆ ಇಡಿ. ಬೇಳೆ, ಬೆಲ್ಲ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಕಾಯಿಸಿ, ಜರಡಿಯಲ್ಲಿ ಹಿಸುಕಿ, ಏಲಕ್ಕಿ, ಜಾಯಿಕಾಯಿ ಸೇರಿಸಿ.
+dough atta,maida,turmeric,oil,salt ~1h
+fill
+rollout
+griddle ghee @12m
+serve ghee,milk
+* The dough must be softer than you dare. Hard dough tears around soft puran. | పిండి మీరనుకున్నదానికన్నా మెత్తగా ఉండాలి. గట్టి పిండి చిరుగుతుంది. | आटा जितना नरम सोचें उससे भी नरम रखें। कड़ा आटा फट जाता है। | மாவு நீங்கள் நினைப்பதை விட மென்மையாக இருக்க வேண்டும். கடின மாவு கிழியும். | ಹಿಟ್ಟು ಅಂದುಕೊಂಡಿದ್ದಕ್ಕಿಂತ ಮೃದುವಾಗಿರಲಿ. ಗಟ್ಟಿ ಹಿಟ್ಟು ಹರಿಯುತ್ತದೆ.
+# katachi_amti | Maharashtrian | ld | 1 10 20 4 | soup | A9551F
+T Katachi amti (spiced dal broth) | కటాచీ ఆమ్టీ | कटाची आमटी | கடாச்சி ஆம்டி | ಕಟಾಚಿ ಆಮ್ಟಿ
+= chana_dal 100 g; coconut 0.2 pc; tamarind 15 g; jaggery 25 g; coriander_seed 1 tbsp; cumin 1 tsp; clove 3 pc; cinnamon 1 pc; sesame 1 tsp; chilli_powder 1.5 tsp; turmeric 0.25 tsp; mustard 0.5 tsp; curry_leaf 12 pc; hing 0.1 tsp; coriander 10 g; oil 2 tbsp; salt 1.25 tsp
+pressure chana_dal ^5/4 @13m
+frygrind coriander_seed,cumin,clove,cinnamon,sesame,coconut @3l
+temper oil > mustard,curry_leaf,hing,turmeric
+! Pour in the dal water with a ladle of the mashed chana dal, the ground paste, tamarind, jaggery, chilli powder and salt and boil. @10m | పప్పు నీళ్ళు, గరిటెడు మెదిపిన శనగపప్పు, రుబ్బిన ముద్ద, చింతపండు, బెల్లం, కారం, ఉప్పు వేసి మరిగించండి. | दाल का पानी, एक कलछी मसली चना दाल, पिसा मसाला, इमली, गुड़, लाल मिर्च और नमक डालकर उबालें। | பருப்பு நீர், ஒரு கரண்டி மசித்த கடலைப்பருப்பு, அரைத்த விழுது, புளி, வெல்லம், மிளகாய்த்தூள், உப்பு சேர்த்துக் கொதிக்க விடவும். | ಬೇಳೆ ನೀರು, ಒಂದು ಸೌಟು ಹಿಸುಕಿದ ಕಡಲೆಬೇಳೆ, ರುಬ್ಬಿದ ಮಸಾಲೆ, ಹುಣಸೆ, ಬೆಲ್ಲ, ಖಾರ, ಉಪ್ಪು ಹಾಕಿ ಕುದಿಸಿ.
+finish coriander
+serve rice
+* It is born on puran poli day, from water others would throw away. | పూరణ్ పోళీ చేసిన రోజు, వేరేవాళ్ళు పారేసే నీళ్ళతో పుట్టిన వంటకం. | पूरन पोली के दिन, उस पानी से बनती है जो दूसरे फेंक देते हैं। | பூரண் போளி நாளில், மற்றவர்கள் கொட்டும் நீரில் பிறந்தது. | ಪೂರಣ ಪೋಳಿ ದಿನ, ಬೇರೆಯವರು ಚೆಲ್ಲುವ ನೀರಿನಿಂದ ಹುಟ್ಟಿದ್ದು.
+# thalipeeth | Maharashtrian | bs | 1 15 20 4 | flat | A9762F
+T Thalipeeth | థాలీపీట్ | थालीपीठ | தாலிபீத் | ಥಾಲಿಪೀಠ್
+= jowar 120 g; bajra 80 g; atta 80 g; besan 60 g; rice_flour 40 g; onion 2 pc; green_chilli 3 pc; coriander 20 g; ajwain 0.5 tsp; sesame 1 tbsp; cumin 0.5 tsp; turmeric 0.25 tsp; chilli_powder 0.5 tsp; coriander_powder 1 tsp; oil 4 tbsp; salt 1.5 tsp
+! Use fresh jowar and bajra flour. Mix them with the atta, besan, rice flour, onions, green chillies, coriander leaves and all the spices and salt, and knead soft with warm water. | తాజా జొన్న, సజ్జ పిండి వాడండి. గోధుమ పిండి, శనగపిండి, బియ్యప్పిండి, ఉల్లి, పచ్చిమిర్చి, కొత్తిమీర, మసాలాలు, ఉప్పు కలిపి వేడి నీళ్ళతో మెత్తగా పిసకండి. | ताज़ा ज्वार-बाजरे का आटा लें। गेहूँ का आटा, बेसन, चावल का आटा, प्याज़, हरी मिर्च, हरा धनिया, सारे मसाले और नमक मिलाकर गरम पानी से नरम गूँधें। | புதிய சோளம், கம்பு மாவு எடுக்கவும். கோதுமை மாவு, கடலை மாவு, அரிசி மாவு, வெங்காயம், பச்சை மிளகாய், கொத்தமல்லி, மசாலாக்கள், உப்பு சேர்த்து வெதுவெதுப்பான நீரில் மிருதுவாகப் பிசையவும். | ತಾಜಾ ಜೋಳ, ಸಜ್ಜೆ ಹಿಟ್ಟು ಬಳಸಿ. ಗೋಧಿ, ಕಡಲೆ, ಅಕ್ಕಿ ಹಿಟ್ಟು, ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಕೊತ್ತಂಬರಿ, ಎಲ್ಲ ಮಸಾಲೆ, ಉಪ್ಪು ಸೇರಿಸಿ ಬಿಸಿನೀರಿನಿಂದ ಮೃದುವಾಗಿ ನಾದಿ.
+! Rub in the ajwain, sesame, cumin, turmeric, chilli powder and coriander powder evenly, then pat thin on a wet cloth and poke a few holes. | వాము, నువ్వులు, జీలకర్ర, పసుపు, కారం, ధనియాల పొడి సమంగా కలిపి, తడి గుడ్డపై పల్చగా తట్టి రంధ్రాలు చేయండి. | अजवाइन, तिल, जीरा, हल्दी, लाल मिर्च और धनिया पाउडर अच्छी तरह मिलाकर गीले कपड़े पर पतला थापें और कुछ छेद करें। | ஓமம், எள், சீரகம், மஞ்சள், மிளகாய்த்தூள், மல்லித்தூள் சீராகக் கலந்து, ஈரத் துணியில் மெல்லியதாகத் தட்டிச் சில துளைகள் இடவும். | ಓಮ, ಎಳ್ಳು, ಜೀರಿಗೆ, ಅರಿಶಿನ, ಖಾರ, ಧನಿಯಾ ಪುಡಿ ಚೆನ್ನಾಗಿ ಬೆರೆಸಿ, ಒದ್ದೆ ಬಟ್ಟೆಯ ಮೇಲೆ ತೆಳ್ಳಗೆ ತಟ್ಟಿ ತೂತು ಮಾಡಿ.
+griddle oil @12m
+serve dahi,pickle
+* The holes are for oil. A drop in each one makes the middle as crisp as the edge. | రంధ్రాలు నూనె కోసం. ఒక్కో దానిలో చుక్క వేస్తే మధ్యలో కూడా కరకరలాడుతుంది. | छेद तेल के लिए हैं। हर एक में एक बूँद डालें तो बीच भी किनारे जैसा कुरकुरा होगा। | துளைகள் எண்ணெய்க்கு. ஒவ்வொன்றிலும் ஒரு துளி விட்டால் நடுவும் மொறுமொறுப்பாகும். | ತೂತುಗಳು ಎಣ್ಣೆಗೆ. ಒಂದೊಂದರಲ್ಲಿ ಹನಿ ಹಾಕಿದರೆ ನಡುವೂ ಗರಿಗರಿ.
+# varan_bhaat | Maharashtrian | ld | 1 5 20 4 | curry | EBD16A
+T Varan bhaat (plain dal, rice, ghee) | వరణ్ భాత్ | वरण भात | வரண் பாத் | ವರಣ್ ಭಾತ್
+= toor 200 g; rice 300 g; turmeric 0.25 tsp; hing 0.1 tsp; jaggery 10 g; cumin 0.5 tsp ?; ghee 4 tbsp; lemon 1 pc; salt 1.5 tsp
+cookrice
+pressure toor,turmeric,hing ^3/4 @13m
+mashdal cdal
+add jaggery,salt
+boilin hotwater ^1 @4m
+! Pour over hot rice with a spoon of ghee and a few drops of lemon juice. | వేడి అన్నంపై పోసి, చెంచా నెయ్యి, నిమ్మరసం చుక్కలు వేయండి. | गरम चावल पर डालकर एक चम्मच घी और नींबू की कुछ बूँदें डालें। | சூடான சாதத்தில் ஊற்றி, ஒரு ஸ்பூன் நெய், சில துளி எலுமிச்சைச் சாறு விடவும். | ಬಿಸಿ ಅನ್ನದ ಮೇಲೆ ಹಾಕಿ, ಒಂದು ಚಮಚ ತುಪ್ಪ, ನಿಂಬೆ ಹನಿ ಹಾಕಿ.
+* The first solid food of every Marathi child, and the last wish after every long journey. | ప్రతి మరాఠీ బిడ్డ మొదటి అన్నం, ప్రతి ప్రయాణం తర్వాత మొదటి కోరిక. | हर मराठी बच्चे का पहला अन्न, और हर लंबे सफ़र के बाद की पहली चाह। | ஒவ்வொரு மராத்திக் குழந்தையின் முதல் சோறு, நீண்ட பயணத்துக்குப் பிறகு முதல் ஆசை. | ಪ್ರತಿ ಮರಾಠಿ ಮಗುವಿನ ಮೊದಲ ಅನ್ನ, ಪ್ರತಿ ದೂರದ ಪ್ರಯಾಣದ ನಂತರದ ಮೊದಲ ಆಸೆ.
+# bharli_vangi | Maharashtrian | ld | 2 20 25 4 | curry | 7D4A20
+T Bharli vangi (stuffed brinjals) | భర్లీ వాంగీ (గుత్తి వంకాయ) | भरली वांगी | பர்லி வாங்கி (அடைத்த கத்திரிக்காய்) | ಭರ್ಲಿ ವಾಂಗಿ (ತುಂಬಿದ ಬದನೆ)
+= brinjal 500 g; peanut 80 g; coconut 0.2 pc; sesame 1.5 tbsp; onion 1 pc; garlic 6 pc; ginger 10 g; tamarind 10 g; jaggery 20 g; garam_masala 1.5 tsp; chilli_powder 1.5 tsp; coriander_powder 1.5 tsp; turmeric 0.25 tsp; mustard 0.5 tsp; curry_leaf 8 pc; coriander 15 g; oil 5 tbsp; salt 1.5 tsp
+roast peanut,sesame,coconut @5l
+grind peanut,sesame,coconut,garlic,ginger -
+! Mix this with the chopped onion, garam masala, chilli powder, coriander powder, turmeric, tamarind, jaggery, salt and coriander leaves. | దీన్ని ఉల్లిపాయ, గరం మసాలా, కారం, ధనియాల పొడి, పసుపు, చింతపండు, బెల్లం, ఉప్పు, కొత్తిమీరతో కలపండి. | इसमें कटा प्याज़, गरम मसाला, लाल मिर्च, धनिया पाउडर, हल्दी, इमली, गुड़, नमक और हरा धनिया मिलाएँ। | இதில் வெங்காயம், கரம் மசாலா, மிளகாய்த்தூள், மல்லித்தூள், மஞ்சள், புளி, வெல்லம், உப்பு, கொத்தமல்லி கலக்கவும். | ಇದಕ್ಕೆ ಈರುಳ್ಳಿ, ಗರಂ ಮಸಾಲೆ, ಖಾರ, ಧನಿಯಾ ಪುಡಿ, ಅರಿಶಿನ, ಹುಣಸೆ, ಬೆಲ್ಲ, ಉಪ್ಪು, ಕೊತ್ತಂಬರಿ ಬೆರೆಸಿ.
+stuff brinjal
+temper oil > mustard,curry_leaf
+! Lay in the brinjals, add the leftover masala with a cup and a half of water, cover and cook. @18l | వంకాయలు పేర్చి, మిగిలిన మసాలా, ఒకటిన్నర కప్పు నీళ్ళు పోసి మూతపెట్టి ఉడికించండి. | बैंगन रखें, बचा मसाला और डेढ़ कप पानी डालकर ढककर पकाएँ। | கத்திரிக்காயை அடுக்கி, மீதி மசாலா, ஒன்றரை கப் நீர் சேர்த்து மூடி வேக வைக்கவும். | ಬದನೆಕಾಯಿ ಜೋಡಿಸಿ, ಉಳಿದ ಮಸಾಲೆ, ಒಂದೂವರೆ ಕಪ್ ನೀರು ಹಾಕಿ ಮುಚ್ಚಿ ಬೇಯಿಸಿ.
+serve jowar
+* nextday
+# pithla | Maharashtrian | ld | 1 5 15 3 | bowl | E3B63C
+T Pithla bhakri | పిఠ్‌లా | पिठला भाकरी | பிட்லா | ಪಿಠ್ಲಾ
+= besan 150 g; onion 1 pc; garlic 8 pc; green_chilli 4 pc; mustard 0.5 tsp; cumin 0.5 tsp; hing 0.1 tsp; turmeric 0.25 tsp; curry_leaf 8 pc; coriander 15 g; oil 3 tbsp; salt 1.25 tsp
+batter besan,salt
+! Thin the batter with three more cups of water. | పిండిలో ఇంకో మూడు కప్పుల నీళ్ళు కలిపి పల్చగా చేయండి. | घोल को तीन कप और पानी से पतला करें। | மாவை இன்னும் மூன்று கப் நீர் சேர்த்து நீர்க்க வைக்கவும். | ಹಿಟ್ಟಿಗೆ ಇನ್ನೂ ಮೂರು ಕಪ್ ನೀರು ಸೇರಿಸಿ ತೆಳು ಮಾಡಿ.
+temper oil > mustard,cumin,hing,curry_leaf
+soft onion,garlic,green_chilli,turmeric @4m
+! Pour in the batter slowly, stirring, and cook on a low flame until thick and glossy. @8l | పిండిని కలుపుతూ నెమ్మదిగా పోసి, సన్నని మంటపై చిక్కగా మెరిసే వరకు ఉడికించండి. | घोल को चलाते हुए धीरे-धीरे डालें और धीमी आँच पर गाढ़ा, चमकदार होने तक पकाएँ। | மாவைக் கிளறியபடி மெதுவாக ஊற்றி, சிறு தீயில் கெட்டியாகப் பளபளக்கும் வரை வேக வைக்கவும். | ಹಿಟ್ಟನ್ನು ಕಲಕುತ್ತಾ ನಿಧಾನವಾಗಿ ಹಾಕಿ, ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಗಟ್ಟಿಯಾಗಿ ಹೊಳೆಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish coriander
+serve jowar,onion
+* When guests come without warning, pithla comes to the rescue in fifteen minutes. | చెప్పకుండా చుట్టాలొస్తే పదిహేను నిమిషాల్లో పిఠ్‌లా కాపాడుతుంది. | बिन बताए मेहमान आ जाएँ तो पिठला पंद्रह मिनट में लाज रखता है। | சொல்லாமல் விருந்தினர் வந்தால் பதினைந்து நிமிடத்தில் பிட்லா காப்பாற்றும். | ಹೇಳದೆ ನೆಂಟರು ಬಂದರೆ ಹದಿನೈದು ನಿಮಿಷದಲ್ಲಿ ಪಿಠ್ಲಾ ಕಾಪಾಡುತ್ತದೆ.
+# tambda_rassa | Maharashtrian | ld | 2 25 50 5 | curry | A8210D
+T Kolhapuri tambda rassa (red mutton) | తాంబ్డా రస్సా | तांबडा रस्सा | தாம்ப்டா ரஸ்ஸா | ತಾಂಬ್ಡಾ ರಸ್ಸಾ
+= mutton 750 g; onion 3 pc; coconut 0.4 pc; ginger 20 g; garlic 15 pc; sesame 1 tbsp; poppy 1 tbsp; coriander_seed 1 tbsp; clove 5 pc; cinnamon 1 pc; star_anise 1 pc; pepper 1 tsp; chilli_powder 1.5 tbsp; turmeric 0.5 tsp; coriander 15 g; oil 5 tbsp; salt 2 tsp
+marinate mutton > ggpaste,turmeric,salt ~30
+pressure mutton ^4/5 @18m
+roast sesame,poppy,coriander_seed,clove,cinnamon,star_anise,pepper @3l
+! Fry the onions and coconut dark brown in a little oil and grind with these spices to a smooth paste. @9m | ఉల్లిపాయలు, కొబ్బరి కొంచెం నూనెలో ముదురు రంగు వచ్చే వరకు వేయించి, ఈ మసాలాలతో మెత్తగా రుబ్బండి. | प्याज़ और नारियल को थोड़े तेल में गहरा भूरा भूनकर इन मसालों के साथ बारीक पीसें। | வெங்காயம், தேங்காயைச் சிறிது எண்ணெயில் அடர் பழுப்பாக வறுத்து, இந்த மசாலாக்களுடன் நைசாக அரைக்கவும். | ಈರುಳ್ಳಿ, ತೆಂಗನ್ನು ಸ್ವಲ್ಪ ಎಣ್ಣೆಯಲ್ಲಿ ಗಾಢ ಕಂದಾಗುವಂತೆ ಹುರಿದು, ಈ ಮಸಾಲೆಯೊಂದಿಗೆ ನುಣ್ಣಗೆ ರುಬ್ಬಿ.
+! Heat the rest of the oil, take it off the flame, add the chilli powder, then the paste, and fry until oil floats. @5l | మిగతా నూనె వేడి చేసి, దించి కారం వేసి, తర్వాత ముద్ద వేసి నూనె తేలే వరకు వేయించండి. | बचा तेल गरम करके आँच से हटाएँ, लाल मिर्च डालें, फिर पेस्ट डालकर तेल ऊपर आने तक भूनें। | மீதி எண்ணெயைச் சூடாக்கி இறக்கி, மிளகாய்த்தூள், பிறகு விழுது சேர்த்து எண்ணெய் மிதக்கும் வரை வதக்கவும். | ಉಳಿದ ಎಣ್ಣೆ ಕಾಯಿಸಿ ಇಳಿಸಿ, ಖಾರದ ಪುಡಿ, ನಂತರ ಮಸಾಲೆ ಹಾಕಿ ಎಣ್ಣೆ ತೇಲುವವರೆಗೆ ಹುರಿಯಿರಿ.
+! Pour in the mutton with all its broth and boil until thin, red and fierce. @10h | మటన్, దాని నీళ్ళన్నీ పోసి, పల్చగా ఎర్రగా మరిగించండి. | मटन सारे शोरबे समेत डालें और पतला, लाल, तीखा होने तक उबालें। | மட்டனை முழு நீருடன் ஊற்றி, நீர்க்கச் சிவப்பாகக் கொதிக்க விடவும். | ಮಟನ್ ಅನ್ನು ಅದರ ಎಲ್ಲ ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ, ತೆಳುವಾಗಿ ಕೆಂಪಗೆ ಕುದಿಸಿ.
+finish coriander
+serve bajra,rice,onion
+* It walks with its white brother, pandhra rassa. A sip of one, a sip of the other. | తెల్లటి పాండ్రా రస్సాతో కలిసి వస్తుంది. ఒక గుటక ఇది, ఒక గుటక అది. | यह अपने सफ़ेद भाई पांढरा रस्सा के साथ चलता है। एक घूँट यह, एक घूँट वह। | வெள்ளைத் தம்பி பாண்ட்ரா ரஸ்ஸாவுடன் வரும். இதில் ஒரு வாய், அதில் ஒரு வாய். | ಬಿಳಿ ತಮ್ಮ ಪಾಂಢ್ರಾ ರಸ್ಸಾ ಜೊತೆ ಬರುತ್ತದೆ. ಇದೊಂದು ಗುಟುಕು, ಅದೊಂದು ಗುಟುಕು.
+# pandhra_rassa | Maharashtrian | ld | 2 20 40 5 | soup | EFE3CB
+T Kolhapuri pandhra rassa (white broth) | పాండ్రా రస్సా | पांढरा रस्सा | பாண்ட்ரா ரஸ்ஸா | ಪಾಂಢ್ರಾ ರಸ್ಸಾ
+= mutton 500 g; coconut_milk 300 ml; cashew 30 g; sesame 1 tbsp; poppy 1 tbsp; ginger 15 g; garlic 10 pc; green_chilli 4 pc; clove 5 pc; cardamom 4 pc; cinnamon 1 pc; bay_leaf 1 pc; pepper 1 tsp; ghee 3 tbsp; salt 1.75 tsp
+pressure mutton,salt ^5/5 @18m
+softsoak cashew,sesame,poppy ~15 -
+grind cashew,sesame,poppy,ginger,garlic,green_chilli
+temper ghee > clove,cardamom,cinnamon,bay_leaf,pepper -
+! Fry the paste without browning it, then pour in the mutton broth and boil. @12l | ముద్దను రంగు మారకుండా వేయించి, మటన్ నీళ్ళు పోసి మరిగించండి. | पेस्ट को बिना भूरा किए भूनें, फिर मटन का शोरबा डालकर उबालें। | விழுதை நிறம் மாறாமல் வதக்கி, மட்டன் நீரை ஊற்றிக் கொதிக்க விடவும். | ಮಸಾಲೆಯನ್ನು ಬಣ್ಣ ಬದಲಾಗದಂತೆ ಹುರಿದು, ಮಟನ್ ನೀರು ಹಾಕಿ ಕುದಿಸಿ.
+cocoin coconut_milk @4l
+* Drink it from a bowl, before the meal, like the wrestlers of Kolhapur. | కొల్హాపూర్ పహిల్వాన్లలా భోజనానికి ముందు గిన్నెతో తాగండి. | कोल्हापुर के पहलवानों की तरह खाने से पहले कटोरी से पिएँ। | கோலாப்பூர் மல்யுத்த வீரர்கள் போல உணவுக்கு முன் கிண்ணத்தில் குடிக்கவும். | ಕೊಲ್ಹಾಪುರದ ಕುಸ್ತಿಪಟುಗಳಂತೆ ಊಟಕ್ಕೆ ಮೊದಲು ಬಟ್ಟಲಲ್ಲಿ ಕುಡಿಯಿರಿ.
+# malvani_chicken | Maharashtrian | ld | 2 25 40 5 | curry | 8C3314
+T Malvani chicken (kombdi rassa) | మాల్వణీ చికెన్ | मालवणी कोंबडी रस्सा | மால்வாணி சிக்கன் | ಮಾಲ್ವಣಿ ಚಿಕನ್
+= chicken 800 g; coconut 0.5 pc; onion 3 pc; red_chilli 10 pc; coriander_seed 2 tbsp; fennel 1 tsp; clove 5 pc; pepper 0.5 tsp; cinnamon 1 pc; star_anise 1 pc; poppy 1 tsp; nutmeg 0.1 pc; ginger 15 g; garlic 12 pc; turmeric 0.5 tsp; kokum 5 g; oil 4 tbsp; salt 1.75 tsp
+marinate chicken > ggpaste,turmeric,salt ~30
+roast red_chilli,coriander_seed,fennel,clove,pepper,cinnamon,star_anise,poppy,nutmeg @4l
+! Fry half the onions with the coconut in a spoon of oil until deep brown and grind with the spices. @9m | సగం ఉల్లిపాయలు, కొబ్బరి చెంచా నూనెలో ఎర్రగా వేయించి మసాలాలతో రుబ్బండి. | आधा प्याज़ और नारियल एक चम्मच तेल में गहरा भूरा भूनकर मसालों के साथ पीसें। | பாதி வெங்காயம், தேங்காயை ஒரு ஸ்பூன் எண்ணெயில் அடர் பழுப்பாக வறுத்து மசாலாவுடன் அரைக்கவும். | ಅರ್ಧ ಈರುಳ್ಳಿ, ತೆಂಗನ್ನು ಒಂದು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಗಾಢ ಕಂದಾಗುವಂತೆ ಹುರಿದು ಮಸಾಲೆಯೊಂದಿಗೆ ರುಬ್ಬಿ.
+onion oil,onion @7m
+sear chicken @5h
+pastein ^2
+meat @20l
+finish kokum
+serve vade,rice
+* bones
+# kombdi_vade | Maharashtrian | ld | 2 20 20 4 | dry | C5852E
+T Malvani vade (for chicken curry) | మాల్వణీ వడే | मालवणी वडे (कोंबडी वडे) | மால்வாணி வடே | ಮಾಲ್ವಣಿ ವಡೆ
+= rice_flour 250 g; urad 50 g; besan 40 g; atta 60 g; coriander_seed 1 tbsp; fennel 1 tsp; methi_seed 0.25 tsp; turmeric 0.25 tsp; oil 250 ml; salt 1 tsp
+roastpowder urad,coriander_seed,fennel,methi_seed @4l
+dough rice_flour,besan,atta,gpowder,turmeric,salt ~2h
+! Pat small balls on an oiled sheet into thick little discs, with a hole in the middle if you like. | చిన్న ఉండలను నూనె రాసిన కవర్‌పై మందంగా తట్టండి, కావాలంటే మధ్యలో రంధ్రం. | छोटी लोइयाँ चिकनी शीट पर मोटी टिकिया थापें, चाहें तो बीच में छेद करें। | சிறு உருண்டைகளை எண்ணெய்த் தாளில் தடிமனாகத் தட்டவும், விரும்பினால் நடுவில் துளை. | ಸಣ್ಣ ಉಂಡೆಗಳನ್ನು ಎಣ್ಣೆ ಹಾಳೆಯ ಮೇಲೆ ದಪ್ಪವಾಗಿ ತಟ್ಟಿ, ಬೇಕಾದರೆ ನಡುವೆ ತೂತು.
+puri oil @7m
+serve chickencurry,onion
+* hotoil
+# bombil_fry | Maharashtrian | ld | 1 20 10 4 | dry | D2964A
+T Bombil fry (Bombay duck) | బొంబిల్ ఫ్రై | बोंबील फ्राई | பொம்பில் வறுவல் (வங்காரவாசி மீன்) | ಬೊಂಬಿಲ್ ಫ್ರೈ
+= fish 600 g; rava 60 g; rice_flour 60 g; chilli_powder 1.5 tsp; turmeric 0.5 tsp; ginger 10 g; garlic 6 pc; lemon 1 pc; oil 6 tbsp; salt 1.25 tsp
+! Clean the fish, slit them open, salt them and press under a heavy plate until the water runs out. ~20 | చేపలు శుభ్రం చేసి, చీల్చి ఉప్పు రాసి, నీరు పోయే వరకు బరువైన పళ్ళెం కింద నొక్కండి. | मछली साफ़ करके चीरें, नमक लगाएँ और पानी निकलने तक भारी थाली के नीचे दबाएँ। | மீனைச் சுத்தம் செய்து, பிளந்து, உப்பு தடவி, நீர் வடியும் வரை கனமான தட்டின் கீழ் அழுத்தவும். | ಮೀನು ಶುದ್ಧ ಮಾಡಿ, ಸೀಳಿ, ಉಪ್ಪು ಹಚ್ಚಿ, ನೀರು ಹೋಗುವವರೆಗೆ ಭಾರದ ತಟ್ಟೆಯ ಕೆಳಗೆ ಒತ್ತಿಡಿ.
+marinate fish > ggpaste,chilli_powder,turmeric,lemon,salt ~15
+! Press both sides into the rava mixed with rice flour. | బియ్యప్పిండి కలిపిన రవ్వలో రెండు వైపులా అద్దండి. | चावल का आटा मिले रवे में दोनों तरफ़ दबाएँ। | அரிசி மாவு கலந்த ரவையில் இருபுறமும் அழுத்தவும். | ಅಕ್ಕಿ ಹಿಟ್ಟು ಬೆರೆಸಿದ ರವೆಯಲ್ಲಿ ಎರಡೂ ಕಡೆ ಒತ್ತಿ.
+panfry oil @8m
+serve rice,solkadhi,lemon
+* It is not a duck at all, but a soft fish that rode the mail train. Pressing it is the whole secret. | ఇది బాతు కాదు, మెత్తటి చేప. నొక్కి నీరు తీయడమే అసలు రహస్యం. | यह बतख नहीं, नरम मछली है। दबाकर पानी निकालना ही सारा राज़ है। | இது வாத்து அல்ல, மென்மையான மீன். அழுத்தி நீர் எடுப்பதே ரகசியம். | ಇದು ಬಾತುಕೋಳಿಯಲ್ಲ, ಮೃದು ಮೀನು. ಒತ್ತಿ ನೀರು ತೆಗೆಯುವುದೇ ಗುಟ್ಟು.
+# malvani_fish | Maharashtrian | ld | 1 20 20 4 | curry | C4521F
+T Malvani fish curry | మాల్వణీ చేపల కూర | मालवणी माशाची आमटी (मछली करी) | மால்வாணி மீன் குழம்பு | ಮಾಲ್ವಣಿ ಮೀನು ಸಾರು
+= fish 600 g; coconut 0.6 pc; red_chilli 8 pc; coriander_seed 1 tbsp; onion 1 pc; garlic 6 pc; turmeric 0.5 tsp; kokum 8 g; pepper 0.25 tsp; coconut_oil 2 tbsp; salt 1.5 tsp
+softsoak red_chilli,coriander_seed ~15
+grind coconut,red_chilli,coriander_seed,garlic,pepper,turmeric
+soft coconut_oil,onion @4m
+pastein ^2 @6l
+add kokum,salt
+fish fish @8l
+serve rice,solkadhi
+* freshfish
+# sol_kadhi | Maharashtrian | ld | 1 15 0 4 | glass | E8A7B0
+T Sol kadhi (kokum and coconut) | సోల్ కడ్హీ | सोलकढ़ी | சோல் கடி | ಸೋಲ್ ಕಢಿ
+= kokum 20 g; coconut_milk 400 ml; garlic 3 pc; green_chilli 2 pc; cumin 0.5 tsp; coriander 10 g; salt 1 tsp
+! Soak the kokum in a cup of warm water for twenty minutes, squeeze it well and strain the red juice. | కోకంను కప్పు వేడి నీళ్ళలో ఇరవై నిమిషాలు నానబెట్టి, బాగా పిండి ఎర్ర రసం వడకట్టండి. | कोकम को एक कप गुनगुने पानी में बीस मिनट भिगोकर अच्छी तरह मसलें और लाल रस छान लें। | கோகத்தை ஒரு கப் வெதுவெதுப்பான நீரில் இருபது நிமிடம் ஊற வைத்து, பிழிந்து சிவப்புச் சாற்றை வடிகட்டவும். | ಪುನರ್ಪುಳಿಯನ್ನು ಒಂದು ಕಪ್ ಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ ಇಪ್ಪತ್ತು ನಿಮಿಷ ನೆನೆಸಿ, ಹಿಂಡಿ ಕೆಂಪು ರಸ ಸೋಸಿ.
+! Crush the garlic, green chillies, cumin and salt, stir into the coconut milk and strain. | వెల్లుల్లి, పచ్చిమిర్చి, జీలకర్ర, ఉప్పు దంచి కొబ్బరి పాలలో కలిపి వడకట్టండి. | लहसुन, हरी मिर्च, जीरा और नमक कूटकर नारियल दूध में मिलाएँ और छानें। | பூண்டு, பச்சை மிளகாய், சீரகம், உப்பை இடித்து, தேங்காய்ப் பாலில் கலந்து வடிகட்டவும். | ಬೆಳ್ಳುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಜೀರಿಗೆ, ಉಪ್ಪು ಜಜ್ಜಿ ತೆಂಗಿನ ಹಾಲಿಗೆ ಬೆರೆಸಿ ಸೋಸಿ.
+! Mix the two and watch it turn pink. | రెండూ కలపండి, గులాబీ రంగులోకి మారడం చూడండి. | दोनों मिलाएँ और गुलाबी होते देखें। | இரண்டையும் கலக்கவும், இளஞ்சிவப்பாக மாறுவதைப் பாருங்கள். | ಎರಡನ್ನೂ ಬೆರೆಸಿ, ಗುಲಾಬಿಯಾಗುವುದನ್ನು ನೋಡಿ.
+top coriander
+chill ~30
+* It cools the mouth after a fiery fish thali. Never heat it. | కారం చేపల భోజనం తర్వాత నోటికి చలువ. ఎప్పుడూ వేడి చేయకండి. | तीखी मछली थाली के बाद मुँह को ठंडक देती है। इसे कभी गरम न करें। | காரமான மீன் சாப்பாட்டுக்குப் பின் வாய்க்குக் குளிர்ச்சி. சூடாக்கவே வேண்டாம். | ಖಾರದ ಮೀನಿನ ಊಟದ ನಂತರ ಬಾಯಿಗೆ ತಂಪು. ಬಿಸಿ ಮಾಡಲೇಬೇಡಿ.
+# masale_bhaat | Maharashtrian | ld | 2 20 30 5 | rice | B98A3E
+T Masale bhaat | మసాలే భాత్ | मसाले भात | மசாலே பாத் | ಮಸಾಲೆ ಭಾತ್
+= rice 350 g; brinjal 150 g; peas 100 g; potato 1 pc; carrot 1 pc; coconut 0.2 pc; coriander_seed 1.5 tbsp; cumin 1 tsp; sesame 1 tbsp; clove 4 pc; cinnamon 1 pc; bay_leaf 1 pc; chilli_powder 1 tsp; turmeric 0.5 tsp; mustard 0.5 tsp; curry_leaf 10 pc; cashew 25 g; ghee 3 tbsp; oil 2 tbsp; coriander 15 g; salt 2 tsp
+roastpowder coriander_seed,cumin,sesame,clove,cinnamon,coconut @4l
+soak rice ~20 -
+temper oil > mustard,bay_leaf,curry_leaf,cashew
+fry brinjal,peas,potato,carrot,turmeric,chilli_powder @4m
+powderin
+absorb rice,salt ^4 @15l
+rest ~10
+finish ghee,coriander
+serve chaas,papad
+* No Marathi wedding lunch is complete without it, and no one stops at one helping. | మరాఠీ పెళ్ళి భోజనంలో ఇది తప్పనిసరి, ఒక్కసారితో ఎవరూ ఆగరు. | कोई मराठी शादी इसके बिना पूरी नहीं, और कोई एक बार लेकर नहीं रुकता। | மராத்திக் கல்யாண விருந்து இது இல்லாமல் நிறைவடையாது, ஒருமுறையோடு யாரும் நிறுத்துவதில்லை. | ಮರಾಠಿ ಮದುವೆ ಊಟ ಇದಿಲ್ಲದೆ ಪೂರ್ಣವಲ್ಲ, ಒಂದೇ ಸಲಕ್ಕೆ ಯಾರೂ ನಿಲ್ಲಿಸುವುದಿಲ್ಲ.
+# ukadiche_modak | Maharashtrian | s | 3 40 20 5 | dry | F3EDE2
+T Ukadiche modak | ఉకడీచే మోదక్ | उकडीचे मोदक | உகடீச்சே மோதக் | ಉಕಡೀಚೆ ಮೋದಕ
+= rice_flour 250 g; coconut 1 pc; jaggery 180 g; cardamom 4 pc; nutmeg 0.1 pc; poppy 1 tsp; ghee 3 tbsp; salt 0.25 tsp
+! Cook the coconut and jaggery with the poppy seeds until sticky but not dry, then add the cardamom and nutmeg. @8l | కొబ్బరి, బెల్లం, గసగసాలతో అంటుకునేలా ఉడికించి, యాలకులు, జాజికాయ కలపండి. | नारियल और गुड़ को खसखस के साथ चिपचिपा होने तक पकाएँ, सुखाएँ नहीं, फिर इलायची-जायफल डालें। | தேங்காய், வெல்லம், கசகசாவை ஒட்டும் பதம் வரை கிளறி, ஏலக்காய், ஜாதிக்காய் சேர்க்கவும். | ತೆಂಗು, ಬೆಲ್ಲ, ಗಸಗಸೆಯನ್ನು ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ, ಏಲಕ್ಕಿ, ಜಾಯಿಕಾಯಿ ಸೇರಿಸಿ.
+! Boil one and a half cups of water with the salt and a spoon of ghee, stir in the rice flour, cover two minutes, then knead while hot until silky. | ఒకటిన్నర కప్పు నీళ్ళు ఉప్పు, చెంచా నెయ్యితో మరిగించి, బియ్యప్పిండి వేసి, రెండు నిమిషాలు మూతపెట్టి, వేడిగా ఉండగా పిసకండి. | डेढ़ कप पानी नमक और एक चम्मच घी के साथ उबालें, चावल का आटा मिलाएँ, दो मिनट ढकें, फिर गरम रहते चिकना गूँधें। | ஒன்றரை கப் நீரை உப்பு, ஒரு ஸ்பூன் நெய்யுடன் கொதிக்க வைத்து, அரிசி மாவு சேர்த்து, இரண்டு நிமிடம் மூடி, சூட்டோடு வழவழப்பாகப் பிசையவும். | ಒಂದೂವರೆ ಕಪ್ ನೀರನ್ನು ಉಪ್ಪು, ಒಂದು ಚಮಚ ತುಪ್ಪದೊಂದಿಗೆ ಕುದಿಸಿ, ಅಕ್ಕಿ ಹಿಟ್ಟು ಹಾಕಿ, ಎರಡು ನಿಮಿಷ ಮುಚ್ಚಿ, ಬಿಸಿಯಿರುವಾಗಲೇ ನುಣುಪಾಗಿ ನಾದಿ.
+! Shape a ball into a cup, fill it, pinch pleats all round and draw them together at the top. | ఉండను కప్పులా చేసి, పూర్ణం నింపి, చుట్టూ మడతలు వేసి పైన కలపండి. | लोई को कटोरी जैसा बनाकर भरावन भरें, चारों ओर चुन्नटें डालकर ऊपर जोड़ दें। | உருண்டையைக் கிண்ணமாக்கி, பூரணம் நிரப்பி, சுற்றிலும் மடிப்பு எடுத்து மேலே சேர்க்கவும். | ಉಂಡೆಯನ್ನು ಬಟ್ಟಲಂತೆ ಮಾಡಿ, ಹೂರಣ ತುಂಬಿ, ಸುತ್ತ ನೆರಿಗೆ ಮಾಡಿ ಮೇಲೆ ಸೇರಿಸಿ.
+steam @11h -
+! Break each modak open and pour ghee inside. | ప్రతి మోదక్ విప్పి లోపల నెయ్యి పోయండి. | हर मोदक खोलकर अंदर घी डालें। | ஒவ்வொரு மோதகத்தையும் பிரித்து உள்ளே நெய் ஊற்றவும். | ಪ್ರತಿ ಮೋದಕ ಬಿಡಿಸಿ ಒಳಗೆ ತುಪ್ಪ ಹಾಕಿ.
+* Twenty-one for Ganesha. Count the pleats too, say the grandmothers: at least eleven. | గణపతికి ఇరవై ఒకటి. మడతలు కూడా లెక్కపెట్టమంటారు అమ్మమ్మలు: కనీసం పదకొండు. | गणपति के लिए इक्कीस। दादी कहती हैं चुन्नटें भी गिनो: कम से कम ग्यारह। | கணபதிக்கு இருபத்தொன்று. மடிப்புகளையும் எண்ணச் சொல்வார்கள் பாட்டிகள்: குறைந்தது பதினொன்று. | ಗಣಪತಿಗೆ ಇಪ್ಪತ್ತೊಂದು. ನೆರಿಗೆಯನ್ನೂ ಎಣಿಸಿ ಎನ್ನುತ್ತಾರೆ ಅಜ್ಜಿ: ಕನಿಷ್ಠ ಹನ್ನೊಂದು.
+# shrikhand | Maharashtrian | s | 1 15 0 5 | bowl | F4E2A8
+T Shrikhand | శ్రీఖండ్ | श्रीखंड | ஸ்ரீகண்ட் | ಶ್ರೀಖಂಡ
+= curd 1 kg; sugar 180 g; cardamom 5 pc; saffron 0.1 g; almond 15 g; milk 1 tbsp
+! Hang the curd in a clean cloth over a bowl in the fridge overnight, until thick as butter. ~8h | పెరుగును శుభ్రమైన గుడ్డలో కట్టి ఫ్రిజ్‌లో రాత్రంతా వేలాడదీయండి, వెన్నలా గట్టిపడాలి. | दही को साफ़ कपड़े में बाँधकर फ्रिज में रात भर लटकाएँ, जब तक मक्खन जैसा गाढ़ा न हो। | தயிரைச் சுத்தமான துணியில் கட்டி ஃப்ரிட்ஜில் இரவு முழுவதும் தொங்க விடவும், வெண்ணெய் போலாகும் வரை. | ಮೊಸರನ್ನು ಶುದ್ಧ ಬಟ್ಟೆಯಲ್ಲಿ ಕಟ್ಟಿ ಫ್ರಿಜ್‌ನಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ತೂಗಿಡಿ, ಬೆಣ್ಣೆಯಂತೆ ಗಟ್ಟಿಯಾಗಲಿ.
+! Rub the sugar into the hung curd and pass it through a fine sieve or cloth until silky. | పంచదారను ఆ పెరుగులో కలిపి, సన్నని జల్లెడ లేదా గుడ్డలో వడపోసి పట్టులా చేయండి. | चीनी मिलाकर महीन छलनी या कपड़े से निकालें, रेशमी होने तक। | சர்க்கரையைச் சேர்த்து, நைசான சல்லடை அல்லது துணியில் வழித்துப் பட்டுப் போலாக்கவும். | ಸಕ್ಕರೆ ಬೆರೆಸಿ, ಸಣ್ಣ ಜರಡಿ ಅಥವಾ ಬಟ್ಟೆಯಲ್ಲಿ ಉಜ್ಜಿ ರೇಷ್ಮೆಯಂತೆ ಮಾಡಿ.
+! Warm the saffron in the milk and fold it in with the cardamom and almonds. | కుంకుమపువ్వును వెచ్చటి పాలలో నానబెట్టి, యాలకులు, బాదంతో కలపండి. | केसर को गुनगुने दूध में घोलकर इलायची और बादाम के साथ मिलाएँ। | குங்குமப்பூவை வெதுவெதுப்பான பாலில் கரைத்து, ஏலக்காய், பாதாமுடன் கலக்கவும். | ಕೇಸರಿಯನ್ನು ಬೆಚ್ಚಗಿನ ಹಾಲಿನಲ್ಲಿ ಕರಗಿಸಿ, ಏಲಕ್ಕಿ, ಬಾದಾಮಿಯೊಂದಿಗೆ ಬೆರೆಸಿ.
+servecool poori
+* Drink the whey that drips out, or knead chapati dough with it. | కారిన నీళ్ళు పారేయకండి, చపాతీ పిండికి వాడండి. | टपका पानी फेंकें नहीं, रोटी का आटा उसी से गूँधें। | வடியும் நீரை வீச வேண்டாம், சப்பாத்தி மாவுக்குப் பயன்படுத்தவும். | ಸೋರಿದ ನೀರು ಚೆಲ್ಲಬೇಡಿ, ಚಪಾತಿ ಹಿಟ್ಟಿಗೆ ಬಳಸಿ.
+# kothimbir_vadi | Maharashtrian | s | 1 15 25 4 | dry | 5F7A2E
+T Kothimbir vadi (coriander squares) | కోతింబీర్ వడీ (కొత్తిమీర) | कोथिंबीर वडी | கோதிம்பிர் வடி (கொத்தமல்லி) | ಕೋತಿಂಬಿರ್ ವಡಿ (ಕೊತ್ತಂಬರಿ)
+= coriander 200 g; besan 180 g; rice_flour 3 tbsp; peanut 40 g; sesame 1.5 tbsp; ginger 10 g; garlic 6 pc; green_chilli 4 pc; turmeric 0.25 tsp; chilli_powder 0.5 tsp; hing 0.1 tsp; oil 6 tbsp; salt 1.25 tsp
+! Wash the coriander leaves and dry them completely on a cloth before chopping. | కొత్తిమీర కడిగి, తరిగే ముందు గుడ్డపై పూర్తిగా ఆరబెట్టండి. | हरा धनिया धोकर काटने से पहले कपड़े पर पूरी तरह सुखाएँ। | கொத்தமல்லியைக் கழுவி, நறுக்கும் முன் துணியில் முழுவதும் உலர்த்தவும். | ಕೊತ್ತಂಬರಿ ತೊಳೆದು, ಹೆಚ್ಚುವ ಮೊದಲು ಬಟ್ಟೆಯ ಮೇಲೆ ಪೂರ್ತಿ ಒಣಗಿಸಿ.
+coarse ggpaste,green_chilli,peanut
+stiff besan,rice_flour,ground,sesame,turmeric,chilli_powder,hing,salt ~5
+! Press the mixture into a greased tin or shape into rolls. | మిశ్రమాన్ని నూనె రాసిన గిన్నెలో నొక్కండి లేదా కడ్డీలుగా చేయండి. | मिश्रण को चिकने टिन में दबाएँ या रोल बनाएँ। | கலவையை எண்ணெய் தடவிய தட்டில் அழுத்தவும் அல்லது உருளையாக்கவும். | ಮಿಶ್ರಣವನ್ನು ಎಣ್ಣೆ ಸವರಿದ ತಟ್ಟೆಯಲ್ಲಿ ಒತ್ತಿ ಅಥವಾ ರೋಲ್ ಮಾಡಿ.
+steam @16h -
+cool
+! Cut into squares and fry in the oil until crisp. @6m | ముక్కలు కోసి నూనెలో కరకరలాడే వరకు వేయించండి. | चौकोर काटकर तेल में कुरकुरा होने तक तलें। | சதுரமாக நறுக்கி எண்ணெயில் மொறுமொறுப்பாக வறுக்கவும். | ಚೌಕವಾಗಿ ಕತ್ತರಿಸಿ ಎಣ್ಣೆಯಲ್ಲಿ ಗರಿಗರಿಯಾಗಿ ಹುರಿಯಿರಿ.
+serve tea,ichutney
+* season
+# matki_usal | Maharashtrian | ld | 1 15 20 4 | curry | 9B6B34
+T Matki usal (sprouted moth beans) | మటకీ ఉసళ్ | मटकी उसळ | மட்கி உசள் | ಮಟಕಿ ಉಸಳ್
+= moth_bean 250 g; onion 2 pc; tomato 1 pc; coconut 0.2 pc; garlic 6 pc; ginger 10 g; garam_masala 1.5 tsp; chilli_powder 1.25 tsp; turmeric 0.25 tsp; mustard 0.5 tsp; curry_leaf 8 pc; kokum 3 g; jaggery 10 g; coriander 10 g; oil 3 tbsp; salt 1.25 tsp
+! Sprout the moth beans: a night in water, a day in a wet cloth. | మటకీ మొలకెత్తించండి: రాత్రి నీళ్ళలో, పగలు తడి గుడ్డలో. | मटकी अंकुरित करें: रात भर पानी में, दिन भर गीले कपड़े में। | மட்கியை முளை கட்டவும்: இரவு நீரில், பகல் ஈரத் துணியில். | ಮಡಕೆಕಾಳು ಮೊಳಕೆ ಬರಿಸಿ: ರಾತ್ರಿ ನೀರಿನಲ್ಲಿ, ಹಗಲು ಒದ್ದೆ ಬಟ್ಟೆಯಲ್ಲಿ.
+grind coconut,garlic,ginger
+temper oil > mustard,curry_leaf
+onion onion @6m
+tomato tomato @3m
+pastefry @3l
+add moth_bean,turmeric,chilli_powder,garam_masala,salt
+boilin hotwater ^1.5
+veg @13l
+finish kokum,jaggery,coriander
+serve jowar,pav
+* Sprouting takes away most of the gas, and doubles the vitamins. | మొలకెత్తిస్తే గ్యాస్ తగ్గుతుంది, విటమిన్లు పెరుగుతాయి. | अंकुरित करने से गैस कम और विटामिन ज़्यादा होते हैं। | முளை கட்டினால் வாயு குறையும், சத்து கூடும். | ಮೊಳಕೆ ಬರಿಸಿದರೆ ಗ್ಯಾಸ್ ಕಡಿಮೆ, ವಿಟಮಿನ್ ಹೆಚ್ಚು.

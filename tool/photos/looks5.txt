@@ -1,0 +1,55 @@
+# madhya pradesh
+bhutte_kees: bhutte ka kees, soft yellow grated corn cooked with milk and mustard seeds, coconut and coriander on top, @w
+indori_poha: Indori poha, fluffy yellow flattened rice topped with sev, pomegranate, fennel seeds, coriander and onion, two orange jalebis beside, @pl
+indori_sabudana: Indori sabudana khichdi, loose white tapioca pearls topped with crisp potato straws, peanuts, lemon and coriander, @lb
+maheri: maheri, thick off white sorghum and buttermilk porridge, @c
+mawa_bati: mawa bati, large round dark brown fried milk dumplings in sugar syrup, one cut showing nut filling, @w
+lapsi_malwa: lapsi, golden brown sweet broken wheat with ghee, almonds and raisins, @b
+dal_bafla: dal bafla, round soft boiled and baked wheat balls broken into ghee, bowl of smooth yellow dal soup, @sp
+chakki_shaak: chakki ki shaak, square pieces of steamed wheat gluten dough in reddish brown gravy, @c
+bhopali_rezala: Bhopali rezala, chicken pieces in white creamy gravy with green coriander, green chillies, @w
+bhopali_korma: Bhopali gosht korma, mutton pieces in thick golden brown gravy with fried onions, @k2
+kadaknath_curry: kadaknath chicken curry, very dark black chicken pieces in thick dark brown gravy, @c
+khopra_patties: khopra patties, round golden fried potato balls, one cut open showing white coconut filling, green chutney, @pl
+garadu: garadu, fried golden brown yam cubes with spice powder and lemon, @lb
+indori_kachori: Indori kachori, round golden crisp puffed pastries, green and brown chutney, @lb
+bhopali_seekh: seekh kebabs, long brown minced meat kebabs with grill marks, mint chutney, onion rings and lemon, @pl
+mangode: mangode, small rough golden moong dal fritters with coriander, fried green chillies and green chutney, @lb
+jalebi: jalebi, bright orange crisp spiral sweets glistening with syrup, @pl
+imarti: imarti, orange flower shaped spiral sweets with round petals, glistening with syrup, @t
+gakkar_bharta: gakkar with bharta, thick round roasted wheat breads with char spots and ghee, bowl of mashed smoky aubergine, @sp
+indori_shikanji: Indori shikanji, thick pale yellow sweet yogurt and milk drink with saffron, raisins and nuts, @g
+# north east
+galho: Naga galho, soft rice porridge with green leaves, @w
+eromba: eromba, coarse mash of potato, green leaves, chilli and fermented fish, topped with fresh herbs, @c
+singju: singju, shredded cabbage and lotus stem salad with roasted chickpea powder, chilli flakes and herbs, @w
+chakhao_kheer: chakhao kheer, deep purple black rice pudding in milk with coconut and cashews, @w
+masor_tenga: masor tenga, fish pieces in thin tangy light red tomato broth with coriander, @c @r
+papaya_khar: papaya khar, soft pale green raw papaya cubes in light gravy with mustard seeds, @s
+koldil_chicken: chicken with banana flower, chicken pieces with shredded dark purple brown banana flower, dry gravy, @k
+naga_pork_bamboo: Naga pork with bamboo shoot, chunks of pork with fat and pale bamboo shoot strips, dried red chillies, @k
+ooti: ooti, thick green yellow mashed peas with chives, @s
+dohneiiong: dohneiiong, pork cubes in thick black sesame gravy, @c
+phagshapa: phagshapa, strips of pork fat cooked with white radish pieces and dried red chillies, @w
+muya_awandru: chicken with bamboo shoot, chicken pieces and bamboo shoot slices in pale rice flour gravy with green chilli, @w
+momos: steamed momos, white pleated round dumplings, bowl of fiery red chilli tomato chutney, in a bamboo steamer
+aloo_pitika: aloo pitika, smooth mashed potato with mustard oil, onion, green chilli and coriander, half a boiled egg, @s
+patot_maas: patot diya maas, fish coated in yellow mustard paste inside an opened charred banana leaf parcel
+til_pitha: til pitha, thin white crisp rice flour rolls filled with black sesame and jaggery, @t
+sel_roti: sel roti, large thin ring shaped golden brown fried rice breads, stacked, @t
+jadoh: jadoh, yellow red rice cooked with small pork pieces, ginger and onion, @w
+thukpa: thukpa, noodle soup with vegetables, carrot, cabbage, spring onion and chicken pieces in clear broth, @w
+mizo_bai: mizo bai, light green stew of leafy greens, bamboo shoot, beans and potato in clear broth, @w
+# punjab, uttar pradesh
+sarson_saag: sarson ka saag, thick coarse dark green mustard leaf mash with a cube of white butter, @c, yellow maize flatbread beside
+amritsari_fish: Amritsari fish, golden orange batter fried fish pieces with carom seeds, onion rings, lemon and green chutney, @pl
+makki_roti: makki di roti, thick round yellow maize flatbreads with brown spots, white butter and jaggery, @sp
+bhatura: chole bhature, one very large puffed golden fried bread with a bowl of dark brown chickpea curry, onion and green chilli, @sp
+amritsari_kulcha: Amritsari kulcha, round crisp flaky stuffed bread with brown blisters, melting butter and coriander seeds, bowl of chickpeas, @sp
+lassi: Punjabi sweet lassi, thick frothy white yogurt drink with cream and pistachios on top, in a tall brass glass
+tamatar_chaat: Banarasi tamatar chaat, thick mashed red tomato and potato chaat with crisp sev, coriander and ghee, in a small clay bowl
+nihari: nihari, large tender meat shank in thick glossy dark brown gravy with ginger strips, green chilli and lemon, @cu
+galouti_kebab: galouti kebabs, small soft flat round dark brown minced meat patties on a thin saffron flatbread, onion rings and mint, @pl
+gujiya: gujiya, half moon shaped golden fried pastries with braided edges, pistachios on top, @t
+bedmi_poori: bedmi poori, puffed coarse golden brown fried breads, bowl of thin spicy potato curry, @lb
+lucknow_biryani: Lucknow biryani, delicate pale saffron and white long rice with mutton pieces, no heavy masala, @hd

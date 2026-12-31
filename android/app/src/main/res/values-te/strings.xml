@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_about">ఈరోజు వంటలు, ముందు వాడాల్సినవి</string>
+    <string name="widget_sample_title">ఈరోజు</string>
+    <string name="widget_sample_meals">అల్పాహారం: పెసరట్టు\nమధ్యాహ్నం: టమాటా పప్పు\nరాత్రి: చపాతీ, బెండకాయ వేపుడు</string>
+    <string name="widget_sample_soon">ముందు వాడండి: పాలకూర, పెరుగు</string>
+</resources>

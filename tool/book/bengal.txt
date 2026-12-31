@@ -1,0 +1,258 @@
+# luchi | Bengali | bs | 1 10 15 4 | flat | F2DFB4
+T Luchi | లూచీ | लूची | லூச்சி | ಲೂಚಿ
+= maida 300 g; ghee 2 tbsp; salt 0.5 tsp; sugar 0.5 tsp; oil 250 ml
+rub maida > ghee
+dough maida,salt,sugar ~30
+puri oil @10h
+serve aloordom,cholar
+* The luchi must stay white. If it browns, the oil waited too long. | లూచీ తెల్లగా ఉండాలి. ఎర్రబడితే నూనె ఎక్కువ కాగినట్టు. | लूची सफ़ेद रहनी चाहिए। भूरी हो तो तेल ज़्यादा गरम था। | லூச்சி வெள்ளையாகவே இருக்க வேண்டும். சிவந்தால் எண்ணெய் அதிகம் காய்ந்தது. | ಲೂಚಿ ಬಿಳಿಯಾಗಿರಬೇಕು. ಕೆಂಪಾದರೆ ಎಣ್ಣೆ ಹೆಚ್ಚು ಕಾದಿದೆ.
+# cholar_dal | Bengali | bld | 1 10 25 4 | curry | E3B23A
+T Cholar dal | చోలార్ దాల్ | छोलार दाल | சோலார் தால் | ಛೋಲಾರ್ ದಾಲ್
+= chana_dal 220 g; coconut 0.2 pc; ginger 15 g; green_chilli 3 pc; turmeric 0.5 tsp; bay_leaf 2 pc; cumin 1 tsp; clove 3 pc; cinnamon 1 pc; cardamom 3 pc; red_chilli 2 pc; raisin 15 g; sugar 1.5 tsp; ghee 2 tbsp; salt 1.25 tsp
+soak chana_dal ~1h
+pressure chana_dal,turmeric,salt ^3/3 @11m
+! Cut the coconut into thin chips and fry them in a spoon of ghee until golden. @3l | కొబ్బరిని సన్నటి ముక్కలుగా కోసి చెంచా నెయ్యిలో ఎర్రగా వేయించండి. | नारियल के पतले टुकड़े काटकर एक चम्मच घी में सुनहरा तलें। | தேங்காயை மெல்லிய துண்டுகளாக நறுக்கி ஒரு ஸ்பூன் நெய்யில் பொன்னிறமாக வறுக்கவும். | ತೆಂಗನ್ನು ತೆಳು ಚೂರು ಮಾಡಿ ಒಂದು ಚಮಚ ತುಪ್ಪದಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿಯಿರಿ.
+temper ghee > bay_leaf,cumin,red_chilli,clove,cinnamon,cardamom
+raw gpaste,green_chilli
+add cdal,raisin,sugar
+simmer @7l
+serve luchi
+* The dal should be soft but whole, so three whistles and not one more. | పప్పు మెత్తగా కానీ విడిగా ఉండాలి. మూడు విజిల్స్ చాలు. | दाल नरम पर साबुत रहे, इसलिए तीन सीटी, एक भी ज़्यादा नहीं। | பருப்பு மென்மையாக, முழுதாக இருக்க வேண்டும். மூன்று விசில் மட்டுமே. | ಬೇಳೆ ಮೃದು ಆದರೆ ಇಡಿಯಾಗಿರಲಿ. ಮೂರೇ ವಿಶಲ್.
+# shukto | Bengali | l | 2 25 25 5 | curry | DCD3A6
+T Shukto (bitter first course) | శుక్తో | शुक्तो | சுக்தோ | ಶುಕ್ತೊ
+= bitter_gourd 100 g; raw_banana 1 pc; potato 1 pc; brinjal 100 g; drumstick 1 pc; beans 60 g; sweet_potato 1 pc; mustard 1.5 tsp; poppy 1 tbsp; ginger 15 g; panch_phoron 1 tsp; bay_leaf 1 pc; milk 200 ml; sugar 2 tsp; ghee 1 tbsp; mustard_oil 4 tbsp; salt 1.5 tsp
+cube bitter_gourd,raw_banana,potato,brinjal,drumstick,beans,sweet_potato
+softsoak poppy ~15
+grind poppy,mustard,ginger
+! Fry the bitter gourd crisp in the mustard oil and keep it aside. Fry the brinjal the same way. @5m | కాకరకాయ ఆవనూనెలో కరకరలాడేలా వేయించి పక్కన పెట్టండి. వంకాయ కూడా అలాగే. | करेला सरसों के तेल में कुरकुरा तलकर अलग रखें। बैंगन भी इसी तरह तलें। | பாகற்காயைக் கடுகு எண்ணெயில் மொறுமொறுப்பாக வறுத்து எடுக்கவும். கத்திரிக்காயும் அப்படியே. | ಹಾಗಲಕಾಯಿಯನ್ನು ಸಾಸಿವೆ ಎಣ್ಣೆಯಲ್ಲಿ ಗರಿಗರಿಯಾಗಿ ಹುರಿದು ತೆಗೆಯಿರಿ. ಬದನೆಯನ್ನೂ ಹಾಗೆಯೇ.
+temper mustard_oil > panch_phoron,bay_leaf
+fry raw_banana,potato,drumstick,beans,sweet_potato,salt @5m
+pastein ^2
+veg @11m
+! Pour in the milk with the sugar, add back the bitter gourd and brinjal, simmer three minutes and finish with the ghee. @3l | పాలు, పంచదార పోసి, కాకరకాయ, వంకాయ వేసి మూడు నిమిషాలు ఉడికించి నెయ్యి వేయండి. | दूध और चीनी डालें, करेला और बैंगन मिलाएँ, तीन मिनट पकाकर घी डालें। | பால், சர்க்கரை சேர்த்து, பாகற்காய், கத்திரிக்காயைப் போட்டு, மூன்று நிமிடம் கொதித்ததும் நெய் விடவும். | ಹಾಲು, ಸಕ್ಕರೆ ಹಾಕಿ, ಹಾಗಲಕಾಯಿ, ಬದನೆ ಸೇರಿಸಿ, ಮೂರು ನಿಮಿಷ ಕುದಿಸಿ ತುಪ್ಪ ಹಾಕಿ.
+serve rice
+* A Bengali lunch begins bitter and ends sweet. This is the beginning. | బెంగాలీ భోజనం చేదుతో మొదలై తీపితో ముగుస్తుంది. ఇది మొదలు. | बंगाली भोजन कड़वे से शुरू और मीठे पर खत्म होता है। यह शुरुआत है। | வங்காள உணவு கசப்பில் தொடங்கி இனிப்பில் முடியும். இது தொடக்கம். | ಬಂಗಾಳಿ ಊಟ ಕಹಿಯಿಂದ ಆರಂಭ, ಸಿಹಿಯಲ್ಲಿ ಅಂತ್ಯ. ಇದು ಆರಂಭ.
+# aloo_posto | Bengali | ld | 1 15 20 4 | dry | E6D9AE
+T Aloo posto | ఆలూ పోస్తో | आलू पोस्तो | ஆலு போஸ்தோ | ಆಲೂ ಪೋಸ್ತೊ
+= potato 5 pc; poppy 50 g; green_chilli 5 pc; nigella 0.5 tsp; turmeric 0.25 tsp; sugar 0.5 tsp; mustard_oil 4 tbsp; salt 1.25 tsp
+softsoak poppy ~20
+grind poppy,green_chilli
+cube potato
+temper mustard_oil > nigella
+fry potato,turmeric,salt @7m
+pastein ^1
+veg @9l
+dry @3m
+! Drip a spoon of raw mustard oil on top with the sugar and mix. | పైన చెంచా పచ్చి ఆవనూనె, పంచదార వేసి కలపండి. | ऊपर एक चम्मच कच्चा सरसों तेल और चीनी डालकर मिलाएँ। | மேலே ஒரு ஸ்பூன் பச்சைக் கடுகு எண்ணெய், சர்க்கரை சேர்த்துக் கலக்கவும். | ಮೇಲೆ ಒಂದು ಚಮಚ ಹಸಿ ಸಾಸಿವೆ ಎಣ್ಣೆ, ಸಕ್ಕರೆ ಹಾಕಿ ಬೆರೆಸಿ.
+serve rice,biulidal
+* It makes everyone sleepy, so keep it for Sunday lunch. | తిన్నాక నిద్ర వస్తుంది, ఆదివారం మధ్యాహ్నానికి ఉంచండి. | खाकर सबको नींद आती है, इसे रविवार के लिए रखें। | சாப்பிட்டால் தூக்கம் வரும், ஞாயிறு மதியத்துக்கு வைக்கவும். | ತಿಂದರೆ ನಿದ್ದೆ ಬರುತ್ತದೆ, ಭಾನುವಾರ ಮಧ್ಯಾಹ್ನಕ್ಕೆ ಇಡಿ.
+# begun_bhaja | Bengali | ld | 1 10 10 4 | dry | 5A3A1E
+T Begun bhaja (fried brinjal rounds) | బేగున్ భాజా (వంకాయ వేపుడు) | बेगुन भाजा | பேகுன் பாஜா (கத்திரிக்காய் வறுவல்) | ಬೇಗುನ್ ಭಾಜಾ (ಬದನೆ ಫ್ರೈ)
+= brinjal 500 g; turmeric 0.75 tsp; chilli_powder 0.5 tsp; sugar 0.5 tsp; rice_flour 1 tbsp; mustard_oil 7 tbsp; salt 1.25 tsp
+! Cut the brinjal into rounds as thick as a finger. | వంకాయను వేలు మందం చక్రాలుగా కోయండి. | बैंगन को उँगली जितने मोटे गोल टुकड़ों में काटें। | கத்திரிக்காயை விரல் தடிமன் வட்டங்களாக நறுக்கவும். | ಬದನೆಯನ್ನು ಬೆರಳು ದಪ್ಪದ ಬಿಲ್ಲೆಗಳಾಗಿ ಕತ್ತರಿಸಿ.
+marinate brinjal > turmeric,chilli_powder,sugar,salt ~15
+! Dust with the rice flour just before frying. | వేయించే ముందు బియ్యప్పిండి చల్లండి. | तलने से ठीक पहले चावल का आटा छिड़कें। | வறுக்கும் முன் அரிசி மாவு தூவவும். | ಹುರಿಯುವ ಮೊದಲು ಅಕ್ಕಿ ಹಿಟ್ಟು ಉದುರಿಸಿ.
+panfry mustard_oil @9m
+serve rice,dal
+* mustardoil
+# kosha_mangsho | Bengali | ld | 2 20 60 5 | curry | 5E2A12
+T Kosha mangsho (slow mutton) | కోషా మాంగ్షో | कोषा मांगशो | கோஷா மாங்ஷோ | ಕೋಷಾ ಮಾಂಗ್ಶೊ
+= mutton 800 g; curd 150 g; onion 5 pc; ginger 25 g; garlic 12 pc; tomato 1 pc; potato 3 pc; turmeric 0.75 tsp; chilli_powder 1.5 tsp; cumin 1 tsp; coriander_powder 1 tbsp; clove 5 pc; cardamom 5 pc; cinnamon 1 pc; bay_leaf 2 pc; sugar 1 tsp; mustard_oil 7 tbsp; ghee 1 tbsp; garam_masala 0.5 tsp; salt 2 tsp
+marinate mutton > curd,ggpaste,turmeric,chilli_powder,salt ~2h
+aside mustard_oil > potato
+! Melt the sugar in the same oil until it is brown, then add the bay leaf, cloves, cardamom, cinnamon and cumin. @2m | అదే నూనెలో పంచదార ఎర్రగా కరిగించి, బిర్యానీ ఆకు, లవంగం, యాలకులు, దాల్చినచెక్క, జీలకర్ర వేయండి. | उसी तेल में चीनी भूरी होने तक पिघलाएँ, फिर तेजपत्ता, लौंग, इलायची, दालचीनी और जीरा डालें। | அதே எண்ணெயில் சர்க்கரையைப் பழுப்பாக உருக்கி, பிரிஞ்சி இலை, கிராம்பு, ஏலக்காய், பட்டை, சீரகம் சேர்க்கவும். | ಅದೇ ಎಣ್ಣೆಯಲ್ಲಿ ಸಕ್ಕರೆಯನ್ನು ಕಂದಾಗುವಂತೆ ಕರಗಿಸಿ, ಪಲಾವ್ ಎಲೆ, ಲವಂಗ, ಏಲಕ್ಕಿ, ಚಕ್ಕೆ, ಜೀರಿಗೆ ಹಾಕಿ.
+onion onion @11m
+! Add the mutton with the coriander powder and chopped tomato and stir and fry until the oil comes out and the meat turns dark. This is the kosha. @18l | మటన్, ధనియాల పొడి, టమాటా వేసి, నూనె తేలి ముక్క ముదురు రంగు వచ్చే వరకు కలుపుతూ వేయించండి. ఇదే కోషా. | मटन, धनिया पाउडर और टमाटर डालकर तेल छूटने और गोश्त गहरा होने तक भूनते रहें। यही कोषा है। | மட்டன், மல்லித்தூள், தக்காளி சேர்த்து எண்ணெய் பிரிந்து இறைச்சி அடர் நிறமாகும் வரை கிளறி வதக்கவும். இதுவே கோஷா. | ಮಟನ್, ಧನಿಯಾ ಪುಡಿ, ಟೊಮೆಟೊ ಹಾಕಿ ಎಣ್ಣೆ ಬಿಟ್ಟು ಮಾಂಸ ಗಾಢವಾಗುವವರೆಗೆ ಕಲಕುತ್ತಾ ಹುರಿಯಿರಿ. ಇದೇ ಕೋಷಾ.
+! Add two cups of hot water and the potatoes, cover and cook on the lowest flame until tender. @30l | రెండు కప్పుల వేడి నీళ్ళు, ఆలూ వేసి మూతపెట్టి సన్నని మంటపై మెత్తబడే వరకు ఉడికించండి. | दो कप गरम पानी और आलू डालें, ढककर सबसे धीमी आँच पर नरम होने तक पकाएँ। | இரண்டு கப் சுடுநீர், உருளை சேர்த்து மூடி, மிகச் சிறு தீயில் மென்மையாகும் வரை வேக வைக்கவும். | ಎರಡು ಕಪ್ ಬಿಸಿನೀರು, ಆಲೂ ಹಾಕಿ ಮುಚ್ಚಿ, ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish garam_masala,ghee
+serve luchi,rice
+* Kosha means to stir without mercy. The arm gets tired before the meat is ready. | కోషా అంటే ఆపకుండా కలపడం. మాంసం ఉడికేలోపు చెయ్యి అలసిపోతుంది. | कोषा यानी लगातार भूनना। गोश्त पकने से पहले हाथ थक जाता है। | கோஷா என்றால் விடாமல் கிளறுவது. இறைச்சி வேகும் முன் கை களைத்துவிடும். | ಕೋಷಾ ಅಂದರೆ ಬಿಡದೆ ಕಲಕುವುದು. ಮಾಂಸ ಬೇಯುವ ಮೊದಲೇ ಕೈ ಸೋಲುತ್ತದೆ.
+# chingri_malai | Bengali | ld | 1 15 20 4 | curry | F0C36A
+T Chingri malai curry (prawns) | చింగ్రి మలై కర్రీ (రొయ్యలు) | चिंगड़ी मलाई करी | சிங்ரி மலாய் கறி (இறால்) | ಚಿಂಗ್ರಿ ಮಲೈ ಕರಿ (ಸಿಗಡಿ)
+= prawns 500 g; coconut_milk 400 ml; onion 2 pc; ginger 15 g; green_chilli 4 pc; turmeric 0.5 tsp; chilli_powder 0.5 tsp; cardamom 4 pc; clove 4 pc; cinnamon 1 pc; bay_leaf 1 pc; sugar 1 tsp; mustard_oil 3 tbsp; ghee 1 tbsp; salt 1.5 tsp
+marinate prawns > turmeric,salt ~10
+aside mustard_oil > prawns
+temper mustard_oil > cardamom,clove,cinnamon,bay_leaf -
+! Grate the onions, add them with the ginger and fry until the water is gone and they are golden. @8m | ఉల్లిపాయలు తురిమి, అల్లంతో వేసి నీరు ఇగిరి బంగారు రంగు వచ్చే వరకు వేయించండి. | प्याज़ कद्दूकस करके अदरक के साथ डालें और पानी सूखकर सुनहरा होने तक भूनें। | வெங்காயத்தைத் துருவி, இஞ்சியுடன் சேர்த்து நீர் வற்றிப் பொன்னிறமாகும் வரை வதக்கவும். | ಈರುಳ್ಳಿ ತುರಿದು, ಶುಂಠಿಯೊಂದಿಗೆ ಹಾಕಿ ನೀರು ಆರಿ ಹೊಂಬಣ್ಣ ಬರುವವರೆಗೆ ಹುರಿಯಿರಿ.
+spice chilli_powder,sugar
+cocoin coconut_milk @5l
+back prawns,green_chilli @4l
+finish ghee
+serve rice
+* The heads of the prawns hold the best fat. Leave them on for guests. | రొయ్యల తలల్లోనే అసలు రుచి. అతిథులకు తలలతోనే వండండి. | झींगे के सिर में सबसे अच्छी चिकनाई होती है। मेहमानों के लिए सिर रहने दें। | இறால் தலையில்தான் சிறந்த சுவை. விருந்தினருக்குத் தலையோடு செய்யவும். | ಸಿಗಡಿ ತಲೆಯಲ್ಲೇ ಒಳ್ಳೆಯ ರುಚಿ. ಅತಿಥಿಗಳಿಗೆ ತಲೆಯೊಂದಿಗೇ ಮಾಡಿ.
+# shorshe_maach | Bengali | ld | 1 20 15 4 | curry | DDB32C
+T Shorshe maach (fish in mustard) | షోర్షే మాఛ్ (ఆవ చేప) | सरसों माछ | ஷோர்ஷே மாச் (கடுகு மீன்) | ಶೋರ್ಷೆ ಮಾಛ್ (ಸಾಸಿವೆ ಮೀನು)
+= fish 600 g; mustard 2 tbsp; poppy 1 tbsp; green_chilli 6 pc; curd 60 g; turmeric 0.75 tsp; nigella 0.5 tsp; mustard_oil 5 tbsp; salt 1.5 tsp
+marinate fish > turmeric,salt ~15
+softsoak mustard,poppy ~15
+! Grind the mustard, poppy seeds and two green chillies with a pinch of salt and very little water. | ఆవాలు, గసగసాలు, రెండు పచ్చిమిర్చి, చిటికెడు ఉప్పు, చాలా తక్కువ నీళ్ళతో రుబ్బండి. | सरसों, खसखस और दो हरी मिर्च को चुटकी नमक और बहुत कम पानी से पीसें। | கடுகு, கசகசா, இரண்டு பச்சை மிளகாயைச் சிட்டிகை உப்பு, மிகக் குறைந்த நீருடன் அரைக்கவும். | ಸಾಸಿವೆ, ಗಸಗಸೆ, ಎರಡು ಹಸಿಮೆಣಸನ್ನು ಚಿಟಿಕೆ ಉಪ್ಪು, ಬಹಳ ಕಡಿಮೆ ನೀರಿನೊಂದಿಗೆ ರುಬ್ಬಿ.
+aside mustard_oil > fish
+temper mustard_oil > nigella
+! Lower the flame, stir in the mustard paste, whisked curd and a cup and a half of water and bring just to a simmer. @3l | మంట తగ్గించి, ఆవ ముద్ద, గిలకొట్టిన పెరుగు, ఒకటిన్నర కప్పు నీళ్ళు వేసి మెల్లగా ఉడకనివ్వండి. | आँच धीमी करके सरसों का पेस्ट, फेंटा दही और डेढ़ कप पानी मिलाएँ और हल्का उबाल आने दें। | தீயைக் குறைத்து, கடுகு விழுது, அடித்த தயிர், ஒன்றரை கப் நீர் சேர்த்து லேசாகக் கொதிக்க விடவும். | ಉರಿ ಕಡಿಮೆ ಮಾಡಿ, ಸಾಸಿವೆ ಮಸಾಲೆ, ಕಲಕಿದ ಮೊಸರು, ಒಂದೂವರೆ ಕಪ್ ನೀರು ಹಾಕಿ ಮೆಲ್ಲಗೆ ಕುದಿಸಿ.
+slidein fish,green_chilli @7l
+! Drip a spoon of raw mustard oil on top and cover for five minutes. | పైన చెంచా పచ్చి ఆవనూనె వేసి ఐదు నిమిషాలు మూతపెట్టండి. | ऊपर एक चम्मच कच्चा सरसों तेल डालकर पाँच मिनट ढकें। | மேலே ஒரு ஸ்பூன் பச்சைக் கடுகு எண்ணெய் விட்டு ஐந்து நிமிடம் மூடவும். | ಮೇಲೆ ಒಂದು ಚಮಚ ಹಸಿ ಸಾಸಿವೆ ಎಣ್ಣೆ ಹಾಕಿ ಐದು ನಿಮಿಷ ಮುಚ್ಚಿ.
+serve rice
+* Salt and chilli in the grinder keep mustard from turning bitter. Hilsa in the rains, rohu all year. | ఉప్పు, మిర్చితో రుబ్బితే ఆవ చేదు రాదు. వర్షాల్లో పులస, మిగతా రోజుల్లో రోహు. | पीसते समय नमक और मिर्च डालने से सरसों कड़वी नहीं होती। बारिश में हिल्सा, साल भर रोहू। | உப்பும் மிளகாயும் சேர்த்து அரைத்தால் கடுகு கசக்காது. மழையில் ஹில்சா, ஆண்டு முழுவதும் ரோகு. | ಉಪ್ಪು, ಮೆಣಸು ಹಾಕಿ ರುಬ್ಬಿದರೆ ಸಾಸಿವೆ ಕಹಿಯಾಗದು. ಮಳೆಗಾಲದಲ್ಲಿ ಹಿಲ್ಸಾ, ವರ್ಷವಿಡೀ ರೋಹು.
+# doi_maach | Bengali | ld | 1 20 20 4 | curry | E8C98E
+T Doi maach (fish in yogurt) | దోయి మాఛ్ (పెరుగు చేప) | दोई माछ | தோய் மாச் (தயிர் மீன்) | ದೋಯ್ ಮಾಛ್ (ಮೊಸರು ಮೀನು)
+= fish 600 g; curd 250 g; onion 2 pc; ginger 15 g; garlic 5 pc; turmeric 0.5 tsp; chilli_powder 0.75 tsp; cardamom 3 pc; clove 3 pc; cinnamon 1 pc; bay_leaf 1 pc; raisin 15 g; cashew 20 g; sugar 1 tsp; green_chilli 3 pc; mustard_oil 5 tbsp; salt 1.5 tsp
+marinate fish > turmeric,salt ~15
+aside mustard_oil > fish
+softsoak cashew ~15
+! Grind the onions, ginger, garlic and cashews to a paste. | ఉల్లిపాయ, అల్లం, వెల్లుల్లి, జీడిపప్పు ముద్దగా రుబ్బండి. | प्याज़, अदरक, लहसुन और काजू का पेस्ट पीसें। | வெங்காயம், இஞ்சி, பூண்டு, முந்திரியை விழுதாக அரைக்கவும். | ಈರುಳ್ಳಿ, ಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಗೋಡಂಬಿ ರುಬ್ಬಿ.
+temper mustard_oil > cardamom,clove,cinnamon,bay_leaf -
+pastefry @8m
+spice chilli_powder
+curdcook curd @4l
+add sugar,raisin,green_chilli
+slidein fish @7l
+serve rice
+* Whisk the curd with a pinch of maida and it will never split. | పెరుగులో చిటికెడు మైదా కలిపి గిలకొడితే విరగదు. | दही को चुटकी भर मैदे के साथ फेंटें तो कभी नहीं फटेगा। | தயிரைச் சிட்டிகை மைதாவுடன் அடித்தால் திரியாது. | ಮೊಸರಿಗೆ ಚಿಟಿಕೆ ಮೈದಾ ಹಾಕಿ ಕಲಕಿದರೆ ಒಡೆಯದು.
+# bhoger_khichuri | Bengali | ld | 1 15 30 5 | rice | E5BB42
+T Bhoger khichuri | భోగేర్ ఖిచురి | भोगेर खिचुड़ी | போகேர் கிச்சுரி | ಭೋಗೇರ್ ಖಿಚುರಿ
+= rice 250 g; moong 200 g; potato 2 pc; cauliflower 200 g; peas 80 g; tomato 1 pc; ginger 15 g; green_chilli 3 pc; cumin 1.5 tsp; bay_leaf 2 pc; red_chilli 2 pc; clove 3 pc; cinnamon 1 pc; turmeric 0.75 tsp; sugar 2 tsp; mustard_oil 2 tbsp; ghee 2 tbsp; salt 2 tsp
+! Dry roast the moong dal until it smells nutty and turns golden, then wash it with the rice. @5l | పెసరపప్పు కమ్మటి వాసన వచ్చే వరకు వేయించి, బియ్యంతో కడగండి. | मूंग दाल को खुशबू आने और सुनहरा होने तक भूनें, फिर चावल के साथ धोएँ। | பாசிப்பருப்பை மணம் வரும் வரை பொன்னிறமாக வறுத்து, அரிசியுடன் கழுவவும். | ಹೆಸರುಬೇಳೆಯನ್ನು ಘಮ ಬರುವವರೆಗೆ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು, ಅಕ್ಕಿಯೊಂದಿಗೆ ತೊಳೆಯಿರಿ.
+temper mustard_oil > cumin,bay_leaf,red_chilli,clove,cinnamon
+raw gpaste,green_chilli
+fry potato,cauliflower,peas,tomato,turmeric @5m
+absorb rice,moong,sugar,salt ^8 @22l
+finish ghee
+serve labra,papad,tchutney
+* No onion, no garlic: this is the food of the Durga puja tent, on a leaf plate, in the rain. | ఉల్లి, వెల్లుల్లి ఉండవు: దుర్గాపూజ పందిట్లో ఆకు పళ్ళెంలో తినే ప్రసాదం. | न प्याज़, न लहसुन: यह दुर्गा पूजा के पंडाल का भोग है, पत्तल पर। | வெங்காயம், பூண்டு இல்லை: துர்கா பூஜைப் பந்தலில் இலைத் தட்டில் கிடைக்கும் பிரசாதம். | ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲ: ದುರ್ಗಾಪೂಜೆ ಪೆಂಡಾಲಿನಲ್ಲಿ ಎಲೆಯ ಮೇಲೆ ಸಿಗುವ ಪ್ರಸಾದ.
+# labra | Bengali | ld | 1 20 25 5 | dry | B9803A
+T Labra (mixed vegetables) | లాబ్‌డా | लाबड़ा | லாப்ரா | ಲಾಬ್ರಾ
+= pumpkin 250 g; brinjal 150 g; radish 1 pc; potato 2 pc; sweet_potato 1 pc; cabbage 150 g; panch_phoron 1.5 tsp; bay_leaf 2 pc; red_chilli 2 pc; ginger 15 g; cumin 1.5 tsp; turmeric 0.5 tsp; sugar 1.5 tsp; mustard_oil 4 tbsp; salt 1.75 tsp
+roastpowder cumin,red_chilli @2l
+cube pumpkin,brinjal,radish,potato,sweet_potato,cabbage
+temper mustard_oil > panch_phoron,bay_leaf
+raw gpaste
+fry veg,turmeric,salt @6m
+veg @14l
+add sugar,gpowder
+dry @3m
+serve khichuri,rice
+* Add no water. The pumpkin and cabbage bring their own. | నీళ్ళు పోయకండి. గుమ్మడి, క్యాబేజీలోనే నీరు ఉంటుంది. | पानी न डालें। कद्दू और पत्तागोभी अपना पानी लाते हैं। | நீர் ஊற்ற வேண்டாம். பூசணி, முட்டைக்கோஸ் நீர் விடும். | ನೀರು ಹಾಕಬೇಡಿ. ಕುಂಬಳ, ಎಲೆಕೋಸು ತಾವೇ ನೀರು ಬಿಡುತ್ತವೆ.
+# aloor_dom | Bengali | bld | 1 15 25 4 | curry | B5531C
+T Bengali aloor dom | ఆలూర్ దోమ్ | आलूर दोम | ஆலூர் தோம் | ಆಲೂರ್ ದೋಮ್
+= potato 6 pc; tomato 2 pc; ginger 15 g; hing 0.1 tsp; bay_leaf 1 pc; cumin 1 tsp; coriander_powder 1 tbsp; chilli_powder 1 tsp; turmeric 0.5 tsp; curd 50 g; sugar 1 tsp; garam_masala 0.5 tsp; mustard_oil 5 tbsp; ghee 1 tbsp; salt 1.5 tsp
+boil potato @13m
+aside mustard_oil > potato
+temper mustard_oil > cumin,bay_leaf,hing
+tomato tomato,gpaste @5m
+spice coriander_powder,chilli_powder,turmeric
+curdcook curd @3l
+boilin hotwater,potato,sugar,salt ^1
+simmer @7l
+finish garam_masala,ghee
+serve luchi
+* Small new potatoes in winter need no peeling at all. | చలికాలం చిన్న కొత్త ఆలూకి తొక్క తీయక్కర్లేదు. | सर्दियों के छोटे नए आलू छीलने की ज़रूरत नहीं। | குளிர்காலச் சின்ன புது உருளைக்குத் தோல் உரிக்க வேண்டாம். | ಚಳಿಗಾಲದ ಸಣ್ಣ ಹೊಸ ಆಲೂಗೆ ಸಿಪ್ಪೆ ತೆಗೆಯಬೇಕಿಲ್ಲ.
+# mochar_ghonto | Bengali | l | 3 30 25 4 | dry | 6E4326
+T Mochar ghonto (banana flower) | మోచార్ ఘోంటో (అరటి పువ్వు) | मोचार घोंटो (केले का फूल) | மோச்சார் கோண்டோ (வாழைப்பூ) | ಮೋಚಾರ್ ಘೋಂಟೊ (ಬಾಳೆ ಹೂವು)
+= banana_flower 1 pc; potato 2 pc; coconut 0.2 pc; ginger 15 g; cumin 1 tsp; bay_leaf 1 pc; coriander_powder 1 tsp; chilli_powder 0.75 tsp; turmeric 0.5 tsp; sugar 1 tsp; garam_masala 0.5 tsp; ghee 1 tbsp; mustard_oil 4 tbsp; salt 1.5 tsp
+! Take out the hard thread from every floret of the banana flower, chop fine and soak in turmeric water for half an hour. ~30 | అరటి పువ్వులోని ప్రతి రేకు నుండి గట్టి పోగు తీసి, సన్నగా తరిగి, పసుపు నీళ్ళలో అరగంట ఉంచండి. | केले के फूल की हर कली से सख्त रेशा निकालें, बारीक काटें और हल्दी के पानी में आधा घंटा भिगोएँ। | வாழைப்பூவின் ஒவ்வொரு பூவிலும் கடின நரம்பை எடுத்து, பொடியாக நறுக்கி, மஞ்சள் நீரில் அரை மணி நேரம் ஊற வைக்கவும். | ಬಾಳೆ ಹೂವಿನ ಪ್ರತಿ ಎಸಳಿನ ಗಟ್ಟಿ ನಾರು ತೆಗೆದು, ಸಣ್ಣಗೆ ಹೆಚ್ಚಿ, ಅರಿಶಿನ ನೀರಿನಲ್ಲಿ ಅರ್ಧ ಗಂಟೆ ನೆನೆಸಿ.
+boil banana_flower @11m
+cube potato
+temper mustard_oil > cumin,bay_leaf
+fry potato @7m
+raw gpaste
+spice coriander_powder,chilli_powder,turmeric
+! Add the boiled banana flower, coconut, sugar and salt, mash it lightly and cook dry. @9l | ఉడికిన అరటి పువ్వు, కొబ్బరి, పంచదార, ఉప్పు వేసి, కొంచెం మెదిపి పొడిగా వండండి. | उबला केले का फूल, नारियल, चीनी और नमक डालकर हल्का मसलें और सूखा पकाएँ। | வெந்த வாழைப்பூ, தேங்காய், சர்க்கரை, உப்பு சேர்த்து லேசாக மசித்து வற்ற வதக்கவும். | ಬೆಂದ ಬಾಳೆ ಹೂವು, ತೆಂಗು, ಸಕ್ಕರೆ, ಉಪ್ಪು ಹಾಕಿ ಸ್ವಲ್ಪ ಹಿಸುಕಿ ಒಣಗಿಸಿ.
+finish garam_masala,ghee
+serve rice
+* Oil your fingers before cleaning the flower, or they stay black for two days. | పువ్వు శుభ్రం చేసే ముందు వేళ్ళకు నూనె రాయండి, లేదంటే రెండు రోజులు నల్లగా ఉంటాయి. | फूल साफ़ करने से पहले उँगलियों पर तेल लगाएँ, वरना दो दिन काली रहेंगी। | பூவைச் சுத்தம் செய்யும் முன் விரலில் எண்ணெய் தடவவும், இல்லையெனில் இரண்டு நாள் கருப்பாக இருக்கும். | ಹೂವು ಬಿಡಿಸುವ ಮೊದಲು ಬೆರಳಿಗೆ ಎಣ್ಣೆ ಸವರಿ, ಇಲ್ಲದಿದ್ದರೆ ಎರಡು ದಿನ ಕಪ್ಪಾಗಿರುತ್ತದೆ.
+# ghugni | Bengali | bs | 1 15 25 4 | curry | C68A32
+T Ghugni (yellow peas) | ఘుగ్నీ | घुगनी | குக்னி | ಘುಗ್ನಿ
+= white_peas 250 g; potato 1 pc; onion 2 pc; tomato 1 pc; ginger 15 g; garlic 5 pc; coconut 0.1 pc; cumin 1 tsp; bay_leaf 1 pc; turmeric 0.5 tsp; chilli_powder 1 tsp; coriander_powder 1.5 tsp; tamarind 10 g; green_chilli 2 pc; coriander 10 g; mustard_oil 3 tbsp; salt 1.5 tsp
+soak white_peas ~8h
+pressure white_peas,turmeric,salt ^3/3 @10m
+cube potato
+temper mustard_oil > cumin,bay_leaf
+fry potato,coconut @5m
+onion onion @6m
+tomato tomato,ggpaste @4m
+spice chilli_powder,coriander_powder
+! Add the peas with their water and boil until thick enough to hold on a leaf plate. @9m | బఠాణీలు నీళ్ళతో వేసి, ఆకు పళ్ళెంలో నిలిచేంత చిక్కబడే వరకు ఉడికించండి. | मटर पानी समेत डालें और पत्तल पर टिकने लायक गाढ़ा होने तक पकाएँ। | பட்டாணியை நீருடன் சேர்த்து, இலைத் தட்டில் நிற்கும் அளவு கெட்டியாக வேக வைக்கவும். | ಬಟಾಣಿಯನ್ನು ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ, ಎಲೆಯ ಮೇಲೆ ನಿಲ್ಲುವಷ್ಟು ಗಟ್ಟಿಯಾಗಿಸಿ.
+top tamarind,green_chilli,coriander
+serve pav,luchi
+* Ask any Kolkata football crowd what they eat at half-time. | కోల్‌కతా ఫుట్‌బాల్ అభిమానులు విరామంలో తినేది ఇదే. | कोलकाता में फुटबॉल के हाफ़ टाइम पर यही खाया जाता है। | கொல்கத்தா கால்பந்து இடைவேளையில் இதுதான் உணவு. | ಕೋಲ್ಕತ್ತಾದ ಫುಟ್‌ಬಾಲ್ ವಿರಾಮದಲ್ಲಿ ಇದೇ ತಿಂಡಿ.
+# dhokar_dalna | Bengali | ld | 3 25 40 4 | curry | C77B2A
+T Dhokar dalna (lentil cakes in gravy) | ధోకార్ దాల్నా | धोकार दालना | தோக்கார் தால்னா | ಧೋಕಾರ್ ದಾಲ್ನಾ
+= chana_dal 250 g; potato 2 pc; tomato 1 pc; ginger 20 g; green_chilli 4 pc; cumin 1.5 tsp; hing 0.1 tsp; bay_leaf 1 pc; turmeric 0.75 tsp; coriander_powder 1.5 tsp; chilli_powder 0.75 tsp; sugar 1.5 tsp; garam_masala 0.5 tsp; ghee 1 tbsp; mustard_oil 8 tbsp; salt 1.75 tsp
+soak chana_dal ~5h
+wetgrind chana_dal,green_chilli,gpaste
+! Cook the paste with hing, half the turmeric, half the salt and sugar in two spoons of the oil until it leaves the pan. @8l | ఇంగువ, సగం పసుపు, సగం ఉప్పు, పంచదార, రెండు చెంచాల నూనెతో పిండి గిన్నె వదిలే వరకు కలుపుతూ ఉడికించండి. | हींग, आधी हल्दी, आधा नमक, चीनी और दो चम्मच तेल के साथ पेस्ट को कड़ाही छोड़ने तक पकाएँ। | பெருங்காயம், பாதி மஞ்சள், பாதி உப்பு, சர்க்கரை, இரண்டு ஸ்பூன் எண்ணெயுடன் விழுது சட்டியில் ஒட்டாமல் வரும் வரை கிளறவும். | ಇಂಗು, ಅರ್ಧ ಅರಿಶಿನ, ಅರ್ಧ ಉಪ್ಪು, ಸಕ್ಕರೆ, ಎರಡು ಚಮಚ ಎಣ್ಣೆಯೊಂದಿಗೆ ಹಿಟ್ಟು ಪಾತ್ರೆ ಬಿಡುವವರೆಗೆ ಕಾಯಿಸಿ.
+cut
+! Fry the diamond pieces and the potatoes brown in the rest of the oil and take them out. @9m | ముక్కలు, ఆలూ మిగతా నూనెలో ఎర్రగా వేయించి తీయండి. | टुकड़ों और आलू को बचे तेल में भूरा तलकर निकालें। | துண்டுகளையும் உருளையையும் மீதி எண்ணெயில் சிவக்க வறுத்து எடுக்கவும். | ತುಂಡುಗಳು ಮತ್ತು ಆಲೂವನ್ನು ಉಳಿದ ಎಣ್ಣೆಯಲ್ಲಿ ಕೆಂಪಗೆ ಹುರಿದು ತೆಗೆಯಿರಿ.
+temper mustard_oil > cumin,bay_leaf
+tomato tomato,coriander_powder,chilli_powder,turmeric @4m
+boilin hotwater,potato ^2.5 @9m
+! Slip in the lentil cakes only for the last three minutes. @3l | పప్పు ముక్కలు చివరి మూడు నిమిషాల్లోనే వేయండి. | दाल के टुकड़े सिर्फ़ आखिरी तीन मिनट में डालें। | பருப்புத் துண்டுகளைக் கடைசி மூன்று நிமிடம் மட்டும் சேர்க்கவும். | ಬೇಳೆ ತುಂಡುಗಳನ್ನು ಕೊನೆಯ ಮೂರು ನಿಮಿಷ ಮಾತ್ರ ಹಾಕಿ.
+finish garam_masala,ghee
+serve rice
+* Dhoka means a trick: guests think it is meat. | ధోకా అంటే మోసం: అతిథులు మాంసం అనుకుంటారు. | धोका यानी चकमा: मेहमान इसे गोश्त समझ लेते हैं। | தோக்கா என்றால் ஏமாற்று: விருந்தினர் இறைச்சி என்று நினைப்பார்கள். | ಧೋಕಾ ಅಂದರೆ ಮೋಸ: ಅತಿಥಿಗಳು ಮಾಂಸ ಎಂದುಕೊಳ್ಳುತ್ತಾರೆ.
+# kolkata_biryani | Bengali | ld | 3 30 70 5 | rice | E3B55A
+T Kolkata chicken biryani | కోల్‌కతా చికెన్ బిర్యానీ | कोलकाता चिकन बिरयानी | கொல்கத்தா சிக்கன் பிரியாணி | ಕೋಲ್ಕತ್ತಾ ಚಿಕನ್ ಬಿರಿಯಾನಿ
+= rice 500 g; chicken 750 g; potato 5 pc; egg 5 pc; onion 3 pc; curd 150 g; ginger 20 g; garlic 10 pc; clove 5 pc; cardamom 6 pc; cinnamon 1 pc; bay_leaf 2 pc; nutmeg 0.25 pc; pepper 0.5 tsp; chilli_powder 1 tsp; saffron 0.1 g; milk 60 ml; ghee 5 tbsp; oil 4 tbsp; salt 2.5 tsp
+brown oil > onion @9m
+powder cardamom,clove,cinnamon,nutmeg,pepper
+marinate chicken > curd,ggpaste,gpowder,chilli_powder,salt ~2h
+! Fry the big potato halves golden in the onion oil and take them out. @7m | పెద్ద ఆలూ ముక్కలు ఉల్లి వేయించిన నూనెలో ఎర్రగా వేయించి తీయండి. | बड़े आधे आलू प्याज़ वाले तेल में सुनहरे तलकर निकालें। | பெரிய உருளைப் பாதிகளை வெங்காய எண்ணெயில் பொன்னிறமாக வறுத்து எடுக்கவும். | ದೊಡ್ಡ ಅರ್ಧ ಆಲೂವನ್ನು ಈರುಳ್ಳಿ ಎಣ್ಣೆಯಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು ತೆಗೆಯಿರಿ.
+! Cook the chicken with half the fried onions and the potatoes in the same pot until nearly done. @18m | చికెన్, సగం వేయించిన ఉల్లి, ఆలూ అదే గిన్నెలో దాదాపు ఉడికించండి. | चिकन को आधे तले प्याज़ और आलू के साथ उसी बर्तन में लगभग पकाएँ। | சிக்கனைப் பாதி வறுத்த வெங்காயம், உருளையுடன் அதே பாத்திரத்தில் முக்கால் வேக்காடு வைக்கவும். | ಚಿಕನ್ ಅನ್ನು ಅರ್ಧ ಹುರಿದ ಈರುಳ್ಳಿ, ಆಲೂನೊಂದಿಗೆ ಅದೇ ಪಾತ್ರೆಯಲ್ಲಿ ಬಹುತೇಕ ಬೇಯಿಸಿ.
+eggs egg
+! Boil the soaked rice with the bay leaf and salt until three quarters done and drain. @7h | నానిన బియ్యం బిర్యానీ ఆకు, ఉప్పుతో ముప్పావు వంతు ఉడికించి వంచండి. | भीगे चावल को तेजपत्ता और नमक के साथ तीन-चौथाई पकाकर निथारें। | ஊறிய அரிசியைப் பிரிஞ்சி இலை, உப்புடன் முக்கால் பதம் வேக வைத்து வடிக்கவும். | ನೆನೆದ ಅಕ್ಕಿಯನ್ನು ಪಲಾವ್ ಎಲೆ, ಉಪ್ಪಿನೊಂದಿಗೆ ಮುಕ್ಕಾಲು ಬೇಯಿಸಿ ಬಸಿಯಿರಿ.
+! Layer the rice over the chicken with the eggs, saffron milk, the rest of the onions and the ghee. | చికెన్‌పై అన్నం పొర, గుడ్లు, కుంకుమపువ్వు పాలు, మిగతా ఉల్లి, నెయ్యి వేయండి. | चिकन पर चावल, अंडे, केसर वाला दूध, बचा प्याज़ और घी की परत लगाएँ। | சிக்கன் மேல் சாதம், முட்டை, குங்குமப்பூப் பால், மீதி வெங்காயம், நெய் அடுக்கவும். | ಚಿಕನ್ ಮೇಲೆ ಅನ್ನ, ಮೊಟ್ಟೆ, ಕೇಸರಿ ಹಾಲು, ಉಳಿದ ಈರುಳ್ಳಿ, ತುಪ್ಪ ಪದರವಾಗಿ ಹಾಕಿ.
+dum @22l
+serve raita
+* The potato is the star. In Kolkata people count potatoes, not chicken. | ఇందులో హీరో ఆలూ. కోల్‌కతాలో చికెన్ కాదు, ఆలూ లెక్కపెడతారు. | असली सितारा आलू है। कोलकाता में चिकन नहीं, आलू गिने जाते हैं। | உருளைதான் நட்சத்திரம். கொல்கத்தாவில் சிக்கனை அல்ல, உருளையை எண்ணுவார்கள். | ಆಲೂವೇ ತಾರೆ. ಕೋಲ್ಕತ್ತಾದಲ್ಲಿ ಚಿಕನ್ ಅಲ್ಲ, ಆಲೂ ಎಣಿಸುತ್ತಾರೆ.
+# kathi_roll | Bengali | sd | 2 25 25 4 | flat | C98A44
+T Kolkata egg chicken roll | కోల్‌కతా కాఠీ రోల్ | कोलकाता काठी रोल | கொல்கத்தா காத்தி ரோல் | ಕೋಲ್ಕತ್ತಾ ಕಾಠಿ ರೋಲ್
+= maida 280 g; egg 4 pc; chicken 350 g; curd 50 g; onion 2 pc; ginger 10 g; garlic 5 pc; chilli_powder 1 tsp; garam_masala 0.75 tsp; green_chilli 3 pc; lemon 1 pc; oil 7 tbsp; salt 1.75 tsp
+marinate chicken > curd,ggpaste,chilli_powder,garam_masala,salt ~30
+dough maida,oil,salt ~30
+sear chicken @11h
+! Roll the dough into thin rounds and half cook them on a hot tawa with oil. @7m | పిండిని పల్చగా వత్తి, వేడి పెనంపై నూనెతో సగం కాల్చండి. | आटे की पतली रोटियाँ बेलकर गरम तवे पर तेल से आधा सेंकें। | மாவை மெல்லியதாகத் தேய்த்து, சூடான தவாவில் எண்ணெயுடன் பாதி சுடவும். | ಹಿಟ್ಟನ್ನು ತೆಳ್ಳಗೆ ಲಟ್ಟಿಸಿ, ಬಿಸಿ ಕಾವಲಿಯಲ್ಲಿ ಎಣ್ಣೆಯೊಂದಿಗೆ ಅರ್ಧ ಬೇಯಿಸಿ.
+! Break an egg on the tawa, press the paratha on it and turn once it is set. @5m | పెనంపై గుడ్డు కొట్టి, పరాఠా దానిపై నొక్కి, గట్టిపడ్డాక తిప్పండి. | तवे पर अंडा तोड़ें, पराठा उस पर दबाएँ और जमने पर पलटें। | தவாவில் முட்டையை உடைத்து, பராத்தாவை அதன்மேல் அழுத்தி, உறைந்ததும் திருப்பவும். | ಕಾವಲಿಯ ಮೇಲೆ ಮೊಟ್ಟೆ ಒಡೆದು, ಪರೋಟಾ ಒತ್ತಿ, ಗಟ್ಟಿಯಾದ ಮೇಲೆ ತಿರುಗಿಸಿ.
+! Line it with chicken, sliced onions, green chillies and lemon juice, roll tight and wrap in paper. | చికెన్, ఉల్లి ముక్కలు, పచ్చిమిర్చి, నిమ్మరసం వేసి గట్టిగా చుట్టి కాగితంలో చుట్టండి. | चिकन, कटा प्याज़, हरी मिर्च और नींबू रस रखकर कसकर लपेटें और कागज़ में बाँधें। | சிக்கன், வெங்காயம், பச்சை மிளகாய், எலுமிச்சைச் சாறு வைத்து இறுக்கிச் சுருட்டி, தாளில் சுற்றவும். | ಚಿಕನ್, ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ನಿಂಬೆರಸ ಇಟ್ಟು ಬಿಗಿಯಾಗಿ ಸುತ್ತಿ ಕಾಗದದಲ್ಲಿ ಕಟ್ಟಿ.
+* A gentleman once asked for kebab without dirty fingers, and the roll was born. | చేతులు అంటకుండా కబాబ్ కావాలని ఒకరు అడిగితే రోల్ పుట్టింది. | किसी ने बिना हाथ गंदे किए कबाब माँगा, और रोल का जन्म हुआ। | கை அழுக்காகாமல் கபாப் கேட்டதால் ரோல் பிறந்தது. | ಕೈ ಅಂಟದಂತೆ ಕಬಾಬ್ ಕೇಳಿದಾಗ ರೋಲ್ ಹುಟ್ಟಿತು.
+# rosogolla | Bengali | s | 3 20 25 5 | bowl | F8F6F0
+T Rosogolla | రసగుల్లా | रसगुल्ला | ரசகுல்லா | ರಸಗುಲ್ಲಾ
+= milk 1.5 l; lemon 1.5 pc; sugar 400 g; rava 1 tsp; cardamom 2 pc
+! Boil the milk, switch off, wait two minutes and stir in the lemon juice until clear green water parts. | పాలు మరిగించి, దించి, రెండు నిమిషాల తర్వాత నిమ్మరసం వేసి విరగ్గొట్టండి. | दूध उबालें, आँच बंद करें, दो मिनट बाद नींबू रस डालकर फाड़ें, जब तक हरा पानी अलग न हो। | பாலைக் கொதிக்க வைத்து அணைத்து, இரண்டு நிமிடம் கழித்து எலுமிச்சைச் சாறு சேர்த்துத் திரிக்கவும். | ಹಾಲು ಕುದಿಸಿ ಆರಿಸಿ, ಎರಡು ನಿಮಿಷದ ನಂತರ ನಿಂಬೆರಸ ಹಾಕಿ ಒಡೆಸಿ.
+! Strain through a cloth, rinse with cold water and hang for half an hour. It should be moist, not dripping. ~30 | గుడ్డలో వడకట్టి, చల్లటి నీళ్ళతో కడిగి, అరగంట వేలాడదీయండి. తడిగా ఉండాలి, కారకూడదు. | कपड़े में छानें, ठंडे पानी से धोएँ और आधा घंटा लटकाएँ। नम रहे, टपके नहीं। | துணியில் வடித்து, குளிர்ந்த நீரில் கழுவி, அரை மணி தொங்க விடவும். ஈரமாக இருக்க வேண்டும், சொட்டக் கூடாது. | ಬಟ್ಟೆಯಲ್ಲಿ ಸೋಸಿ, ತಣ್ಣೀರಿನಲ್ಲಿ ತೊಳೆದು, ಅರ್ಧ ಗಂಟೆ ತೂಗಿಡಿ. ತೇವವಿರಲಿ, ತೊಟ್ಟಿಕ್ಕಬಾರದು.
+! Rub the chhena with the rava under your palm for ten minutes, until it feels like butter, and roll smooth balls without cracks. | ఆ ఛెనాను రవ్వతో అరచేతితో పది నిమిషాలు వెన్నలా అయ్యే వరకు రుద్ది, పగుళ్ళు లేని ఉండలు చేయండి. | छेने को सूजी के साथ हथेली से दस मिनट मसलें, मक्खन जैसा होने तक, और बिना दरार की गोलियाँ बनाएँ। | சென்னாவை ரவையுடன் உள்ளங்கையால் பத்து நிமிடம் வெண்ணெய் போலாகும் வரை தேய்த்து, விரிசல் இல்லா உருண்டை பிடிக்கவும். | ಛೆನ್ನಾವನ್ನು ರವೆಯೊಂದಿಗೆ ಅಂಗೈಯಿಂದ ಹತ್ತು ನಿಮಿಷ ಬೆಣ್ಣೆಯಂತಾಗುವವರೆಗೆ ಉಜ್ಜಿ, ಬಿರುಕಿಲ್ಲದ ಉಂಡೆ ಮಾಡಿ.
+! Boil the sugar and cardamom in six cups of water, drop in the balls, cover and boil hard. They double in size. @17h | పంచదార, యాలకులు ఆరు కప్పుల నీళ్ళలో మరిగించి, ఉండలు వేసి మూతపెట్టి బాగా మరిగించండి. రెట్టింపు అవుతాయి. | चीनी और इलायची छह कप पानी में उबालें, गोलियाँ डालें, ढककर तेज़ उबालें। वे दुगनी हो जाएँगी। | சர்க்கரை, ஏலக்காயை ஆறு கப் நீரில் கொதிக்க வைத்து, உருண்டைகளைப் போட்டு மூடி நன்றாகக் கொதிக்க விடவும். இரட்டிப்பாகும். | ಸಕ್ಕರೆ, ಏಲಕ್ಕಿಯನ್ನು ಆರು ಕಪ್ ನೀರಿನಲ್ಲಿ ಕುದಿಸಿ, ಉಂಡೆ ಹಾಕಿ ಮುಚ್ಚಿ ಜೋರಾಗಿ ಕುದಿಸಿ. ಎರಡು ಪಟ್ಟಾಗುತ್ತವೆ.
+chill ~2h
+* Drop one in a glass of water: if it sinks, it is ready. | ఒకటి నీళ్ళ గ్లాసులో వేయండి: మునిగితే అయినట్టే. | एक को पानी के गिलास में डालें: डूब जाए तो तैयार। | ஒன்றை நீர்க் குவளையில் போடவும்: மூழ்கினால் தயார். | ಒಂದನ್ನು ನೀರಿನ ಲೋಟಕ್ಕೆ ಹಾಕಿ: ಮುಳುಗಿದರೆ ಸಿದ್ಧ.
+# sandesh | Bengali | s | 2 15 15 5 | dry | F0E3C4
+T Sandesh | సందేశ్ | संदेश | சந்தேஷ் | ಸಂದೇಶ್
+= chhena 400 g; sugar 110 g; cardamom 3 pc; cashew 10 g; saffron 0.05 g ?
+! Knead the chhena on a plate with the heel of your hand until no grain is left. | ఛెనాను పళ్ళెంలో అరచేతితో గింజలు లేకుండా పిసకండి. | छेने को थाली में हथेली से तब तक मसलें जब तक दाना न रहे। | சென்னாவைத் தட்டில் உள்ளங்கையால் குருணை இல்லாமல் பிசையவும். | ಛೆನ್ನಾವನ್ನು ತಟ್ಟೆಯಲ್ಲಿ ಅಂಗೈಯಿಂದ ತರಿ ಇಲ್ಲದಂತೆ ನಾದಿ.
+! Cook it with the sugar on a very low flame, stirring, until it just gathers. Stop early or it turns dry. @9l | పంచదారతో చాలా సన్నని మంటపై కలుపుతూ దగ్గరపడే వరకు ఉడికించండి. ముందే దించండి, లేదంటే పొడిబారుతుంది. | चीनी के साथ बहुत धीमी आँच पर चलाते हुए बस इकट्ठा होने तक पकाएँ। जल्दी उतारें, नहीं तो सूख जाएगा। | சர்க்கரையுடன் மிகச் சிறு தீயில் கிளறி, திரண்டதும் இறக்கவும். தாமதித்தால் உலர்ந்துவிடும். | ಸಕ್ಕರೆಯೊಂದಿಗೆ ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕಲಕುತ್ತಾ ಒಟ್ಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ. ಬೇಗ ಇಳಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ಒಣಗುತ್ತದೆ.
+! Mix in the cardamom, press into small moulds and set a cashew on each. | యాలకులు కలిపి, చిన్న అచ్చుల్లో నొక్కి, పైన జీడిపప్పు పెట్టండి. | इलायची मिलाकर छोटे साँचों में दबाएँ और हर एक पर काजू लगाएँ। | ஏலக்காய் கலந்து, சிறு அச்சில் அழுத்தி, மேலே முந்திரி வைக்கவும். | ಏಲಕ್ಕಿ ಬೆರೆಸಿ, ಸಣ್ಣ ಅಚ್ಚಿನಲ್ಲಿ ಒತ್ತಿ, ಮೇಲೆ ಗೋಡಂಬಿ ಇಡಿ.
+* In winter use date-palm jaggery in place of sugar. Bengal waits all year for it. | చలికాలంలో పంచదార బదులు ఖర్జూర బెల్లం వాడండి. బెంగాల్ ఏడాదంతా ఎదురుచూస్తుంది. | सर्दियों में चीनी की जगह खजूर का गुड़ लें। बंगाल साल भर इसका इंतज़ार करता है। | குளிர்காலத்தில் சர்க்கரைக்குப் பதில் பேரீச்சை வெல்லம். வங்காளம் ஆண்டு முழுவதும் காத்திருக்கும். | ಚಳಿಗಾಲದಲ್ಲಿ ಸಕ್ಕರೆ ಬದಲು ಖರ್ಜೂರದ ಬೆಲ್ಲ. ಬಂಗಾಳ ವರ್ಷವಿಡೀ ಕಾಯುತ್ತದೆ.
+# mishti_doi | Bengali | s | 1 10 30 5 | bowl | E2B884
+T Mishti doi | మిష్టీ దోయి | मिष्टी दोई | மிஷ்டி தோய் | ಮಿಷ್ಟಿ ದೋಯ್
+= milk 1 l; curd 60 g; sugar 140 g
+! Boil the milk on a low flame until a third is gone. @20l | పాలు మూడో వంతు ఇగిరే వరకు సన్నని మంటపై మరిగించండి. | दूध को धीमी आँच पर एक तिहाई कम होने तक उबालें। | பாலை மூன்றில் ஒரு பங்கு வற்றும் வரை சிறு தீயில் காய்ச்சவும். | ಹಾಲನ್ನು ಮೂರನೇ ಒಂದು ಭಾಗ ಕಡಿಮೆಯಾಗುವವರೆಗೆ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕಾಯಿಸಿ.
+! Melt half the sugar in a dry pan until deep amber, pour it into the milk with the rest of the sugar and stir. @5m | సగం పంచదార పొడి గిన్నెలో ముదురు బంగారు రంగులో కరిగించి, మిగతా పంచదారతో పాలలో కలపండి. | आधी चीनी सूखे पैन में गहरे सुनहरे रंग तक पिघलाकर बाकी चीनी के साथ दूध में मिलाएँ। | பாதி சர்க்கரையை வெறும் சட்டியில் அடர் பொன்னிறமாக உருக்கி, மீதி சர்க்கரையுடன் பாலில் கலக்கவும். | ಅರ್ಧ ಸಕ್ಕರೆಯನ್ನು ಒಣ ಬಾಣಲೆಯಲ್ಲಿ ಗಾಢ ಹೊಂಬಣ್ಣಕ್ಕೆ ಕರಗಿಸಿ, ಉಳಿದ ಸಕ್ಕರೆಯೊಂದಿಗೆ ಹಾಲಿಗೆ ಬೆರೆಸಿ.
+! When it is as warm as a baby's bath, whisk in the curd and pour into clay cups. | గోరువెచ్చగా అయ్యాక పెరుగు కలిపి మట్టి కప్పుల్లో పోయండి. | गुनगुना होने पर दही फेंटकर मिलाएँ और मिट्टी के कुल्हड़ों में डालें। | வெதுவெதுப்பானதும் தயிரைக் கலந்து மண் கிண்ணங்களில் ஊற்றவும். | ಉಗುರುಬೆಚ್ಚಗಾದ ಮೇಲೆ ಮೊಸರು ಬೆರೆಸಿ ಮಣ್ಣಿನ ಬಟ್ಟಲಿಗೆ ಹಾಕಿ.
+! Wrap in a towel and leave in a warm corner until set. Don't shake it. ~8h | తువ్వాలు చుట్టి వెచ్చటి చోట గడ్డకట్టే వరకు ఉంచండి. కదపకండి. | तौलिए में लपेटकर गरम जगह जमने तक रखें। हिलाएँ नहीं। | துண்டில் சுற்றி வெதுவெதுப்பான இடத்தில் உறையும் வரை வைக்கவும். அசைக்க வேண்டாம். | ಟವೆಲ್ ಸುತ್ತಿ ಬೆಚ್ಚಗಿನ ಜಾಗದಲ್ಲಿ ಹೆಪ್ಪುಗಟ್ಟುವವರೆಗೆ ಇಡಿ. ಅಲುಗಾಡಿಸಬೇಡಿ.
+chill ~2h
+* clay
+# patishapta | Bengali | s | 2 20 25 5 | flat | EBD3A0
+T Patishapta (stuffed pancakes) | పాటిషాప్టా | पाटीशाप्ता | பாட்டிஷாப்டா | ಪಾಟಿಶಾಪ್ಟಾ
+= maida 100 g; rice_flour 60 g; rava 60 g; milk 350 ml; coconut 1 pc; jaggery 150 g; khoya 60 g; cardamom 3 pc; ghee 3 tbsp; salt 0.1 tsp
+! Whisk the maida, rice flour, rava, milk and salt to a thin batter. ~30 | మైదా, బియ్యప్పిండి, రవ్వ, పాలు, ఉప్పు పల్చటి పిండిగా కలపండి. | मैदा, चावल का आटा, रवा, दूध और नमक का पतला घोल फेंटें। | மைதா, அரிசி மாவு, ரவை, பால், உப்பை மெல்லிய மாவாக அடிக்கவும். | ಮೈದಾ, ಅಕ್ಕಿ ಹಿಟ್ಟು, ರವೆ, ಹಾಲು, ಉಪ್ಪನ್ನು ತೆಳು ಹಿಟ್ಟಾಗಿ ಕಲಕಿ.
+! Cook the coconut and jaggery until sticky, then mix in the khoya and cardamom. @9l | కొబ్బరి, బెల్లం అంటుకునే వరకు ఉడికించి, కోవా, యాలకులు కలపండి. | नारियल और गुड़ को चिपचिपा होने तक पकाएँ, फिर मावा और इलायची मिलाएँ। | தேங்காய், வெல்லத்தை ஒட்டும் வரை கிளறி, கோவா, ஏலக்காய் கலக்கவும். | ತೆಂಗು, ಬೆಲ್ಲವನ್ನು ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ, ಖೋವಾ, ಏಲಕ್ಕಿ ಬೆರೆಸಿ.
+crepe ghee @12m
+! Lay a finger of filling along one side and roll it up in the pan. | ఒక వైపు పూర్ణం పెట్టి పెనంలోనే చుట్టండి. | एक किनारे भरावन रखकर तवे पर ही लपेटें। | ஒரு ஓரத்தில் பூரணம் வைத்து தவாவிலேயே சுருட்டவும். | ಒಂದು ಬದಿಗೆ ಹೂರಣ ಇಟ್ಟು ಕಾವಲಿಯಲ್ಲೇ ಸುತ್ತಿ.
+* Made in January, when the new rice and the new jaggery meet. | జనవరిలో కొత్త బియ్యం, కొత్త బెల్లం వచ్చినప్పుడు చేస్తారు. | जनवरी में बनता है, जब नया चावल और नया गुड़ मिलते हैं। | ஜனவரியில் புது அரிசியும் புது வெல்லமும் வரும்போது செய்வது. | ಜನವರಿಯಲ್ಲಿ ಹೊಸ ಅಕ್ಕಿ, ಹೊಸ ಬೆಲ್ಲ ಬಂದಾಗ ಮಾಡುತ್ತಾರೆ.
+# khejur_chutney | Bengali | ld | 1 5 20 5 | bowl | 9C2F1A
+T Tomato date chutney | టమాటా ఖర్జూరం చట్నీ | टमाटर खजूर चटनी | தக்காளி பேரீச்சை சட்னி | ಟೊಮೆಟೊ ಖರ್ಜೂರ ಚಟ್ನಿ
+= tomato 6 pc; dates 60 g; raisin 20 g; sugar 80 g; ginger 10 g; panch_phoron 0.75 tsp; red_chilli 2 pc; mustard_oil 1 tbsp; salt 0.75 tsp
+temper mustard_oil > panch_phoron,red_chilli
+tomato tomato,ginger,salt @8m
+! Add the sugar, dates and raisins and cook until thick and shining. @9l | పంచదార, ఖర్జూరం, ఎండుద్రాక్ష వేసి చిక్కగా మెరిసే వరకు ఉడికించండి. | चीनी, खजूर और किशमिश डालकर गाढ़ा और चमकदार होने तक पकाएँ। | சர்க்கரை, பேரீச்சை, திராட்சை சேர்த்து கெட்டியாகப் பளபளக்கும் வரை வேக வைக்கவும். | ಸಕ್ಕರೆ, ಖರ್ಜೂರ, ಒಣದ್ರಾಕ್ಷಿ ಹಾಕಿ ಗಟ್ಟಿಯಾಗಿ ಹೊಳೆಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+cool
+servecool papad
+* It comes after the rice and before the sweet, to wake the tongue again. | అన్నం తర్వాత, స్వీట్ ముందు వస్తుంది, నాలుకను మళ్ళీ మేల్కొలపడానికి. | यह चावल के बाद और मिठाई से पहले आती है, जीभ को फिर जगाने के लिए। | சாதத்துக்குப் பின், இனிப்புக்கு முன் வரும், நாக்கை மீண்டும் எழுப்ப. | ಅನ್ನದ ನಂತರ, ಸಿಹಿಗೆ ಮೊದಲು ಬರುತ್ತದೆ, ನಾಲಿಗೆ ಮತ್ತೆ ಎಚ್ಚರಿಸಲು.

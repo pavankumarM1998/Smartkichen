@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_about">ಇಂದಿನ ಅಡುಗೆ, ಮೊದಲು ಬಳಸಬೇಕಾದದ್ದು</string>
+    <string name="widget_sample_title">ಇಂದು</string>
+    <string name="widget_sample_meals">ತಿಂಡಿ: ಅಕ್ಕಿ ರೊಟ್ಟಿ\nಮಧ್ಯಾಹ್ನ: ಬಿಸಿಬೇಳೆಬಾತ್\nರಾತ್ರಿ: ಮುದ್ದೆ, ಸೊಪ್ಪಿನ ಸಾರು</string>
+    <string name="widget_sample_soon">ಮೊದಲು ಬಳಸಿ: ಪಾಲಕ್, ಮೊಸರು</string>
+</resources>

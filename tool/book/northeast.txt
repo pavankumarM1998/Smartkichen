@@ -1,0 +1,201 @@
+# thukpa | North East | ld | 1 20 25 4 | soup | D29A4A
+T Vegetable thukpa (noodle soup) | థుక్పా (నూడుల్స్ సూప్) | थुक्पा | துக்பா (நூடுல்ஸ் சூப்) | ಥುಕ್ಪಾ (ನೂಡಲ್ಸ್ ಸೂಪ್)
+= pasta 250 g; carrot 2 pc; cabbage 150 g; beans 80 g; mushroom 100 g; spring_onion 60 g; tomato 1 pc; onion 1 pc; ginger 15 g; garlic 8 pc; green_chilli 3 pc; soy_sauce 2 tbsp; pepper 1 tsp; cumin 0.5 tsp; coriander 15 g; lemon 1 pc; oil 2 tbsp; salt 1.5 tsp
+! Boil long noodles or thin pasta until just done and rinse with cold water. @7h | పొడవు నూడుల్స్ లేదా సన్నటి పాస్తా ఉడికించి చల్లటి నీళ్ళతో కడగండి. | लंबे नूडल्स या पतला पास्ता बस पकने तक उबालें और ठंडे पानी से धोएँ। | நீள நூடுல்ஸ் அல்லது மெல்லிய பாஸ்தாவை வேக வைத்து, குளிர்ந்த நீரில் அலசவும். | ಉದ್ದ ನೂಡಲ್ಸ್ ಅಥವಾ ತೆಳು ಪಾಸ್ತಾ ಬೇಯಿಸಿ, ತಣ್ಣೀರಿನಲ್ಲಿ ತೊಳೆಯಿರಿ.
+grind tomato,ginger,garlic,green_chilli,cumin
+soft oil,onion @3m
+pastefry @4m
+fry carrot,cabbage,beans,mushroom @3h
+boilin hotwater,soy_sauce,pepper,salt ^6 @7m
+! Put noodles in each bowl and ladle the boiling soup over. Top with spring onions, coriander leaves and lemon. | గిన్నెల్లో నూడుల్స్ వేసి మరిగే సూప్ పోయండి. ఉల్లికాడలు, కొత్తిమీర, నిమ్మ వేయండి. | हर कटोरे में नूडल्स रखें और उबलता सूप डालें। हरा प्याज़, हरा धनिया और नींबू डालें। | கிண்ணங்களில் நூடுல்ஸ் போட்டு, கொதிக்கும் சூப் ஊற்றவும். வெங்காயத்தாள், கொத்தமல்லி, எலுமிச்சை சேர்க்கவும். | ಬಟ್ಟಲಿಗೆ ನೂಡಲ್ಸ್ ಹಾಕಿ, ಕುದಿಯುವ ಸೂಪ್ ಸುರಿಯಿರಿ. ಈರುಳ್ಳಿ ಸೊಪ್ಪು, ಕೊತ್ತಂಬರಿ, ನಿಂಬೆ ಹಾಕಿ.
+* In Tawang and Gangtok it is medicine for cold, rain and homesickness. | తవాంగ్, గాంగ్‌టక్‌లో చలికి, వానకి, ఇంటి బెంగకి ఇదే మందు. | तवांग और गंगटोक में यह ठंड, बारिश और घर की याद की दवा है। | தவாங், காங்டாக்கில் குளிர், மழை, வீட்டு ஏக்கத்துக்கு இதுவே மருந்து. | ತವಾಂಗ್, ಗ್ಯಾಂಗ್ಟಕ್‌ನಲ್ಲಿ ಚಳಿ, ಮಳೆ, ಮನೆಯ ನೆನಪಿಗೆ ಇದೇ ಮದ್ದು.
+# momos | North East | sd | 2 35 15 4 | dry | F2EADC
+T Chicken momos | చికెన్ మోమోలు | चिकन मोमो | சிக்கன் மோமோ | ಚಿಕನ್ ಮೊಮೊ
+= maida 300 g; chicken 350 g; onion 2 pc; spring_onion 40 g; cabbage 80 g; ginger 15 g; garlic 6 pc; pepper 0.75 tsp; soy_sauce 1 tbsp; butter 20 g; coriander 15 g; tomato 3 pc; red_chilli 6 pc; sesame 1 tbsp; salt 1.75 tsp
+dough maida,salt ~30
+! Mince the chicken and mix with the finely chopped onions, spring onions, cabbage, ginger, half the garlic, pepper, soy sauce, butter and coriander leaves. | చికెన్ కీమా, సన్నగా తరిగిన ఉల్లి, ఉల్లికాడలు, క్యాబేజీ, అల్లం, సగం వెల్లుల్లి, మిరియాలు, సోయా సాస్, వెన్న, కొత్తిమీర కలపండి. | चिकन कीमा में बारीक प्याज़, हरा प्याज़, पत्तागोभी, अदरक, आधा लहसुन, काली मिर्च, सोया सॉस, मक्खन और हरा धनिया मिलाएँ। | சிக்கன் கீமாவில் வெங்காயம், வெங்காயத்தாள், முட்டைக்கோஸ், இஞ்சி, பாதி பூண்டு, மிளகு, சோயா சாஸ், வெண்ணெய், கொத்தமல்லி கலக்கவும். | ಚಿಕನ್ ಕೀಮಾಗೆ ಈರುಳ್ಳಿ, ಈರುಳ್ಳಿ ಸೊಪ್ಪು, ಎಲೆಕೋಸು, ಶುಂಠಿ, ಅರ್ಧ ಬೆಳ್ಳುಳ್ಳಿ, ಮೆಣಸು, ಸೋಯಾ ಸಾಸ್, ಬೆಣ್ಣೆ, ಕೊತ್ತಂಬರಿ ಬೆರೆಸಿ.
+! Roll palm-size rounds, thinner at the edge. Put a spoon of filling in the middle and pleat it shut like a purse. | అంచులు పల్చగా అరచేతి సైజు పూరీలు వత్తి, మధ్యలో చెంచా పూర్ణం పెట్టి సంచిలా మడతలు వేసి మూయండి. | हथेली जितनी पूरियाँ बेलें, किनारे पतले। बीच में एक चम्मच भरावन रखकर पोटली जैसी चुन्नटें डालें। | உள்ளங்கை அளவு வட்டங்கள், ஓரம் மெல்லியதாகத் தேய்த்து, நடுவில் பூரணம் வைத்துப் பை போல் மடித்து மூடவும். | ಅಂಗೈ ಗಾತ್ರದ ಪೂರಿ, ಅಂಚು ತೆಳ್ಳಗೆ ಲಟ್ಟಿಸಿ, ನಡುವೆ ಹೂರಣ ಇಟ್ಟು ಚೀಲದಂತೆ ನೆರಿಗೆ ಹಾಕಿ ಮುಚ್ಚಿ.
+steam @12h -
+! For the chutney boil the tomatoes and red chillies, then grind with the sesame, the rest of the garlic and salt. @7m | చట్నీకి టమాటాలు, ఎండుమిర్చి ఉడికించి, నువ్వులు, మిగతా వెల్లుల్లి, ఉప్పుతో రుబ్బండి. | चटनी के लिए टमाटर और सूखी मिर्च उबालें, फिर तिल, बचे लहसुन और नमक के साथ पीसें। | சட்னிக்குத் தக்காளி, காய்ந்த மிளகாயை வேக வைத்து, எள், மீதிப் பூண்டு, உப்புடன் அரைக்கவும். | ಚಟ್ನಿಗೆ ಟೊಮೆಟೊ, ಒಣಮೆಣಸು ಬೇಯಿಸಿ, ಎಳ್ಳು, ಉಳಿದ ಬೆಳ್ಳುಳ್ಳಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ರುಬ್ಬಿ.
+* Bite a small hole first and drink the soup inside. Then eat. | ముందు చిన్నగా కొరికి లోపలి రసం తాగండి. తర్వాత తినండి. | पहले छोटा-सा काटकर अंदर का रस पिएँ, फिर खाएँ। | முதலில் சிறிது கடித்து உள்ளிருக்கும் சாற்றைக் குடிக்கவும். பிறகு சாப்பிடவும். | ಮೊದಲು ಸ್ವಲ್ಪ ಕಚ್ಚಿ ಒಳಗಿನ ರಸ ಕುಡಿಯಿರಿ. ನಂತರ ತಿನ್ನಿ.
+# masor_tenga | North East | ld | 1 15 20 4 | curry | D9662A
+T Masor tenga (Assamese sour fish) | మాసోర్ టెంగా (అస్సాం పుల్ల చేప) | मासोर टेंगा (असमिया खट्टी मछली) | மாசோர் டெங்கா (அசாம் புளிப்பு மீன்) | ಮಾಸೋರ್ ಟೆಂಗಾ (ಅಸ್ಸಾಂ ಹುಳಿ ಮೀನು)
+= fish 600 g; tomato 5 pc; lemon 1 pc; bottle_gourd 200 g ?; methi_seed 0.5 tsp; turmeric 0.75 tsp; green_chilli 4 pc; coriander 15 g; mustard_oil 5 tbsp; salt 1.5 tsp
+marinate fish > turmeric,salt ~10
+aside mustard_oil > fish
+temper mustard_oil > methi_seed
+tomato tomato,green_chilli @8m
+boilin hotwater ^3 @6m
+slidein fish @6m
+lemon lemon
+finish coriander
+serve rice
+* Light, sour, no onion, no garlic: the everyday curry of an Assam summer. | తేలిక, పులుపు, ఉల్లి వెల్లుల్లి లేవు: అస్సాం వేసవి రోజువారీ కూర. | हल्की, खट्टी, न प्याज़ न लहसुन: असम की गर्मियों की रोज़ की करी। | லேசானது, புளிப்பு, வெங்காயம் பூண்டு இல்லை: அசாம் கோடையின் தினசரிக் குழம்பு. | ಹಗುರ, ಹುಳಿ, ಈರುಳ್ಳಿ ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲ: ಅಸ್ಸಾಂ ಬೇಸಿಗೆಯ ದಿನನಿತ್ಯದ ಸಾರು.
+# papaya_khar | North East | l | 1 15 20 4 | curry | C9CDA0
+T Omitar khar (papaya khar) | ఒమితార్ ఖార్ (బొప్పాయి కూర) | ओमितार खार (पपीता) | ஓமிதார் கார் (பப்பாளிக்காய்) | ಓಮಿತಾರ್ ಖಾರ್ (ಪಪ್ಪಾಯಿ ಕಾಯಿ)
+= papaya 600 g; moong 40 g; mustard 0.5 tsp; ginger 10 g; green_chilli 3 pc; baking_soda 0.25 tsp; mustard_oil 2 tbsp; salt 1.25 tsp
+! Peel the raw papaya and cut it into thin small slices. Soak the moong dal. ~15 | పచ్చి బొప్పాయి తొక్క తీసి చిన్న సన్నని ముక్కలు కోయండి. పెసరపప్పు నానబెట్టండి. | कच्चा पपीता छीलकर पतले छोटे टुकड़े काटें। मूंग दाल भिगोएँ। | பப்பாளிக்காயைத் தோலுரித்து மெல்லிய சிறு துண்டுகளாக நறுக்கவும். பாசிப்பருப்பை ஊற வைக்கவும். | ಪಪ್ಪಾಯಿ ಕಾಯಿ ಸಿಪ್ಪೆ ತೆಗೆದು ತೆಳು ಸಣ್ಣ ಹೋಳು ಮಾಡಿ. ಹೆಸರುಬೇಳೆ ನೆನೆಸಿ.
+temper mustard_oil > mustard,green_chilli
+fry papaya,moong,salt @5m
+! Add the baking soda in place of banana-ash water, with a cup and a half of water. Cover and cook until it falls apart. @14l | అరటి బూడిద నీళ్ళ బదులు వంట సోడా, ఒకటిన్నర కప్పు నీళ్ళు వేసి మూతపెట్టి మెత్తగా ఉడికించండి. | केले की राख के पानी की जगह खाने का सोडा और डेढ़ कप पानी डालें। ढककर गलने तक पकाएँ। | வாழைச் சாம்பல் நீருக்குப் பதில் சமையல் சோடா, ஒன்றரை கப் நீர் சேர்த்து மூடிக் குழைய வேக வைக்கவும். | ಬಾಳೆ ಬೂದಿ ನೀರಿನ ಬದಲು ಅಡುಗೆ ಸೋಡಾ, ಒಂದೂವರೆ ಕಪ್ ನೀರು ಹಾಕಿ ಮುಚ್ಚಿ ಕರಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Finish with crushed ginger and a spoon of raw mustard oil. | దంచిన అల్లం, చెంచా పచ్చి ఆవనూనెతో ముగించండి. | कुटी अदरक और एक चम्मच कच्चे सरसों तेल से खत्म करें। | இடித்த இஞ்சி, ஒரு ஸ்பூன் பச்சைக் கடுகு எண்ணெயுடன் முடிக்கவும். | ಜಜ್ಜಿದ ಶುಂಠಿ, ಒಂದು ಚಮಚ ಹಸಿ ಸಾಸಿವೆ ಎಣ್ಣೆಯೊಂದಿಗೆ ಮುಗಿಸಿ.
+serve rice
+* An Assamese lunch always opens with khar. They even call themselves khar-khowa, khar eaters. | అస్సామీ భోజనం ఖార్‌తోనే మొదలవుతుంది. తమను తాము ఖార్-ఖోవా అంటారు. | असमिया भोजन हमेशा खार से शुरू होता है। वे खुद को खार-खोवा कहते हैं। | அசாமிய உணவு காரில்தான் தொடங்கும். தங்களைக் கார்-கோவா என்பார்கள். | ಅಸ್ಸಾಮಿ ಊಟ ಖಾರ್‌ನಿಂದಲೇ ಆರಂಭ. ತಮ್ಮನ್ನು ಖಾರ್-ಖೋವಾ ಎನ್ನುತ್ತಾರೆ.
+# aloo_pitika | North East | ld | 1 5 15 3 | dry | E9D7A0
+T Aloo pitika | ఆలూ పిటికా | आलू पिटिका | ஆலு பிட்டிகா | ಆಲೂ ಪಿಟಿಕಾ
+= potato 5 pc; onion 1 pc; green_chilli 3 pc; coriander 15 g; egg 1 pc ?; mustard_oil 2 tbsp; salt 1 tsp
+boil potato @14m
+! Mash the warm potatoes with the chopped onion, green chillies, coriander leaves, raw mustard oil and salt. | వెచ్చటి ఆలూను ఉల్లి, పచ్చిమిర్చి, కొత్తిమీర, పచ్చి ఆవనూనె, ఉప్పుతో మెదపండి. | गरम आलू को प्याज़, हरी मिर्च, हरे धनिये, कच्चे सरसों तेल और नमक के साथ मसलें। | சூடான உருளையை வெங்காயம், பச்சை மிளகாய், கொத்தமல்லி, பச்சைக் கடுகு எண்ணெய், உப்புடன் மசிக்கவும். | ಬಿಸಿ ಆಲೂವನ್ನು ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಕೊತ್ತಂಬರಿ, ಹಸಿ ಸಾಸಿವೆ ಎಣ್ಣೆ, ಉಪ್ಪಿನೊಂದಿಗೆ ಹಿಸುಕಿ.
+serve rice,dal
+* Boil the potatoes in the rice pot itself: one flame, dinner done. | ఆలూను అన్నం గిన్నెలోనే ఉడికించండి: ఒకే మంట, భోజనం రెడీ. | आलू चावल के बर्तन में ही उबालें: एक चूल्हा, खाना तैयार। | உருளையைச் சோற்றுப் பானையிலேயே வேக வைக்கவும்: ஒரே தீ, உணவு தயார். | ಆಲೂವನ್ನು ಅನ್ನದ ಪಾತ್ರೆಯಲ್ಲೇ ಬೇಯಿಸಿ: ಒಂದೇ ಉರಿ, ಊಟ ಸಿದ್ಧ.
+# patot_maas | North East | ld | 1 20 20 4 | dry | 9A8A3A
+T Patot diya maas (fish in banana leaf) | పాటోట్ దియా మాస్ (అరటి ఆకు చేప) | पातोत दिया मास | பாதோட் தியா மாஸ் (வாழை இலை மீன்) | ಪಾತೋಟ್ ದಿಯಾ ಮಾಸ್ (ಬಾಳೆ ಎಲೆ ಮೀನು)
+= fish 600 g; mustard 2 tbsp; green_chilli 5 pc; garlic 5 pc; ginger 10 g; turmeric 0.5 tsp; coriander 15 g; lemon 1 pc; mustard_oil 3 tbsp; salt 1.5 tsp
+grind mustard,green_chilli,garlic,ginger
+marinate fish > ground,turmeric,coriander,lemon,mustard_oil,salt ~20
+leaf
+! Roast the parcels in embers or on a hot tawa, turning once, until the leaf is charred. @16m | పొట్లాలను నిప్పులపై లేదా వేడి పెనంపై, ఒకసారి తిప్పి, ఆకు మాడే వరకు కాల్చండి. | पोटलियों को अंगारों या गरम तवे पर, एक बार पलटकर, पत्ता जलने तक सेंकें। | பொட்டலங்களை நெருப்பில் அல்லது சூடான தவாவில், ஒரு முறை திருப்பி, இலை கருகும் வரை சுடவும். | ಪೊಟ್ಟಣಗಳನ್ನು ಕೆಂಡ ಅಥವಾ ಬಿಸಿ ಕಾವಲಿಯಲ್ಲಿ, ಒಮ್ಮೆ ತಿರುಗಿಸಿ, ಎಲೆ ಸುಡುವವರೆಗೆ ಬೇಯಿಸಿ.
+serve rice
+* freshfish
+# koldil_chicken | North East | ld | 2 25 30 4 | curry | 7A4A2A
+T Koldil chicken (banana flower) | కోల్‌దిల్ చికెన్ (అరటి పువ్వు) | कोलदिल चिकन (केले का फूल) | கோல்தில் சிக்கன் (வாழைப்பூ) | ಕೋಲ್‌ದಿಲ್ ಚಿಕನ್ (ಬಾಳೆ ಹೂವು)
+= chicken 600 g; banana_flower 1 pc; onion 2 pc; ginger 15 g; garlic 8 pc; pepper 1.5 tsp; cumin 1 tsp; turmeric 0.5 tsp; green_chilli 3 pc; bay_leaf 1 pc; mustard_oil 5 tbsp; salt 1.75 tsp
+! Clean the banana flower, chop it fine and boil it with a pinch of turmeric. Drain and mash lightly. @9m | అరటి పువ్వు శుభ్రం చేసి, సన్నగా తరిగి, చిటికెడు పసుపుతో ఉడికించండి. వంపి కొంచెం మెదపండి. | केले का फूल साफ़ करके बारीक काटें और चुटकी हल्दी के साथ उबालें। निथारकर हल्का मसलें। | வாழைப்பூவைச் சுத்தம் செய்து, பொடியாக நறுக்கி, சிட்டிகை மஞ்சளுடன் வேக வைக்கவும். வடித்து லேசாக மசிக்கவும். | ಬಾಳೆ ಹೂವು ಶುದ್ಧ ಮಾಡಿ, ಸಣ್ಣಗೆ ಹೆಚ್ಚಿ, ಚಿಟಿಕೆ ಅರಿಶಿನದೊಂದಿಗೆ ಬೇಯಿಸಿ. ಬಸಿದು ಸ್ವಲ್ಪ ಹಿಸುಕಿ.
+temper mustard_oil > bay_leaf,cumin
+onion onion @7m
+raw ggpaste,green_chilli
+sear chicken,turmeric,salt @7h
+add banana_flower,pepper
+meat @16l
+serve rice
+* Black pepper, not chilli, gives the heat here. | ఇక్కడ కారం మిరియాలది, మిరపది కాదు. | यहाँ तीखापन काली मिर्च का है, लाल मिर्च का नहीं। | இங்கே காரம் மிளகால், மிளகாயால் அல்ல. | ಇಲ್ಲಿ ಖಾರ ಕರಿಮೆಣಸಿನದು, ಮೆಣಸಿನಕಾಯಿಯದಲ್ಲ.
+# naga_pork_bamboo | North East | ld | 1 15 50 5 | curry | 7C3318
+T Naga pork with bamboo shoot | నాగా పోర్క్, వెదురు చిగురు | नागा पोर्क, बाँस की कोंपल | நாகா பன்றி இறைச்சி, மூங்கில் குருத்து | ನಾಗಾ ಪೋರ್ಕ್, ಬಿದಿರು ಕಳಲೆ
+= pork 750 g; bamboo_shoot 200 g; red_chilli 8 pc; garlic 14 pc; ginger 25 g; tomato 2 pc; salt 1.75 tsp
+! Put the pork in a pot with the salt and one cup of water, cover and cook in its own fat. There is no oil in this dish. @28m | పోర్క్, ఉప్పు, కప్పు నీళ్ళు గిన్నెలో వేసి మూతపెట్టి సొంత కొవ్వులోనే ఉడికించండి. ఇందులో నూనె లేదు. | पोर्क को नमक और एक कप पानी के साथ बर्तन में रखें, ढककर अपनी ही चर्बी में पकाएँ। इसमें तेल नहीं है। | பன்றி இறைச்சியை உப்பு, ஒரு கப் நீருடன் மூடி, அதன் கொழுப்பிலேயே வேக வைக்கவும். இதில் எண்ணெய் இல்லை. | ಪೋರ್ಕ್ ಅನ್ನು ಉಪ್ಪು, ಒಂದು ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಮುಚ್ಚಿ, ಅದರ ಕೊಬ್ಬಿನಲ್ಲೇ ಬೇಯಿಸಿ. ಇದರಲ್ಲಿ ಎಣ್ಣೆ ಇಲ್ಲ.
+coarse red_chilli,garlic,ginger
+add ground,tomato
+fry bamboo_shoot @8m
+boilin hotwater ^1.5
+meat @16l
+serve rice,greens
+* With real Naga king chilli, one is enough for the whole pot. | అసలు నాగా రాజ మిర్చి అయితే గిన్నె మొత్తానికి ఒక్కటి చాలు. | असली नागा राजा मिर्च हो तो पूरी हांडी के लिए एक काफ़ी है। | உண்மையான நாகா ராஜ மிளகாய் என்றால் பானை முழுவதற்கும் ஒன்று போதும். | ನಿಜವಾದ ನಾಗಾ ರಾಜ ಮೆಣಸಾದರೆ ಇಡೀ ಮಡಕೆಗೆ ಒಂದೇ ಸಾಕು.
+# galho | North East | ld | 1 10 25 4 | bowl | A9B57A
+T Galho (Naga rice and greens) | గల్హో (నాగా అన్నం) | गल्हो (नागा खिचड़ी) | கல்ஹோ (நாகா சோறு) | ಗಲ್ಹೋ (ನಾಗಾ ಅನ್ನ)
+= rice 200 g; mustard_greens 200 g; tomato 2 pc; chicken 250 g; garlic 8 pc; ginger 15 g; green_chilli 4 pc; spring_onion 40 g; pepper 0.5 tsp; salt 1.5 tsp
+! Boil the chicken in small pieces with seven cups of water, ginger, garlic and salt. @9m | చిన్న చికెన్ ముక్కలు ఏడు కప్పుల నీళ్ళు, అల్లం, వెల్లుల్లి, ఉప్పుతో ఉడికించండి. | चिकन के छोटे टुकड़े सात कप पानी, अदरक, लहसुन और नमक के साथ उबालें। | சிறு சிக்கன் துண்டுகளை ஏழு கப் நீர், இஞ்சி, பூண்டு, உப்புடன் வேக வைக்கவும். | ಸಣ್ಣ ಚಿಕನ್ ತುಂಡುಗಳನ್ನು ಏಳು ಕಪ್ ನೀರು, ಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ಬೇಯಿಸಿ.
+! Add the rice, tomatoes and green chillies and cook until soft and soupy. @13m | బియ్యం, టమాటా, పచ్చిమిర్చి వేసి మెత్తగా జారుగా ఉడికించండి. | चावल, टमाटर और हरी मिर्च डालकर नरम और पतला पकाएँ। | அரிசி, தக்காளி, பச்சை மிளகாய் சேர்த்துக் குழைய நீர்க்க வேக வைக்கவும். | ಅಕ್ಕಿ, ಟೊಮೆಟೊ, ಹಸಿಮೆಣಸು ಹಾಕಿ ಮೃದುವಾಗಿ ತೆಳ್ಳಗೆ ಬೇಯಿಸಿ.
+wilt mustard_greens
+top spring_onion,pepper
+* Any greens from the garden may jump in. The pot forgives everything. | తోటలోని ఏ ఆకుకూరైనా వేయండి. ఈ కుండ అన్నీ క్షమిస్తుంది. | बगीचे का कोई भी साग डाल दें। यह हांडी सब माफ़ करती है। | தோட்டத்து எந்தக் கீரையும் சேரலாம். இந்தப் பானை எல்லாம் மன்னிக்கும். | ತೋಟದ ಯಾವ ಸೊಪ್ಪಾದರೂ ಹಾಕಿ. ಈ ಮಡಕೆ ಎಲ್ಲವನ್ನೂ ಕ್ಷಮಿಸುತ್ತದೆ.
+# eromba | North East | ld | 1 10 20 4 | bowl | A9682F
+T Eromba (Manipuri mash) | ఎరోంబా | एरोम्बा | எரோம்பா | ಎರೋಂಬಾ
+= potato 3 pc; taro 150 g; beans 80 g; bamboo_shoot 80 g; dry_fish 30 g; red_chilli 8 pc; onion 1 pc; coriander 20 g; salt 1 tsp
+! Boil the potatoes, taro, beans and bamboo shoot with the red chillies until very soft. Keep the water. @17m | ఆలూ, చామదుంప, బీన్స్, వెదురు చిగురు, ఎండుమిర్చి బాగా మెత్తగా ఉడికించండి. నీళ్ళు ఉంచండి. | आलू, अरबी, बीन्स और बाँस की कोंपल को सूखी मिर्च के साथ बहुत नरम उबालें। पानी रखें। | உருளை, சேப்பங்கிழங்கு, பீன்ஸ், மூங்கில் குருத்தைக் காய்ந்த மிளகாயுடன் நன்றாக வேக வைக்கவும். நீரை வைக்கவும். | ಆಲೂ, ಕೆಸುವಿನ ಗಡ್ಡೆ, ಬೀನ್ಸ್, ಕಳಲೆಯನ್ನು ಒಣಮೆಣಸಿನೊಂದಿಗೆ ಚೆನ್ನಾಗಿ ಬೇಯಿಸಿ. ನೀರು ಇಡಿ.
+! Toast the dry fish on a flame until it smells smoky and pound it with the boiled chillies and salt. @2l | ఎండు చేపను మంటపై కాల్చి, ఉడికిన మిర్చి, ఉప్పుతో దంచండి. | सूखी मछली को आँच पर धुएँ की महक आने तक सेंकें और उबली मिर्च व नमक के साथ कूटें। | கருவாட்டைத் தீயில் புகை மணம் வரும் வரை சுட்டு, வெந்த மிளகாய், உப்புடன் இடிக்கவும். | ಒಣ ಮೀನನ್ನು ಉರಿಯಲ್ಲಿ ಹೊಗೆ ವಾಸನೆ ಬರುವವರೆಗೆ ಸುಟ್ಟು, ಬೆಂದ ಮೆಣಸು, ಉಪ್ಪಿನೊಂದಿಗೆ ಕುಟ್ಟಿ.
+! Mash the vegetables into it with a little of their water. Top with raw onion and coriander leaves. | కూరగాయలను కొంచెం నీళ్ళతో అందులో మెదపండి. పైన పచ్చి ఉల్లి, కొత్తిమీర వేయండి. | सब्ज़ियों को थोड़े पानी के साथ इसमें मसलें। ऊपर कच्चा प्याज़ और हरा धनिया डालें। | காய்களைச் சிறிது நீருடன் அதில் மசிக்கவும். மேலே வெங்காயம், கொத்தமல்லி தூவவும். | ತರಕಾರಿಯನ್ನು ಸ್ವಲ್ಪ ನೀರಿನೊಂದಿಗೆ ಅದರಲ್ಲಿ ಹಿಸುಕಿ. ಮೇಲೆ ಹಸಿ ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿ ಹಾಕಿ.
+serve rice
+* In Manipur they use fermented ngari. It smells loud and tastes wonderful. | మణిపూర్‌లో పులియబెట్టిన న్గారీ వాడతారు. వాసన ఎక్కువ, రుచి అద్భుతం. | मणिपुर में खमीर उठी ङारी डालते हैं। महक तेज़, स्वाद लाजवाब। | மணிப்பூரில் புளித்த ஙாரி சேர்ப்பார்கள். மணம் அதிகம், சுவை அபாரம். | ಮಣಿಪುರದಲ್ಲಿ ಹುದುಗಿಸಿದ ಙಾರಿ ಹಾಕುತ್ತಾರೆ. ವಾಸನೆ ಜೋರು, ರುಚಿ ಅದ್ಭುತ.
+# singju | North East | s | 1 20 0 4 | bowl | 9DAF5A
+T Singju (Manipuri salad) | సింగ్జు (మణిపురి సలాడ్) | सिंगजु (मणिपुरी सलाद) | சிங்ஜு (மணிப்பூர் சாலட்) | ಸಿಂಗ್ಜು (ಮಣಿಪುರಿ ಸಲಾಡ್)
+= cabbage 250 g; lotus_stem 150 g; onion 1 pc; roasted_chana 50 g; sesame 1 tbsp; red_chilli 4 pc; coriander 20 g; salt 1 tsp
+! Shred the cabbage and lotus stem as fine as thread and leave them in cold water for ten minutes. ~10 | క్యాబేజీ, తామర తూడు దారంలా సన్నగా తరిగి, పది నిమిషాలు చల్లటి నీళ్ళలో ఉంచండి. | पत्तागोभी और कमल ककड़ी धागे जैसी महीन काटें और दस मिनट ठंडे पानी में रखें। | முட்டைக்கோஸ், தாமரைத் தண்டை நூல் போல் நறுக்கி, பத்து நிமிடம் குளிர்ந்த நீரில் வைக்கவும். | ಎಲೆಕೋಸು, ತಾವರೆ ದಂಟನ್ನು ದಾರದಂತೆ ಹೆಚ್ಚಿ, ಹತ್ತು ನಿಮಿಷ ತಣ್ಣೀರಿನಲ್ಲಿ ಇಡಿ.
+roast sesame,red_chilli @2l
+coarse sesame,red_chilli,roasted_chana
+! Drain the vegetables well and rub in the powder, salt, onion and coriander leaves with your fingers. | కూరగాయలు బాగా వంపి, పొడి, ఉప్పు, ఉల్లి, కొత్తిమీర వేళ్ళతో కలపండి. | सब्ज़ियाँ अच्छी तरह निथारें और पाउडर, नमक, प्याज़ और हरा धनिया उँगलियों से मिलाएँ। | காய்களை நன்றாக வடித்து, பொடி, உப்பு, வெங்காயம், கொத்தமல்லியை விரலால் கலக்கவும். | ತರಕಾರಿ ಚೆನ್ನಾಗಿ ಬಸಿದು, ಪುಡಿ, ಉಪ್ಪು, ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿಯನ್ನು ಬೆರಳಿನಿಂದ ಬೆರೆಸಿ.
+* The women of Imphal's market have sold it for hundreds of years. Eat it at once. | ఇంఫాల్ బజారు మహిళలు వందల ఏళ్ళుగా అమ్ముతున్నారు. వెంటనే తినండి. | इंफाल के बाज़ार की औरतें सैकड़ों साल से बेच रही हैं। तुरंत खाएँ। | இம்பால் சந்தைப் பெண்கள் நூற்றாண்டுகளாக விற்கிறார்கள். உடனே சாப்பிடவும். | ಇಂಫಾಲ್ ಸಂತೆಯ ಮಹಿಳೆಯರು ನೂರಾರು ವರ್ಷಗಳಿಂದ ಮಾರುತ್ತಿದ್ದಾರೆ. ತಕ್ಷಣ ತಿನ್ನಿ.
+# ooti | North East | ld | 1 10 25 4 | curry | C9B35A
+T Ooti (Manipuri peas) | ఊటీ (మణిపురి బఠాణీ) | ऊटी (मणिपुरी मटर) | ஊட்டி (மணிப்பூர் பட்டாணி) | ಊಟಿ (ಮಣಿಪುರಿ ಬಟಾಣಿ)
+= white_peas 250 g; rice 2 tbsp; spring_onion 60 g; ginger 15 g; green_chilli 3 pc; bay_leaf 2 pc; cumin 0.5 tsp; red_chilli 2 pc; baking_soda 0.25 tsp; mustard_oil 2 tbsp; salt 1.25 tsp
+soak white_peas ~8h
+! Pressure cook the peas with the rice, baking soda, bay leaf, salt and four cups of water until they melt. @16m | బఠాణీలు, బియ్యం, వంట సోడా, బిర్యానీ ఆకు, ఉప్పు, నాలుగు కప్పుల నీళ్ళతో కుక్కర్‌లో కరిగేలా ఉడికించండి. | मटर को चावल, खाने के सोडे, तेजपत्ता, नमक और चार कप पानी के साथ कुकर में गलने तक पकाएँ। | பட்டாணியை அரிசி, சமையல் சோடா, பிரிஞ்சி இலை, உப்பு, நான்கு கப் நீருடன் குக்கரில் குழைய வேக வைக்கவும். | ಬಟಾಣಿಯನ್ನು ಅಕ್ಕಿ, ಅಡುಗೆ ಸೋಡಾ, ಪಲಾವ್ ಎಲೆ, ಉಪ್ಪು, ನಾಲ್ಕು ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಕರಗುವಂತೆ ಬೇಯಿಸಿ.
+! Beat with a ladle until creamy and add the ginger and green chillies. Simmer. @5l | గరిటెతో క్రీమ్‌లా గిలకొట్టి అల్లం, పచ్చిమిర్చి వేసి ఉడికించండి. | कलछी से क्रीम जैसा घोटें, अदरक और हरी मिर्च डालें और पकाएँ। | கரண்டியால் கூழாக மசித்து, இஞ்சி, பச்சை மிளகாய் சேர்த்துக் கொதிக்க விடவும். | ಸೌಟಿನಿಂದ ಕೆನೆಯಂತೆ ಕಡೆದು, ಶುಂಠಿ, ಹಸಿಮೆಣಸು ಹಾಕಿ ಕುದಿಸಿ.
+pour mustard_oil > cumin,red_chilli
+top spring_onion
+serve rice
+* The wedding feast of Manipur begins with a ladle of this. | మణిపూర్ పెళ్ళి విందు దీనితోనే మొదలవుతుంది. | मणिपुर की शादी की दावत इसी से शुरू होती है। | மணிப்பூர் கல்யாண விருந்து இதில்தான் தொடங்கும். | ಮಣಿಪುರದ ಮದುವೆ ಊಟ ಇದರಿಂದಲೇ ಆರಂಭ.
+# chakhao_kheer | North East | s | 1 5 45 5 | bowl | 4B2446
+T Chak-hao kheer (black rice pudding) | చాక్-హావో పాయసం (నల్ల బియ్యం) | चाक-हाओ खीर (काला चावल) | சக்-ஹாவோ பாயசம் (கருப்பரிசி) | ಚಾಕ್-ಹಾವೊ ಪಾಯಸ (ಕಪ್ಪು ಅಕ್ಕಿ)
+= black_rice 150 g; milk 1 l; sugar 130 g; cardamom 4 pc; bay_leaf 1 pc; coconut 0.1 pc; cashew 15 g; raisin 15 g
+soak black_rice ~8h
+! Boil the black rice with the bay leaf in three cups of water until the grains split. @22m | నల్ల బియ్యాన్ని బిర్యానీ ఆకుతో మూడు కప్పుల నీళ్ళలో గింజ పగిలే వరకు ఉడికించండి. | काले चावल को तेजपत्ते के साथ तीन कप पानी में दाने फटने तक उबालें। | கருப்பரிசியைப் பிரிஞ்சி இலையுடன் மூன்று கப் நீரில் மணி வெடிக்கும் வரை வேக வைக்கவும். | ಕಪ್ಪು ಅಕ್ಕಿಯನ್ನು ಪಲಾವ್ ಎಲೆಯೊಂದಿಗೆ ಮೂರು ಕಪ್ ನೀರಿನಲ್ಲಿ ಕಾಳು ಬಿರಿಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+milk milk @4m
+! Simmer, stirring, until thick and deep purple. @17l | కలుపుతూ చిక్కబడి ముదురు ఊదా రంగు వచ్చే వరకు ఉడికించండి. | चलाते हुए गाढ़ा और गहरा बैंगनी होने तक पकाएँ। | கிளறியபடி கெட்டியாகி அடர் ஊதா நிறமாகும் வரை வேக வைக்கவும். | ಕಲಕುತ್ತಾ ಗಟ್ಟಿಯಾಗಿ ಗಾಢ ನೇರಳೆಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+sweeten sugar,cardamom
+top coconut,cashew,raisin
+* The purple is all natural. So is the purple tongue. | ఊదా రంగు సహజం. ఊదా నాలుక కూడా సహజమే. | बैंगनी रंग पूरा प्राकृतिक है। बैंगनी जीभ भी। | ஊதா நிறம் முற்றிலும் இயற்கை. ஊதா நாக்கும்தான். | ನೇರಳೆ ಬಣ್ಣ ಪೂರ್ತಿ ಸಹಜ. ನೇರಳೆ ನಾಲಿಗೆಯೂ ಅಷ್ಟೇ.
+# jadoh | North East | ld | 1 15 35 4 | rice | D9A24A
+T Jadoh (Khasi rice with pork) | జాదో (ఖాసీ పోర్క్ అన్నం) | जादोह (खासी पोर्क चावल) | ஜாதோ (காசி பன்றி இறைச்சிச் சோறு) | ಜಾದೋ (ಖಾಸಿ ಪೋರ್ಕ್ ಅನ್ನ)
+= rice 300 g; pork 400 g; onion 2 pc; ginger 25 g; garlic 8 pc; green_chilli 4 pc; turmeric 1 tsp; pepper 1.5 tsp; sesame 1 tbsp; bay_leaf 2 pc; mustard_oil 4 tbsp; salt 1.75 tsp
+soak rice ~20 -
+temper mustard_oil > bay_leaf -
+onion onion @7m
+raw ggpaste,green_chilli
+sear pork,turmeric,pepper,salt @11m
+roastpowder sesame @2l
+! Add the rice, sesame powder and four cups of hot water, cover and cook on a low flame until dry. @16l | బియ్యం, నువ్వుల పొడి, నాలుగు కప్పుల వేడి నీళ్ళు పోసి మూతపెట్టి ఇగిరే వరకు ఉడికించండి. | चावल, तिल पाउडर और चार कप गरम पानी डालें, ढककर सूखने तक पकाएँ। | அரிசி, எள்ளுப் பொடி, நான்கு கப் சுடுநீர் சேர்த்து மூடி, வற்றும் வரை வேக வைக்கவும். | ಅಕ್ಕಿ, ಎಳ್ಳು ಪುಡಿ, ನಾಲ್ಕು ಕಪ್ ಬಿಸಿನೀರು ಹಾಕಿ ಮುಚ್ಚಿ, ಆರುವವರೆಗೆ ಬೇಯಿಸಿ.
+rest ~10
+serve tchutney
+* Breakfast of Shillong's taxi drivers, who know where to eat. | షిల్లాంగ్ టాక్సీ డ్రైవర్ల ఉదయం తిండి, వారికి మంచి చోటు తెలుసు. | शिलांग के टैक्सी वालों का नाश्ता, जिन्हें पता है कहाँ खाना है। | ஷில்லாங் டாக்ஸி ஓட்டுநர்களின் காலை உணவு, அவர்களுக்கு நல்ல இடம் தெரியும். | ಶಿಲ್ಲಾಂಗ್ ಟ್ಯಾಕ್ಸಿ ಚಾಲಕರ ಬೆಳಗಿನ ತಿಂಡಿ, ಅವರಿಗೆ ಒಳ್ಳೆಯ ಜಾಗ ಗೊತ್ತು.
+# dohneiiong | North East | ld | 1 15 50 5 | curry | 3A2C22
+T Dohneiiong (pork in black sesame) | దోనెయ్యోంగ్ (నల్ల నువ్వుల పోర్క్) | दोहनेइयोंग (काले तिल में पोर्क) | தோனெய்யோங் (கருப்பு எள் பன்றி இறைச்சி) | ದೋನೆಯ್ಯೋಂಗ್ (ಕಪ್ಪು ಎಳ್ಳಿನ ಪೋರ್ಕ್)
+= pork 750 g; sesame 60 g; onion 3 pc; ginger 20 g; garlic 10 pc; green_chilli 4 pc; turmeric 0.5 tsp; pepper 0.75 tsp; mustard_oil 3 tbsp; salt 1.75 tsp
+! Roast black sesame until it pops and grind it to an oily black paste. @3l | నల్ల నువ్వులు చిటపటలాడే వరకు వేయించి, నూనె వచ్చేలా నల్లటి ముద్దగా రుబ్బండి. | काले तिल को चटकने तक भूनें और तेल छोड़ता काला पेस्ट पीसें। | கருப்பு எள்ளைப் பொரியும் வரை வறுத்து, எண்ணெய் விடும் கருப்பு விழுதாக அரைக்கவும். | ಕಪ್ಪು ಎಳ್ಳನ್ನು ಸಿಡಿಯುವವರೆಗೆ ಹುರಿದು, ಎಣ್ಣೆ ಬಿಡುವಂತೆ ಕಪ್ಪು ಮಸಾಲೆ ರುಬ್ಬಿ.
+onion mustard_oil,onion @8m
+raw ggpaste,green_chilli
+sear pork,turmeric,salt @9m
+boilin hotwater ^2
+meat @28l
+! Stir in the sesame paste and pepper and cook until thick, dark and shining. @8l | నువ్వుల ముద్ద, మిరియాలు కలిపి చిక్కగా నల్లగా మెరిసే వరకు ఉడికించండి. | तिल का पेस्ट और काली मिर्च मिलाकर गाढ़ा, काला और चमकदार होने तक पकाएँ। | எள் விழுது, மிளகு கலந்து, கெட்டியாகக் கருத்துப் பளபளக்கும் வரை வேக வைக்கவும். | ಎಳ್ಳಿನ ಮಸಾಲೆ, ಮೆಣಸು ಬೆರೆಸಿ, ಗಟ್ಟಿಯಾಗಿ ಕಪ್ಪಾಗಿ ಹೊಳೆಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+serve rice
+* Do not judge it by its colour. Meghalaya's best dish is black. | రంగు చూసి అంచనా వేయకండి. మేఘాలయ మేటి వంటకం నల్లగా ఉంటుంది. | रंग देखकर राय न बनाएँ। मेघालय की सबसे अच्छी डिश काली है। | நிறத்தைப் பார்த்து முடிவு செய்ய வேண்டாம். மேகாலயாவின் சிறந்த உணவு கருப்பு. | ಬಣ್ಣ ನೋಡಿ ತೀರ್ಮಾನಿಸಬೇಡಿ. ಮೇಘಾಲಯದ ಅತ್ಯುತ್ತಮ ಖಾದ್ಯ ಕಪ್ಪು.
+# mizo_bai | North East | ld | 1 10 20 4 | soup | 6F8A46
+T Mizo bai (greens stew) | మిజో బాయ్ (ఆకుకూరల పులుసు) | मिज़ो बाई (साग) | மிஸோ பாய் (கீரைக் குழம்பு) | ಮಿಜೊ ಬಾಯ್ (ಸೊಪ್ಪಿನ ಸಾರು)
+= mustard_greens 250 g; spinach 150 g; bamboo_shoot 100 g; beans 80 g; pumpkin 150 g; rice 2 tbsp; ginger 15 g; green_chilli 4 pc; baking_soda 0.1 tsp; salt 1.25 tsp
+cube beans,pumpkin,bamboo_shoot
+! Boil the rice in five cups of water until soft: it thickens the stew. @7m | బియ్యం ఐదు కప్పుల నీళ్ళలో మెత్తగా ఉడికించండి: ఇదే చిక్కదనం ఇస్తుంది. | चावल को पाँच कप पानी में नरम उबालें: यही गाढ़ापन देता है। | அரிசியை ஐந்து கப் நீரில் குழைய வேக வைக்கவும்: இதுவே கெட்டித்தன்மை தரும். | ಅಕ್ಕಿಯನ್ನು ಐದು ಕಪ್ ನೀರಿನಲ್ಲಿ ಮೃದುವಾಗಿ ಬೇಯಿಸಿ: ಇದೇ ಗಟ್ಟಿತನ ಕೊಡುತ್ತದೆ.
+! Add the beans, pumpkin, bamboo shoot, ginger, green chillies, baking soda and salt. @7m | బీన్స్, గుమ్మడి, వెదురు చిగురు, అల్లం, పచ్చిమిర్చి, వంట సోడా, ఉప్పు వేయండి. | बीन्स, कद्दू, बाँस की कोंपल, अदरक, हरी मिर्च, खाने का सोडा और नमक डालें। | பீன்ஸ், பூசணி, மூங்கில் குருத்து, இஞ்சி, பச்சை மிளகாய், சமையல் சோடா, உப்பு சேர்க்கவும். | ಬೀನ್ಸ್, ಕುಂಬಳ, ಕಳಲೆ, ಶುಂಠಿ, ಹಸಿಮೆಣಸು, ಅಡುಗೆ ಸೋಡಾ, ಉಪ್ಪು ಹಾಕಿ.
+wilt mustard_greens,spinach
+simmer @4m
+serve rice
+* lowoil
+# phagshapa | North East | ld | 1 10 40 4 | curry | A8361C
+T Phagshapa (Sikkim pork with radish) | ఫాగ్‌షాపా (పోర్క్, ముల్లంగి) | फागशापा (मूली वाला पोर्क) | பக்ஷாபா (முள்ளங்கி பன்றி இறைச்சி) | ಫಗ್‌ಶಾಪಾ (ಮೂಲಂಗಿ ಪೋರ್ಕ್)
+= pork 600 g; radish 2 pc; red_chilli 14 pc; onion 1 pc; ginger 15 g; garlic 6 pc; spring_onion 30 g; oil 1 tbsp; salt 1.5 tsp
+! Slice the pork into thin strips and fry in the oil until its own fat runs. @8m | పోర్క్ సన్నని ముక్కలుగా కోసి, నూనెలో సొంత కొవ్వు కరిగే వరకు వేయించండి. | पोर्क की पतली पट्टियाँ काटें और तेल में चर्बी निकलने तक भूनें। | பன்றி இறைச்சியை மெல்லிய பட்டைகளாக நறுக்கி, எண்ணெயில் கொழுப்பு உருகும் வரை வதக்கவும். | ಪೋರ್ಕ್ ಅನ್ನು ತೆಳು ಪಟ್ಟಿ ಮಾಡಿ, ಎಣ್ಣೆಯಲ್ಲಿ ಕೊಬ್ಬು ಕರಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+soft onion,gg @4m
+! Add the whole red chillies with their seeds shaken out, the radish sticks, salt and two cups of water. @2m | గింజలు దులిపిన ఎండుమిర్చి, ముల్లంగి ముక్కలు, ఉప్పు, రెండు కప్పుల నీళ్ళు వేయండి. | बीज झाड़ी साबुत सूखी मिर्च, मूली के लंबे टुकड़े, नमक और दो कप पानी डालें। | விதை நீக்கிய காய்ந்த மிளகாய், முள்ளங்கித் துண்டுகள், உப்பு, இரண்டு கப் நீர் சேர்க்கவும். | ಬೀಜ ಉದುರಿಸಿದ ಒಣಮೆಣಸು, ಮೂಲಂಗಿ ತುಂಡು, ಉಪ್ಪು, ಎರಡು ಕಪ್ ನೀರು ಹಾಕಿ.
+meat @26l
+top spring_onion
+serve rice
+* The chillies are vegetables here, not spice. Dried in mountain sun they are sweet and smoky. | ఇక్కడ మిర్చి కూరగాయే, మసాలా కాదు. | यहाँ मिर्च सब्ज़ी है, मसाला नहीं। पहाड़ी धूप में सूखी मीठी और धुएँदार। | இங்கே மிளகாய் காய்கறி, மசாலா அல்ல. | ಇಲ್ಲಿ ಮೆಣಸಿನಕಾಯಿ ತರಕಾರಿ, ಮಸಾಲೆಯಲ್ಲ.
+# muya_awandru | North East | ld | 1 15 25 4 | curry | B7A26A
+T Muya awandru (Tripura bamboo shoot) | ముయా అవాండ్రు (వెదురు చిగురు) | मुया अवांद्रु (बाँस की कोंपल) | முயா அவாண்ட்ரு (மூங்கில் குருத்து) | ಮುಯಾ ಅವಾಂಡ್ರು (ಬಿದಿರು ಕಳಲೆ)
+= bamboo_shoot 300 g; prawns 200 g; rice_flour 3 tbsp; onion 1 pc; garlic 6 pc; ginger 10 g; green_chilli 6 pc; turmeric 0.25 tsp; coriander 20 g; oil 1 tbsp; salt 1.25 tsp
+boil bamboo_shoot @9m
+coarse green_chilli,garlic,ginger
+soft oil,onion @3m
+! Add the crushed chilli mix, turmeric, bamboo shoot, salt and three cups of water. @7m | దంచిన మిర్చి ముద్ద, పసుపు, వెదురు చిగురు, ఉప్పు, మూడు కప్పుల నీళ్ళు వేయండి. | कुटा मिर्च मसाला, हल्दी, बाँस की कोंपल, नमक और तीन कप पानी डालें। | இடித்த மிளகாய்க் கலவை, மஞ்சள், மூங்கில் குருத்து, உப்பு, மூன்று கப் நீர் சேர்க்கவும். | ಜಜ್ಜಿದ ಮೆಣಸಿನ ಮಸಾಲೆ, ಅರಿಶಿನ, ಕಳಲೆ, ಉಪ್ಪು, ಮೂರು ಕಪ್ ನೀರು ಹಾಕಿ.
+prawn prawns @4m
+thickflour rice_flour @3l
+finish coriander
+serve rice
+* Tripura cooks almost without oil. Here one spoon does for four people. | త్రిపురలో దాదాపు నూనె లేకుండా వండుతారు. ఇక్కడ నలుగురికి ఒక చెంచా. | त्रिपुरा में लगभग बिना तेल पकाते हैं। यहाँ चार लोगों के लिए एक चम्मच काफ़ी है। | திரிபுராவில் கிட்டத்தட்ட எண்ணெய் இல்லாமல் சமைப்பார்கள். இங்கே நால்வருக்கு ஒரு ஸ்பூன். | ತ್ರಿಪುರದಲ್ಲಿ ಬಹುತೇಕ ಎಣ್ಣೆ ಇಲ್ಲದೆ ಮಾಡುತ್ತಾರೆ. ಇಲ್ಲಿ ನಾಲ್ವರಿಗೆ ಒಂದು ಚಮಚ.
+# til_pitha | North East | s | 2 20 20 5 | dry | EDE4D2
+T Til pitha (Bihu rice rolls) | తిల్ పిఠా (బిహు పిండివంట) | तिल पीठा (बिहू) | தில் பிட்டா (பிஹு) | ತಿಲ್ ಪಿಠಾ (ಬಿಹು)
+= rice 300 g; sesame 120 g; jaggery 130 g; orange 0.25 pc ?; salt 0.25 tsp
+! Soak the rice, drain, and grind it to flour while still damp. Mix in the salt. ~4h | బియ్యం నానబెట్టి, వంపి, తడిగా ఉండగానే పిండి చేయండి. ఉప్పు కలపండి. | चावल भिगोएँ, निथारें और नम रहते ही आटा पीसें। नमक मिलाएँ। | அரிசியை ஊற வைத்து வடித்து, ஈரமாகவே மாவாக்கவும். உப்பு கலக்கவும். | ಅಕ್ಕಿ ನೆನೆಸಿ ಬಸಿದು, ತೇವವಿರುವಾಗಲೇ ಹಿಟ್ಟು ಮಾಡಿ. ಉಪ್ಪು ಬೆರೆಸಿ.
+roast sesame @4l
+coarse sesame,jaggery
+! Press the damp flour through a sieve onto a hot dry tawa in a thin round. | తడి పిండిని జల్లెడతో వేడి పొడి పెనంపై పల్చటి గుండ్రంగా చల్లండి. | नम आटे को छलनी से गरम सूखे तवे पर पतला गोल फैलाएँ। | ஈர மாவைச் சல்லடையால் சூடான உலர் தவாவில் மெல்லிய வட்டமாகத் தூவவும். | ತೇವದ ಹಿಟ್ಟನ್ನು ಜರಡಿಯಿಂದ ಬಿಸಿ ಒಣ ಕಾವಲಿಯಲ್ಲಿ ತೆಳು ವೃತ್ತವಾಗಿ ಉದುರಿಸಿ.
+! As soon as it holds together, lay a line of filling, fold and roll with a spatula, and press lightly. @14l | అతుక్కోగానే పూర్ణం గీతలా వేసి, అట్లకాడతో చుట్టి తేలిగ్గా నొక్కండి. | जैसे ही वह जुड़ जाए, भरावन की लकीर रखें, पलटे से लपेटें और हल्का दबाएँ। | ஒட்டியதும் பூரணத்தை வரிசையாக வைத்து, கரண்டியால் சுருட்டி லேசாக அழுத்தவும். | ಅಂಟಿದ ತಕ್ಷಣ ಹೂರಣವನ್ನು ಸಾಲಾಗಿ ಇಟ್ಟು, ಸೌಟಿನಿಂದ ಸುತ್ತಿ ಹಗುರವಾಗಿ ಒತ್ತಿ.
+serve tea
+* On Magh Bihu every house sends a plate to the next, so nobody eats only their own. | మాఘ్ బిహు నాడు ప్రతి ఇల్లూ పక్కింటికి ఒక పళ్ళెం పంపుతుంది. | माघ बिहू पर हर घर पड़ोसी को एक थाली भेजता है। | மாக் பிஹு அன்று ஒவ்வொரு வீடும் அடுத்த வீட்டுக்கு ஒரு தட்டு அனுப்பும். | ಮಾಘ್ ಬಿಹುವಿನಂದು ಪ್ರತಿ ಮನೆ ಪಕ್ಕದ ಮನೆಗೆ ಒಂದು ತಟ್ಟೆ ಕಳಿಸುತ್ತದೆ.
+# sel_roti | North East | bs | 2 15 20 5 | dry | C9803A
+T Sel roti (Sikkim rice rings) | సెల్ రోటీ (సిక్కిం) | सेल रोटी (सिक्किम) | செல் ரொட்டி (சிக்கிம்) | ಸೆಲ್ ರೊಟ್ಟಿ (ಸಿಕ್ಕಿಂ)
+= rice 300 g; ghee 4 tbsp; sugar 90 g; milk 120 ml; cardamom 4 pc; banana 1 pc; oil 350 ml
+soak rice ~8h -
+! Drain the rice and grind it with the banana, sugar, cardamom, soft ghee and milk to a thick flowing batter. ~1h | బియ్యం వంపి, అరటిపండు, పంచదార, యాలకులు, మెత్తటి నెయ్యి, పాలతో చిక్కటి జారే పిండిగా రుబ్బండి. | चावल निथारकर केले, चीनी, इलायची, नरम घी और दूध के साथ गाढ़ा बहता घोल पीसें। | அரிசியை வடித்து, வாழைப்பழம், சர்க்கரை, ஏலக்காய், மிருதுவான நெய், பாலுடன் கெட்டியாக ஊற்றும் பதத்தில் அரைக்கவும். | ಅಕ್ಕಿ ಬಸಿದು, ಬಾಳೆಹಣ್ಣು, ಸಕ್ಕರೆ, ಏಲಕ್ಕಿ, ಮೃದು ತುಪ್ಪ, ಹಾಲಿನೊಂದಿಗೆ ಗಟ್ಟಿಯಾಗಿ ಸುರಿಯುವ ಹದಕ್ಕೆ ರುಬ್ಬಿ.
+! Pour the batter from a cup into the hot oil in one big ring and fry until reddish brown on both sides. @17m | కప్పుతో వేడి నూనెలో ఒకే పెద్ద చుట్టుగా పోసి, రెండు వైపులా ఎర్రగా వేయించండి. | प्याले से गरम तेल में एक बड़ा छल्ला बनाते हुए डालें और दोनों ओर लाल-भूरा तलें। | கோப்பையிலிருந்து சூடான எண்ணெயில் ஒரே பெரிய வளையமாக ஊற்றி, இருபுறமும் சிவக்கப் பொரிக்கவும். | ಕಪ್‌ನಿಂದ ಬಿಸಿ ಎಣ್ಣೆಗೆ ಒಂದೇ ದೊಡ್ಡ ಬಳೆಯಾಗಿ ಹಾಕಿ, ಎರಡೂ ಕಡೆ ಕೆಂಪಗೆ ಕರಿಯಿರಿ.
+serve tea,aloordom
+* week

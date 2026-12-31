@@ -1,0 +1,54 @@
+# IMAGE GENERATION & VISUAL QUALITY RULES
+
+These rules are mandatory for every image generated, edited, or integrated into this application.
+
+## 1. Image Quality
+- Always produce premium, production-ready visual assets.
+- Use the highest resolution supported by the image-generation model.
+- Target 4K-quality visual detail wherever supported.
+- Images must be sharp, crisp, clean and professionally rendered.
+- No blurry, pixelated, noisy, distorted or low-quality images.
+- Avoid AI-generation artifacts, malformed objects and unnatural textures.
+- Maintain accurate proportions, lighting, shadows and colors.
+
+## 2. Food Photography
+- Use photorealistic food photography.
+- Show natural food textures and realistic ingredients.
+- Use professional restaurant-quality presentation.
+- Use appropriate overhead or 45-degree camera angles.
+- Use natural lighting and realistic shadows.
+- Use clean plates, bowls and uncluttered backgrounds.
+- Food must look fresh, appetizing and authentic.
+- Never use cartoon-style food images unless explicitly requested.
+
+## 3. Image Consistency
+- Maintain the same photography style across the entire application.
+- Maintain consistent lighting, background treatment, camera angles and image proportions.
+- Avoid mixing unrelated artistic styles.
+- Use consistent image dimensions for similar UI components.
+
+## 4. Application Integration
+- Use WebP or AVIF for optimized image delivery where supported.
+- Use lazy loading for non-critical images.
+- Generate responsive image sizes.
+- Maintain appropriate aspect ratios.
+- Prevent image stretching and cropping of important content.
+- Include appropriate fallback images.
+- Optimize images for mobile and web performance.
+
+## 5. Quality Validation
+Before integrating any generated image:
+1. Check visual sharpness and resolution.
+2. Check for AI artifacts and distortions.
+3. Check subject accuracy.
+4. Check lighting and color consistency.
+5. Check aspect ratio and cropping.
+6. Check appearance on mobile and desktop.
+7. Regenerate or replace images that do not meet these standards.
+
+## 6. Final Requirement
+Never integrate a low-quality placeholder image as a final production asset.
+
+All visual assets must meet premium commercial application standards.
+
+Prioritize visual quality, realism, consistency and performance over generation speed.

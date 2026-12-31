@@ -1,0 +1,219 @@
+# dalma | Odia | ld | 1 15 25 5 | curry | D9A63A
+T Dalma | దాల్మా | दालमा | தால்மா | ದಾಲ್ಮಾ
+= toor 200 g; pumpkin 150 g; raw_banana 1 pc; potato 1 pc; brinjal 100 g; drumstick 1 pc; taro 100 g; coconut 0.2 pc; ginger 15 g; turmeric 0.5 tsp; bay_leaf 2 pc; cumin 2 tsp; red_chilli 4 pc; panch_phoron 1 tsp; hing 0.1 tsp; ghee 2 tbsp; salt 1.75 tsp
+roastpowder cumin,red_chilli @2l
+cube pumpkin,raw_banana,potato,brinjal,drumstick,taro
+pressure toor,veg,turmeric,bay_leaf,gpaste,salt ^4/2 @9m
+pour ghee > panch_phoron,hing
+top coconut,gpowder
+serve rice
+* The dal of Lord Jagannath's kitchen: one pot, no onion, no garlic, everybody fed. | జగన్నాథుని వంటింటి పప్పు: ఒకే కుండ, ఉల్లి వెల్లుల్లి లేవు, అందరికీ అన్నం. | भगवान जगन्नाथ की रसोई की दाल: एक हाँडी, न प्याज़ न लहसुन, सबका पेट भरा। | ஜகந்நாதர் சமையலறைப் பருப்பு: ஒரே பானை, வெங்காயம் பூண்டு இல்லை, அனைவருக்கும் உணவு. | ಜಗನ್ನಾಥನ ಅಡುಗೆಮನೆಯ ಬೇಳೆ: ಒಂದೇ ಮಡಕೆ, ಈರುಳ್ಳಿ ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲ, ಎಲ್ಲರಿಗೂ ಊಟ.
+# santula | Odia | ld | 1 15 20 4 | curry | C9B469
+T Santula (light vegetable stew) | సంతులా | संतुला | சந்துலா | ಸಂತುಲಾ
+= potato 2 pc; brinjal 150 g; raw_banana 1 pc; papaya 150 g; pumpkin 150 g; beans 60 g; tomato 1 pc; milk 150 ml; garlic 5 pc; panch_phoron 1 tsp; red_chilli 2 pc; turmeric 0.25 tsp; oil 1 tbsp; salt 1.25 tsp
+cube potato,brinjal,raw_banana,papaya,pumpkin,beans,tomato
+boilin hotwater,veg,turmeric,salt ^1.5
+veg @13m
+milk milk @3l
+pour oil > panch_phoron,garlic,red_chilli
+serve rice,roti
+* lowoil
+# pakhala | Odia | l | 1 10 0 3 | bowl | F1EDE0
+T Dahi pakhala (soaked rice) | దహీ పఖాళ (చద్దన్నం) | दही पखाल | தஹி பகாள (பழைய சோறு) | ದಹಿ ಪಖಾಳ (ತಂಗಳನ್ನ)
+= cooked_rice 400 g; curd 200 g; ginger 10 g; green_chilli 2 pc; curry_leaf 8 pc; cumin 1 tsp; red_chilli 2 pc; lemon 0.5 pc; mustard_oil 1 tsp; salt 1.25 tsp
+! Cover the cooked rice with water and leave it in a clay pot overnight, until it smells faintly sour. ~8h | అన్నంలో నీళ్ళు పోసి మట్టి కుండలో రాత్రంతా ఉంచండి, కొంచెం పులిసిన వాసన రావాలి. | पके चावल को पानी में डुबोकर मिट्टी के बर्तन में रात भर रखें, हल्की खट्टी महक आने तक। | சோற்றை நீரில் மூழ்க வைத்து, மண் பானையில் இரவு முழுவதும் வைக்கவும், லேசான புளிப்பு மணம் வரும் வரை. | ಅನ್ನವನ್ನು ನೀರಿನಲ್ಲಿ ಮುಳುಗಿಸಿ ಮಣ್ಣಿನ ಮಡಕೆಯಲ್ಲಿ ರಾತ್ರಿಯಿಡೀ ಇಡಿ, ಸ್ವಲ್ಪ ಹುಳಿ ವಾಸನೆ ಬರಲಿ.
+! Whisk the curd and salt into it with the crushed ginger and green chillies. | పెరుగు, ఉప్పు, దంచిన అల్లం, పచ్చిమిర్చి కలపండి. | दही, नमक, कुटी अदरक और हरी मिर्च फेंटकर मिलाएँ। | தயிர், உப்பு, இடித்த இஞ்சி, பச்சை மிளகாய் சேர்த்துக் கலக்கவும். | ಮೊಸರು, ಉಪ್ಪು, ಜಜ್ಜಿದ ಶುಂಠಿ, ಹಸಿಮೆಣಸು ಬೆರೆಸಿ.
+pour mustard_oil > cumin,red_chilli,curry_leaf
+! Squeeze in the lemon and serve cold, water and all. | నిమ్మరసం పిండి, నీళ్ళతో సహా చల్లగా వడ్డించండి. | नींबू निचोड़ें और पानी समेत ठंडा परोसें। | எலுமிச்சை பிழிந்து, நீருடன் குளிர்ச்சியாகப் பரிமாறவும். | ನಿಂಬೆ ಹಿಂಡಿ, ನೀರಿನ ಸಮೇತ ತಣ್ಣಗೆ ಬಡಿಸಿ.
+servecool sagabhaja,badichura,fish
+* It has its own day, 20 March, and it is the best air conditioner ever made. | దీనికి ఒక రోజే ఉంది, మార్చి 20. దీన్ని మించిన ఏసీ లేదు. | इसका अपना दिन है, 20 मार्च, और इससे अच्छा एसी नहीं बना। | இதற்கென ஒரு நாள் உண்டு, மார்ச் 20. இதைவிடச் சிறந்த ஏசி இல்லை. | ಇದಕ್ಕೇ ಒಂದು ದಿನವಿದೆ, ಮಾರ್ಚ್ 20. ಇದಕ್ಕಿಂತ ಒಳ್ಳೆಯ ಎಸಿ ಇಲ್ಲ.
+# ghanta_tarkari | Odia | ld | 2 25 25 6 | curry | B9853A
+T Ghanta (many vegetable curry) | ఘంటా తర్కారీ | घंटा तरकारी | கண்டா தர்காரி | ಘಂಟಾ ತರಕಾರಿ
+= green_moong 80 g; black_chana 60 g; potato 2 pc; pumpkin 150 g; taro 150 g; raw_banana 1 pc; brinjal 100 g; radish 1 pc; coconut 0.3 pc; ginger 15 g; cumin 1.5 tsp; coriander_seed 1 tbsp; red_chilli 4 pc; panch_phoron 1 tsp; bay_leaf 1 pc; turmeric 0.5 tsp; ghee 2 tbsp; salt 2 tsp
+soak green_moong,black_chana ~8h
+grind cumin,coriander_seed,red_chilli,ginger
+cube potato,pumpkin,taro,raw_banana,brinjal,radish
+temper ghee > panch_phoron,bay_leaf
+pastefry @3l
+fry veg,green_moong,black_chana,turmeric,salt @5m
+boilin hotwater ^2
+veg @17m
+top coconut
+serve rice,poori
+* Cooked for Dwitibahana with as many vegetables as the market sells. | ద్వితీయ వాహన పండుగకు బజారులో దొరికిన అన్ని కూరగాయలతో వండుతారు. | द्वितीबाहन पर बाज़ार में मिलने वाली सारी सब्ज़ियों से बनता है। | த்விதீபாஹன பண்டிகைக்குச் சந்தையில் கிடைக்கும் எல்லாக் காய்களுடன் செய்வது. | ದ್ವಿತೀಯ ವಾಹನ ಹಬ್ಬಕ್ಕೆ ಸಂತೆಯ ಎಲ್ಲ ತರಕಾರಿ ಹಾಕಿ ಮಾಡುತ್ತಾರೆ.
+# dahi_baigana | Odia | ld | 1 10 15 4 | bowl | E9DCC4
+T Dahi baigana | దహీ బైగణ (పెరుగు వంకాయ) | दही बैगन | தஹி பைகண (தயிர் கத்திரிக்காய்) | ದಹಿ ಬೈಗಣ (ಮೊಸರು ಬದನೆ)
+= brinjal 400 g; curd 350 g; turmeric 0.25 tsp; chilli_powder 0.5 tsp; panch_phoron 1 tsp; red_chilli 2 pc; curry_leaf 10 pc; hing 0.1 tsp; cumin 1 tsp; sugar 1 tsp; coriander 10 g; mustard_oil 5 tbsp; salt 1.25 tsp
+roastpowder cumin @2l
+cube brinjal
+marinate brinjal > turmeric,chilli_powder,salt ~10
+panfry mustard_oil @8m
+whisk curd,sugar,gpowder
+! Slide the brinjal into the curd just before serving. | వడ్డించే ముందు వంకాయ ముక్కలు పెరుగులో వేయండి. | परोसने से ठीक पहले बैंगन दही में डालें। | பரிமாறும் முன் கத்திரிக்காயைத் தயிரில் சேர்க்கவும். | ಬಡಿಸುವ ಮೊದಲು ಬದನೆಯನ್ನು ಮೊಸರಿಗೆ ಹಾಕಿ.
+pour mustard_oil > panch_phoron,red_chilli,curry_leaf,hing
+top coriander
+servecool rice,poori
+* curdroom
+# machha_besara | Odia | ld | 1 20 20 4 | curry | D8A728
+T Machha besara (fish in mustard) | మాఛ బేసర | माछ बेसर | மாச்ச பேசரா | ಮಾಛ ಬೇಸರ
+= fish 600 g; mustard 2 tbsp; cumin 0.5 tsp; garlic 8 pc; red_chilli 4 pc; tomato 1 pc; raw_mango 0.5 pc ?; turmeric 0.75 tsp; panch_phoron 1 tsp; coriander 10 g; mustard_oil 5 tbsp; salt 1.5 tsp
+marinate fish > turmeric,salt ~15
+grind mustard,cumin,garlic,red_chilli
+aside mustard_oil > fish
+temper mustard_oil > panch_phoron
+tomato tomato @4m
+! Strain the mustard paste through a sieve with two cups of water, pour it in and simmer gently. @4l | ఆవ ముద్దను రెండు కప్పుల నీళ్ళతో వడకట్టి పోసి మెల్లగా ఉడికించండి. | सरसों का पेस्ट दो कप पानी के साथ छानकर डालें और धीरे पकाएँ। | கடுகு விழுதை இரண்டு கப் நீருடன் வடிகட்டி ஊற்றி மெதுவாகக் கொதிக்க விடவும். | ಸಾಸಿವೆ ಮಸಾಲೆಯನ್ನು ಎರಡು ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಸೋಸಿ ಹಾಕಿ ಮೆಲ್ಲಗೆ ಕುದಿಸಿ.
+slidein fish @6l
+finish coriander
+serve rice
+* Straining takes out the skins, and the bitterness goes with them. | వడకడితే పొట్టు పోతుంది, చేదూ పోతుంది. | छानने से छिलके निकलते हैं, और कड़वाहट भी। | வடிகட்டினால் தோலும் போகும், கசப்பும் போகும். | ಸೋಸಿದರೆ ಸಿಪ್ಪೆಯೊಂದಿಗೆ ಕಹಿಯೂ ಹೋಗುತ್ತದೆ.
+# saga_bhaja | Odia | ld | 1 10 10 4 | dry | 3F6B2A
+T Saga bhaja (greens with garlic) | సాగ భాజా (ఆకుకూర వేపుడు) | साग भाजा | சாக பாஜா (கீரை வறுவல்) | ಸಾಗ ಭಾಜಾ (ಸೊಪ್ಪಿನ ಪಲ್ಯ)
+= amaranth 500 g; garlic 10 pc; onion 1 pc; red_chilli 3 pc; panch_phoron 0.75 tsp; papad 2 pc; mustard_oil 2 tbsp; salt 0.75 tsp
+temper mustard_oil > panch_phoron,red_chilli
+soft garlic,onion @4m
+wilt amaranth
+! Add the salt only now, when you can see how little is left, and cook until dry. @4h | ఆకుకూర తగ్గాక ఉప్పు వేసి పొడిగా అయ్యే వరకు ఉడికించండి. | साग बैठने के बाद ही नमक डालें और सूखने तक पकाएँ। | கீரை சுருங்கிய பிறகே உப்பு சேர்த்து, வற்றும் வரை வதக்கவும். | ಸೊಪ್ಪು ಕುಗ್ಗಿದ ಮೇಲೆ ಉಪ್ಪು ಹಾಕಿ ಒಣಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+! Crush the roasted papad on top. In Odisha it would be sun-dried badi. | పైన కాల్చిన అప్పడం నలిపి వేయండి. ఒడిశాలో ఎండిన వడియాలు వేస్తారు. | ऊपर भुना पापड़ चूरकर डालें। ओडिशा में धूप में सूखी बड़ी डालते हैं। | மேலே சுட்ட அப்பளத்தை நொறுக்கிப் போடவும். ஒடிசாவில் வெயிலில் காய்ந்த வடகம் சேர்ப்பார்கள். | ಮೇಲೆ ಸುಟ್ಟ ಹಪ್ಪಳ ಪುಡಿ ಮಾಡಿ ಹಾಕಿ. ಒಡಿಶಾದಲ್ಲಿ ಒಣಗಿಸಿದ ಸಂಡಿಗೆ ಹಾಕುತ್ತಾರೆ.
+serve pakhala,rice
+* fresh
+# kanika | Odia | ld | 1 10 25 4 | rice | E9B93C
+T Kanika (sweet festive rice) | కానిక (తీపి పులావ్) | कनिका | கனிகா (இனிப்புச் சாதம்) | ಕನಿಕಾ (ಸಿಹಿ ಅನ್ನ)
+= rice 300 g; ghee 4 tbsp; sugar 70 g; cashew 30 g; raisin 25 g; clove 5 pc; cardamom 4 pc; cinnamon 1 pc; bay_leaf 2 pc; turmeric 0.25 tsp; nutmeg 0.1 pc; salt 0.75 tsp
+soak rice ~20 -
+nuts ghee > cashew,raisin
+temper ghee > clove,cardamom,cinnamon,bay_leaf -
+fry rice,turmeric @3l
+! Add the sugar, salt, nutmeg and three and a half cups of hot water, cover and cook until dry. @14l | పంచదార, ఉప్పు, జాజికాయ, మూడున్నర కప్పుల వేడి నీళ్ళు పోసి మూతపెట్టి ఇగిరే వరకు ఉడికించండి. | चीनी, नमक, जायफल और साढ़े तीन कप गरम पानी डालकर ढकें और सूखने तक पकाएँ। | சர்க்கரை, உப்பு, ஜாதிக்காய், மூன்றரை கப் சுடுநீர் சேர்த்து மூடி, வற்றும் வரை வேக வைக்கவும். | ಸಕ್ಕರೆ, ಉಪ್ಪು, ಜಾಯಿಕಾಯಿ, ಮೂರೂವರೆ ಕಪ್ ಬಿಸಿನೀರು ಹಾಕಿ ಮುಚ್ಚಿ ಆರುವವರೆಗೆ ಬೇಯಿಸಿ.
+rest ~10
+top nutsw
+serve dalma
+* One of the fifty-six dishes offered to Lord Jagannath each day. | జగన్నాథునికి రోజూ పెట్టే యాభై ఆరు నైవేద్యాల్లో ఒకటి. | भगवान जगन्नाथ के रोज़ के छप्पन भोग में से एक। | ஜகந்நாதருக்குத் தினமும் படைக்கும் ஐம்பத்தாறு உணவுகளில் ஒன்று. | ಜಗನ್ನಾಥನಿಗೆ ದಿನವೂ ಅರ್ಪಿಸುವ ಐವತ್ತಾರು ಖಾದ್ಯಗಳಲ್ಲಿ ಒಂದು.
+# odia_mansa | Odia | ld | 2 20 50 5 | curry | 8F3816
+T Mansa jhola (Odia mutton curry) | మాంస ఝోళ (ఒడియా మటన్) | मानसो झोल (ओड़िया मटन) | மாம்ஸ ஜோள (ஒடியா மட்டன்) | ಮಾಂಸ ಝೋಳ (ಒಡಿಯಾ ಮಟನ್)
+= mutton 750 g; potato 3 pc; onion 4 pc; tomato 2 pc; ginger 20 g; garlic 12 pc; curd 60 g; chilli_powder 1.5 tsp; turmeric 0.75 tsp; coriander_powder 1 tbsp; cumin 1 tsp; clove 4 pc; cardamom 4 pc; cinnamon 1 pc; bay_leaf 2 pc; mustard_oil 6 tbsp; coriander 10 g; salt 2 tsp
+marinate mutton > curd,turmeric,salt ~1h
+aside mustard_oil > potato
+temper mustard_oil > cumin,clove,cardamom,cinnamon,bay_leaf -
+onion onion @9m
+raw ggpaste
+sear mutton @8h
+tomato tomato,chilli_powder,coriander_powder @6m
+boilin hotwater,potato ^3
+meat @35l
+finish coriander
+serve rice
+* It is a Sunday law in Odisha: mutton jhola, white rice, and a long nap. | ఒడిశాలో ఆదివారం నియమం: మటన్, తెల్లన్నం, పెద్ద కునుకు. | ओडिशा में रविवार का नियम: मटन झोल, सफ़ेद चावल और लंबी नींद। | ஒடிசாவில் ஞாயிறு விதி: மட்டன், வெள்ளைச் சோறு, நீண்ட தூக்கம். | ಒಡಿಶಾದಲ್ಲಿ ಭಾನುವಾರದ ನಿಯಮ: ಮಟನ್, ಬಿಳಿ ಅನ್ನ, ದೀರ್ಘ ನಿದ್ದೆ.
+# chingudi_tarkari | Odia | ld | 1 20 25 4 | curry | C4562A
+T Chingudi tarkari (Chilika prawn curry) | చింగుడి తర్కారీ (రొయ్యలు) | चिंगुड़ी तरकारी | சிங்குடி தர்காரி (இறால்) | ಚಿಂಗುಡಿ ತರಕಾರಿ (ಸಿಗಡಿ)
+= prawns 500 g; potato 2 pc; onion 3 pc; tomato 2 pc; ginger 10 g; garlic 8 pc; cumin 1 tsp; turmeric 0.5 tsp; chilli_powder 1.25 tsp; garam_masala 0.75 tsp; bay_leaf 1 pc; coriander 10 g; mustard_oil 5 tbsp; salt 1.5 tsp
+marinate prawns > turmeric,salt ~10
+aside mustard_oil > prawns
+fry potato @5m
+temper mustard_oil > cumin,bay_leaf -
+onion onion @7m
+raw ggpaste
+tomato tomato,chilli_powder @5m
+boilin hotwater,potato ^2 @9m
+back prawns,garam_masala @4l
+finish coriander
+serve rice
+* The big ones from Chilika lake need nothing else on the plate. | చిలికా సరస్సు పెద్ద రొయ్యలుంటే పళ్ళెంలో ఇంకేమీ అక్కర్లేదు. | चिलिका झील के बड़े झींगे हों तो थाली में और कुछ नहीं चाहिए। | சிலிக்கா ஏரியின் பெரிய இறால் இருந்தால் தட்டில் வேறெதுவும் வேண்டாம். | ಚಿಲಿಕಾ ಸರೋವರದ ದೊಡ್ಡ ಸಿಗಡಿ ಇದ್ದರೆ ತಟ್ಟೆಯಲ್ಲಿ ಬೇರೇನೂ ಬೇಡ.
+# khajuri_khata | Odia | ld | 1 5 20 5 | bowl | A83A1C
+T Tomato khajuri khata | టమాటా ఖజూరి ఖటా | टमाटर खजूरी खटा | தக்காளி கஜூரி கட்டா | ಟೊಮೆಟೊ ಖಜೂರಿ ಖಟಾ
+= tomato 6 pc; dates 70 g; jaggery 70 g; ginger 10 g; panch_phoron 0.75 tsp; red_chilli 3 pc; cumin 1 tsp; curry_leaf 6 pc; oil 1 tbsp; salt 0.75 tsp
+roastpowder cumin @2l
+temper oil > panch_phoron,red_chilli,curry_leaf
+tomato tomato,ginger,salt @8m
+! Add the jaggery and dates and cook until it shines like jam. @8l | బెల్లం, ఖర్జూరం వేసి జామ్‌లా మెరిసే వరకు ఉడికించండి. | गुड़ और खजूर डालकर जैम जैसा चमकने तक पकाएँ। | வெல்லம், பேரீச்சை சேர்த்து ஜாம் போல் பளபளக்கும் வரை வேக வைக்கவும். | ಬೆಲ್ಲ, ಖರ್ಜೂರ ಹಾಕಿ ಜಾಮ್‌ನಂತೆ ಹೊಳೆಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish gpowder
+servecool rice,dalma
+* week
+# chakuli_pitha | Odia | bs | 1 10 20 4 | flat | F0E4C8
+T Chakuli pitha | చకులి పిఠా | चकुली पीठा | சகுலி பிட்டா | ಚಕುಲಿ ಪಿಠಾ
+= rice 300 g; urad 120 g; ghee 1 tbsp; oil 2 tbsp; salt 1.25 tsp
+soak rice,urad ~5h
+wetgrind rice,urad
+ferment salt ~8h
+! Spread a ladle of batter in a round, a little thicker than a dosa, on a hot tawa. | వేడి పెనంపై దోసె కన్నా కొంచెం మందంగా పిండి పరచండి. | गरम तवे पर एक कलछी घोल डोसे से थोड़ा मोटा फैलाएँ। | சூடான தவாவில் தோசையை விடச் சற்றுத் தடிமனாக மாவை ஊற்றவும். | ಬಿಸಿ ಕಾವಲಿಯಲ್ಲಿ ದೋಸೆಗಿಂತ ಸ್ವಲ್ಪ ದಪ್ಪಗೆ ಹಿಟ್ಟು ಹರಡಿ.
+! Drip a little oil around it, cover with a lid until the top is dry, then turn once and brush with ghee. @15m | చుట్టూ నూనె వేసి, పైన ఆరే వరకు మూతపెట్టి, ఒకసారి తిప్పి నెయ్యి రాయండి. | किनारे तेल डालें, ऊपर सूखने तक ढकें, एक बार पलटें और घी लगाएँ। | சுற்றிலும் எண்ணெய் விட்டு, மேற்பகுதி உலரும் வரை மூடி, ஒரு முறை திருப்பி நெய் தடவவும். | ಸುತ್ತ ಎಣ್ಣೆ ಹಾಕಿ, ಮೇಲೆ ಆರುವವರೆಗೆ ಮುಚ್ಚಿ, ಒಮ್ಮೆ ತಿರುಗಿಸಿ ತುಪ್ಪ ಸವರಿ.
+serve dalma,ghuguni
+* fresh
+# bara_ghuguni | Odia | bs | 2 20 30 5 | curry | BF8230
+T Bara ghuguni (urad vada, pea curry) | బరా ఘుగుని | बरा घुगुनी | பரா குகுனி | ಬರಾ ಘುಗುನಿ
+= urad 200 g; white_peas 200 g; potato 1 pc; onion 2 pc; tomato 1 pc; ginger 15 g; garlic 6 pc; green_chilli 3 pc; turmeric 0.5 tsp; chilli_powder 1 tsp; coriander_powder 1.5 tsp; garam_masala 0.5 tsp; cumin 1 tsp; bay_leaf 1 pc; coriander 10 g; oil 300 ml; salt 2 tsp
+soak urad,white_peas ~7h
+pressure white_peas,potato,turmeric ^3/3 @10m
+! Drain the urad dal and grind it with the green chillies and very little water until fluffy. Beat with half the salt. | మినపపప్పు నీళ్ళు వంపి, పచ్చిమిర్చితో చాలా తక్కువ నీళ్ళతో మెత్తగా రుబ్బి, సగం ఉప్పుతో గిలకొట్టండి. | उड़द दाल निथारकर हरी मिर्च और बहुत कम पानी से फूला हुआ पीसें। आधे नमक के साथ फेंटें। | உளுந்தை வடித்து, பச்சை மிளகாய், மிகக் குறைந்த நீருடன் பொங்க அரைத்து, பாதி உப்புடன் அடிக்கவும். | ಉದ್ದಿನಬೇಳೆ ಬಸಿದು, ಹಸಿಮೆಣಸು, ಬಹಳ ಕಡಿಮೆ ನೀರಿನೊಂದಿಗೆ ಹಗುರವಾಗಿ ರುಬ್ಬಿ, ಅರ್ಧ ಉಪ್ಪಿನೊಂದಿಗೆ ಕಲಕಿ.
+! In three spoons of the oil fry the cumin, bay leaf and onions brown, then the ginger and garlic, tomato, chilli powder and coriander powder. @9m | మూడు చెంచాల నూనెలో జీలకర్ర, బిర్యానీ ఆకు, ఉల్లి ఎర్రగా వేయించి, అల్లం వెల్లుల్లి, టమాటా, కారం, ధనియాల పొడి వేయండి. | तीन चम्मच तेल में जीरा, तेजपत्ता और प्याज़ भूरे भूनें, फिर अदरक-लहसुन, टमाटर, लाल मिर्च और धनिया पाउडर डालें। | மூன்று ஸ்பூன் எண்ணெயில் சீரகம், பிரிஞ்சி இலை, வெங்காயம் வதக்கி, இஞ்சி பூண்டு, தக்காளி, மிளகாய்த்தூள், மல்லித்தூள் சேர்க்கவும். | ಮೂರು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಜೀರಿಗೆ, ಪಲಾವ್ ಎಲೆ, ಈರುಳ್ಳಿ ಹುರಿದು, ಶುಂಠಿ ಬೆಳ್ಳುಳ್ಳಿ, ಟೊಮೆಟೊ, ಖಾರ, ಧನಿಯಾ ಪುಡಿ ಹಾಕಿ.
+! Add the peas and potato with their water and the rest of the salt and simmer thick. Finish with garam masala and coriander leaves. @7m | బఠాణీలు, ఆలూ నీళ్ళతో, మిగతా ఉప్పు వేసి చిక్కగా ఉడికించండి. గరం మసాలా, కొత్తిమీర వేయండి. | मटर और आलू पानी समेत, बचा नमक डालकर गाढ़ा पकाएँ। गरम मसाला और हरा धनिया डालें। | பட்டாணி, உருளையை நீருடன், மீதி உப்பு சேர்த்துக் கெட்டியாக வேக வைக்கவும். கரம் மசாலா, கொத்தமல்லி தூவவும். | ಬಟಾಣಿ, ಆಲೂವನ್ನು ನೀರಿನೊಂದಿಗೆ, ಉಳಿದ ಉಪ್ಪು ಹಾಕಿ ಗಟ್ಟಿಯಾಗಿಸಿ. ಗರಂ ಮಸಾಲೆ, ಕೊತ್ತಂಬರಿ ಹಾಕಿ.
+drop oil @9m
+! Break the hot baras into a bowl and drown them in ghuguni. | వేడి బరాలు గిన్నెలో తుంచి ఘుగుని పోయండి. | गरम बरे कटोरी में तोड़कर घुगुनी में डुबो दें। | சூடான பராக்களைக் கிண்ணத்தில் பிய்த்து, குகுனியில் மூழ்க விடவும். | ಬಿಸಿ ಬರಾಗಳನ್ನು ಬಟ್ಟಲಲ್ಲಿ ಮುರಿದು ಘುಗುನಿಯಲ್ಲಿ ಮುಳುಗಿಸಿ.
+* season
+# enduri_pitha | Odia | bs | 2 25 25 5 | dry | C9C58E
+T Enduri pitha (turmeric leaf cakes) | ఎండూరి పిఠా | एंडुरी पीठा | எண்டூரி பிட்டா | ಎಂಡೂರಿ ಪಿಠಾ
+= rice 300 g; urad 150 g; coconut 0.7 pc; jaggery 130 g; pepper 0.25 tsp; cardamom 3 pc; salt 1 tsp
+soak rice,urad ~5h
+wetgrind rice,urad
+ferment salt ~6h
+! Cook the coconut, jaggery, pepper and cardamom until sticky. @7l | కొబ్బరి, బెల్లం, మిరియాలు, యాలకులు అంటుకునే వరకు ఉడికించండి. | नारियल, गुड़, काली मिर्च और इलायची को चिपचिपा होने तक पकाएँ। | தேங்காய், வெல்லம், மிளகு, ஏலக்காயை ஒட்டும் வரை கிளறவும். | ತೆಂಗು, ಬೆಲ್ಲ, ಮೆಣಸು, ಏಲಕ್ಕಿಯನ್ನು ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+! Spread batter on washed turmeric leaves, put filling on one half and fold. | కడిగిన పసుపు ఆకులపై పిండి రాసి, ఒక సగంలో పూర్ణం పెట్టి మడవండి. | धुले हल्दी के पत्तों पर घोल फैलाएँ, आधे पर भरावन रखकर मोड़ें। | கழுவிய மஞ்சள் இலையில் மாவைப் பரப்பி, பாதியில் பூரணம் வைத்து மடிக்கவும். | ತೊಳೆದ ಅರಿಶಿನ ಎಲೆಯ ಮೇಲೆ ಹಿಟ್ಟು ಹರಡಿ, ಅರ್ಧದಲ್ಲಿ ಹೂರಣ ಇಟ್ಟು ಮಡಚಿ.
+steam @18h
+serve dalma
+* Made for the first-born child on Prathamastami. The leaf is the perfume, not the food. | ప్రథమాష్టమి నాడు పెద్ద బిడ్డ కోసం చేస్తారు. ఆకు వాసనకే, తినడానికి కాదు. | प्रथमाष्टमी पर पहली संतान के लिए बनता है। पत्ता खुशबू के लिए है, खाने के लिए नहीं। | பிரதமாஷ்டமியில் முதல் குழந்தைக்காகச் செய்வது. இலை மணத்துக்கே, சாப்பிட அல்ல. | ಪ್ರಥಮಾಷ್ಟಮಿಗೆ ಮೊದಲ ಮಗುವಿಗಾಗಿ ಮಾಡುತ್ತಾರೆ. ಎಲೆ ಪರಿಮಳಕ್ಕೆ, ತಿನ್ನಲು ಅಲ್ಲ.
+# manda_pitha | Odia | s | 2 25 20 5 | dry | F2EADB
+T Manda pitha | మండా పిఠా | मंडा पीठा | மண்டா பிட்டா | ಮಂಡಾ ಪಿಠಾ
+= rice_flour 250 g; coconut 0.8 pc; jaggery 140 g; chhena 80 g; cardamom 3 pc; pepper 0.25 tsp; ghee 2 tbsp; salt 0.5 tsp
+! Cook the coconut and jaggery until sticky, then stir in the chhena, cardamom and pepper. @8l | కొబ్బరి, బెల్లం అంటుకునే వరకు ఉడికించి, ఛెనా, యాలకులు, మిరియాలు కలపండి. | नारियल और गुड़ को चिपचिपा होने तक पकाएँ, फिर छेना, इलायची और काली मिर्च मिलाएँ। | தேங்காய், வெல்லத்தை ஒட்டும் வரை கிளறி, சென்னா, ஏலக்காய், மிளகு சேர்க்கவும். | ತೆಂಗು, ಬೆಲ್ಲವನ್ನು ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ, ಛೆನ್ನಾ, ಏಲಕ್ಕಿ, ಮೆಣಸು ಸೇರಿಸಿ.
+! Boil two cups of water with the salt and half the ghee, stir in the rice flour, cover for two minutes and knead while hot. | రెండు కప్పుల నీళ్ళు ఉప్పు, సగం నెయ్యితో మరిగించి, బియ్యప్పిండి వేసి, రెండు నిమిషాలు మూతపెట్టి వేడిగా పిసకండి. | दो कप पानी नमक और आधे घी के साथ उबालें, चावल का आटा मिलाएँ, दो मिनट ढकें और गरम ही गूँधें। | இரண்டு கப் நீரை உப்பு, பாதி நெய்யுடன் கொதிக்க வைத்து, அரிசி மாவு சேர்த்து, இரண்டு நிமிடம் மூடி, சூட்டோடு பிசையவும். | ಎರಡು ಕಪ್ ನೀರನ್ನು ಉಪ್ಪು, ಅರ್ಧ ತುಪ್ಪದೊಂದಿಗೆ ಕುದಿಸಿ, ಅಕ್ಕಿ ಹಿಟ್ಟು ಹಾಕಿ, ಎರಡು ನಿಮಿಷ ಮುಚ್ಚಿ ಬಿಸಿಯಲ್ಲೇ ನಾದಿ.
+fill
+steam @13h -
+serve ghee
+* kids
+# kakara_pitha | Odia | s | 2 20 25 5 | dry | 9C5A22
+T Kakara pitha | కాకరా పిఠా | काकरा पीठा | காகரா பிட்டா | ಕಾಕರಾ ಪಿಠಾ
+= rava 250 g; coconut 0.6 pc; jaggery 120 g; sugar 60 g; cardamom 4 pc; pepper 0.25 tsp; ghee 2 tbsp; oil 300 ml; salt 0.25 tsp
+! Boil three cups of water with the sugar, salt and ghee, pour in the rava, stirring, and cook to a thick dough. @6l | మూడు కప్పుల నీళ్ళు పంచదార, ఉప్పు, నెయ్యితో మరిగించి, రవ్వ పోస్తూ కలిపి గట్టి ముద్దగా ఉడికించండి. | तीन कप पानी चीनी, नमक और घी के साथ उबालें, चलाते हुए रवा डालें और गाढ़ा आटा बनाएँ। | மூன்று கப் நீரைச் சர்க்கரை, உப்பு, நெய்யுடன் கொதிக்க வைத்து, ரவையைக் கிளறிச் சேர்த்துக் கெட்டி மாவாக்கவும். | ಮೂರು ಕಪ್ ನೀರನ್ನು ಸಕ್ಕರೆ, ಉಪ್ಪು, ತುಪ್ಪದೊಂದಿಗೆ ಕುದಿಸಿ, ರವೆ ಹಾಕುತ್ತಾ ಕಲಕಿ ಗಟ್ಟಿ ಹಿಟ್ಟು ಮಾಡಿ.
+! Cook the coconut with the jaggery, cardamom and pepper until sticky. @7l | కొబ్బరి, బెల్లం, యాలకులు, మిరియాలు అంటుకునే వరకు ఉడికించండి. | नारियल को गुड़, इलायची और काली मिर्च के साथ चिपचिपा होने तक पकाएँ। | தேங்காயை வெல்லம், ஏலக்காய், மிளகுடன் ஒட்டும் வரை கிளறவும். | ತೆಂಗನ್ನು ಬೆಲ್ಲ, ಏಲಕ್ಕಿ, ಮೆಣಸಿನೊಂದಿಗೆ ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+fill
+! Press into thick little discs. | మందపాటి చిన్న బిళ్ళలుగా నొక్కండి. | मोटी छोटी टिकिया दबाएँ। | தடிமனான சிறு வட்டங்களாக அழுத்தவும். | ದಪ್ಪ ಸಣ್ಣ ಬಿಲ್ಲೆಗಳಾಗಿ ಒತ್ತಿ.
+deepfry oil @9m
+* twodays
+# poda_pitha | Odia | bs | 3 25 60 8 | dry | 5B2E14
+T Poda pitha (slow baked rice cake) | పోడ పిఠా | पोडा पीठा | போட பிட்டா | ಪೋಡ ಪಿಠಾ
+= rice 350 g; urad 120 g; coconut 0.6 pc; jaggery 200 g; ginger 15 g; cardamom 5 pc; pepper 0.5 tsp; cashew 30 g; raisin 20 g; ghee 3 tbsp; salt 1 tsp
+soak rice,urad ~5h
+wetgrind rice,urad
+ferment salt ~8h
+! Fry coconut chips, cashews and raisins in a spoon of the ghee. Melt the jaggery with a little water. @4l | కొబ్బరి ముక్కలు, జీడిపప్పు, ఎండుద్రాక్ష చెంచా నెయ్యిలో వేయించండి. బెల్లం కొంచెం నీళ్ళతో కరిగించండి. | नारियल के टुकड़े, काजू और किशमिश एक चम्मच घी में तलें। गुड़ थोड़े पानी में पिघलाएँ। | தேங்காய்த் துண்டுகள், முந்திரி, திராட்சையை ஒரு ஸ்பூன் நெய்யில் வறுக்கவும். வெல்லத்தைச் சிறிது நீரில் உருக்கவும். | ತೆಂಗಿನ ಚೂರು, ಗೋಡಂಬಿ, ಒಣದ್ರಾಕ್ಷಿಯನ್ನು ಒಂದು ಚಮಚ ತುಪ್ಪದಲ್ಲಿ ಹುರಿಯಿರಿ. ಬೆಲ್ಲವನ್ನು ಸ್ವಲ್ಪ ನೀರಿನಲ್ಲಿ ಕರಗಿಸಿ.
+! Mix the jaggery, crushed ginger, pepper, cardamom and the fried nuts into the batter. | బెల్లం పాకం, దంచిన అల్లం, మిరియాలు, యాలకులు, వేయించిన గింజలు పిండిలో కలపండి. | गुड़, कुटी अदरक, काली मिर्च, इलायची और तले मेवे घोल में मिलाएँ। | வெல்லம், இடித்த இஞ்சி, மிளகு, ஏலக்காய், வறுத்த பருப்புகளை மாவில் கலக்கவும். | ಬೆಲ್ಲ, ಜಜ್ಜಿದ ಶುಂಠಿ, ಮೆಣಸು, ಏಲಕ್ಕಿ, ಹುರಿದ ಬೀಜಗಳನ್ನು ಹಿಟ್ಟಿಗೆ ಬೆರೆಸಿ.
+! Pour into a heavy pan lined with banana leaf and ghee, cover and cook on the lowest flame until dark at the edges and firm inside. @55l | అరటి ఆకు, నెయ్యి వేసిన మందపాటి గిన్నెలో పోసి, మూతపెట్టి సన్నని మంటపై అంచులు ముదురు రంగు వచ్చే వరకు ఉడికించండి. | केले के पत्ते और घी लगे भारी बर्तन में डालें, ढककर सबसे धीमी आँच पर किनारे गहरे और बीच पक्का होने तक पकाएँ। | வாழை இலை, நெய் தடவிய கனமான பாத்திரத்தில் ஊற்றி, மூடி, மிகச் சிறு தீயில் ஓரங்கள் கருத்து, உள்ளே உறுதியாகும் வரை வேக வைக்கவும். | ಬಾಳೆ ಎಲೆ, ತುಪ್ಪ ಸವರಿದ ದಪ್ಪ ಪಾತ್ರೆಗೆ ಹಾಕಿ, ಮುಚ್ಚಿ, ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಅಂಚು ಗಾಢವಾಗಿ ಒಳಗೆ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+cool
+* On Raja, girls ride swings and nobody lets them near the stove. This cake was made the night before. | రజ పండుగలో అమ్మాయిలు ఊయల ఊగుతారు, పొయ్యి దగ్గరికి రానివ్వరు. ముందు రాత్రే చేసిపెడతారు. | रज पर लड़कियाँ झूला झूलती हैं, चूल्हे के पास नहीं जातीं। यह एक रात पहले बनता है। | ரஜ பண்டிகையில் பெண்கள் ஊஞ்சல் ஆடுவார்கள், அடுப்பருகே விடமாட்டார்கள். முதல் நாள் இரவே செய்வது. | ರಜ ಹಬ್ಬದಲ್ಲಿ ಹುಡುಗಿಯರು ಉಯ್ಯಾಲೆ ಆಡುತ್ತಾರೆ, ಒಲೆ ಹತ್ತಿರ ಬಿಡುವುದಿಲ್ಲ. ಹಿಂದಿನ ರಾತ್ರಿಯೇ ಮಾಡುತ್ತಾರೆ.
+# chhena_poda | Odia | s | 2 15 50 6 | dry | 7A3D16
+T Chhena poda (burnt cheese cake) | ఛెనా పోడ | छेना पोड़ा | சென்னா போடா | ಛೆನ್ನಾ ಪೋಡ
+= chhena 500 g; sugar 170 g; rava 3 tbsp; cardamom 5 pc; cashew 25 g; raisin 20 g; ghee 2 tbsp; milk 50 ml
+! Keep two spoons of the sugar. Knead the chhena with the rest, the rava, cardamom and milk for ten minutes, until smooth and loose. | రెండు చెంచాల పంచదార పక్కన ఉంచండి. మిగతా పంచదార, రవ్వ, యాలకులు, పాలతో ఛెనాను పది నిమిషాలు నున్నగా పిసకండి. | दो चम्मच चीनी बचाएँ। छेने को बाकी चीनी, रवा, इलायची और दूध के साथ दस मिनट चिकना, ढीला होने तक गूँधें। | இரண்டு ஸ்பூன் சர்க்கரையை வைக்கவும். மீதிச் சர்க்கரை, ரவை, ஏலக்காய், பாலுடன் சென்னாவைப் பத்து நிமிடம் மிருதுவாகப் பிசையவும். | ಎರಡು ಚಮಚ ಸಕ್ಕರೆ ತೆಗೆದಿಡಿ. ಉಳಿದ ಸಕ್ಕರೆ, ರವೆ, ಏಲಕ್ಕಿ, ಹಾಲಿನೊಂದಿಗೆ ಛೆನ್ನಾವನ್ನು ಹತ್ತು ನಿಮಿಷ ನುಣುಪಾಗಿ ನಾದಿ.
+! Melt the kept sugar in a baking tin until brown, spread it and grease the sides with ghee. | మిగిల్చిన పంచదార గిన్నెలో ఎర్రగా కరిగించి పరిచి, పక్కలకు నెయ్యి రాయండి. | बची चीनी को टिन में भूरी होने तक पिघलाकर फैलाएँ और किनारों पर घी लगाएँ। | மீதிச் சர்க்கரையை அச்சில் பழுப்பாக உருக்கிப் பரப்பி, ஓரங்களில் நெய் தடவவும். | ಉಳಿಸಿದ ಸಕ್ಕರೆಯನ್ನು ಅಚ್ಚಿನಲ್ಲಿ ಕಂದಾಗುವಂತೆ ಕರಗಿಸಿ ಹರಡಿ, ಬದಿಗೆ ತುಪ್ಪ ಸವರಿ.
+! Fold in the cashews and raisins, pour into the tin and bake at 180 °C, or on sand in a covered pot, until the top is dark brown. @45m | జీడిపప్పు, ఎండుద్రాక్ష కలిపి గిన్నెలో పోసి, 180 °C లో లేదా ఇసుక పోసిన మూత గిన్నెలో పైన ముదురు రంగు వచ్చే వరకు కాల్చండి. | काजू और किशमिश मिलाकर टिन में डालें और 180 °C पर, या रेत वाले ढके बर्तन में, ऊपर गहरा भूरा होने तक सेंकें। | முந்திரி, திராட்சை கலந்து அச்சில் ஊற்றி, 180 °C-இல் அல்லது மணல் போட்ட மூடிய பாத்திரத்தில், மேலே அடர் பழுப்பாகும் வரை சுடவும். | ಗೋಡಂಬಿ, ಒಣದ್ರಾಕ್ಷಿ ಬೆರೆಸಿ ಅಚ್ಚಿಗೆ ಹಾಕಿ, 180 °C ನಲ್ಲಿ ಅಥವಾ ಮರಳು ಹಾಕಿದ ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿ, ಮೇಲೆ ಗಾಢ ಕಂದಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+cool
+* A sweet shop owner forgot his cheese in a warm oven one night. This was in it next morning. | ఒక మిఠాయి వ్యాపారి రాత్రి పొయ్యిలో ఛెనా మరచిపోయాడు. ఉదయం ఇది తయారైంది. | एक हलवाई रात को गरम भट्ठी में छेना भूल गया। सुबह यह तैयार था। | ஒரு இனிப்புக்கடைக்காரர் இரவில் சூடான அடுப்பில் சென்னாவை மறந்தார். காலையில் இது கிடைத்தது. | ಒಬ್ಬ ಸಿಹಿ ಅಂಗಡಿಯವ ರಾತ್ರಿ ಬಿಸಿ ಒಲೆಯಲ್ಲಿ ಛೆನ್ನಾ ಮರೆತ. ಬೆಳಗ್ಗೆ ಇದು ಸಿದ್ಧವಾಗಿತ್ತು.
+# rasabali | Odia | s | 3 20 40 6 | bowl | E8CFA0
+T Rasabali | రసాబళి | रसाबली | ரசாபளி | ರಸಾಬಳಿ
+= chhena 300 g; milk 1 l; sugar 130 g; maida 2 tbsp; rava 1 tbsp; cardamom 6 pc; ghee 250 ml; saffron 0.05 g ?
+! Boil the milk down to half on a low flame with the sugar and cardamom. @28l | పాలు పంచదార, యాలకులతో సన్నని మంటపై సగానికి మరిగించండి. | दूध को चीनी और इलायची के साथ धीमी आँच पर आधा होने तक उबालें। | பாலைச் சர்க்கரை, ஏலக்காயுடன் சிறு தீயில் பாதியாகும் வரை காய்ச்சவும். | ಹಾಲನ್ನು ಸಕ್ಕರೆ, ಏಲಕ್ಕಿಯೊಂದಿಗೆ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಅರ್ಧವಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+! Knead the chhena with the maida and rava until smooth. | ఛెనా, మైదా, రవ్వ నున్నగా పిసకండి. | छेने को मैदा और रवा के साथ चिकना गूँधें। | சென்னாவை மைதா, ரவையுடன் மிருதுவாகப் பிசையவும். | ಛೆನ್ನಾವನ್ನು ಮೈದಾ, ರವೆಯೊಂದಿಗೆ ನುಣುಪಾಗಿ ನಾದಿ.
+patties
+deepsoft ghee @9l
+! Drop the hot cakes into the hot milk and leave until they have drunk their fill. ~2h | వేడి బిళ్ళలు వేడి పాలలో వేసి బాగా పీల్చుకునే వరకు ఉంచండి. | गरम टिकिया गरम दूध में डालें और अच्छी तरह सोखने दें। | சூடான வட்டங்களைச் சூடான பாலில் போட்டு நன்றாக ஊறும் வரை வைக்கவும். | ಬಿಸಿ ಬಿಲ್ಲೆಗಳನ್ನು ಬಿಸಿ ಹಾಲಿಗೆ ಹಾಕಿ ಚೆನ್ನಾಗಿ ಹೀರುವವರೆಗೆ ಬಿಡಿ.
+* The pride of Kendrapara, first cooked for Lord Baladeva. | కేంద్రపారా గర్వం, మొదట బలదేవుని కోసం వండారు. | केंद्रपाड़ा की शान, पहली बार भगवान बलदेव के लिए बनी। | கேந்திரபாராவின் பெருமை, முதலில் பலதேவருக்காகச் சமைத்தது. | ಕೇಂದ್ರಪಾರಾದ ಹೆಮ್ಮೆ, ಮೊದಲು ಬಲದೇವನಿಗಾಗಿ ಮಾಡಿದ್ದು.
+# gaintha | Odia | s | 2 20 25 5 | bowl | F3EBDD
+T Khira gaintha (dumplings in milk) | ఖీర గైంఠా | खीर गइंठा | கீர கைண்டா | ಖೀರ ಗೈಂಠಾ
+= rice_flour 180 g; milk 1 l; sugar 110 g; coconut 0.2 pc; cardamom 4 pc; cashew 15 g; ghee 1 tbsp; salt 0.25 tsp
+! Boil a cup and a half of water with the salt and ghee, stir in the rice flour, cover, then knead while hot. | ఒకటిన్నర కప్పు నీళ్ళు ఉప్పు, నెయ్యితో మరిగించి, బియ్యప్పిండి వేసి మూతపెట్టి, వేడిగా పిసకండి. | डेढ़ कप पानी नमक और घी के साथ उबालें, चावल का आटा मिलाएँ, ढकें, फिर गरम ही गूँधें। | ஒன்றரை கப் நீரை உப்பு, நெய்யுடன் கொதிக்க வைத்து, அரிசி மாவு சேர்த்து மூடி, சூட்டோடு பிசையவும். | ಒಂದೂವರೆ ಕಪ್ ನೀರನ್ನು ಉಪ್ಪು, ತುಪ್ಪದೊಂದಿಗೆ ಕುದಿಸಿ, ಅಕ್ಕಿ ಹಿಟ್ಟು ಹಾಕಿ ಮುಚ್ಚಿ, ಬಿಸಿಯಲ್ಲೇ ನಾದಿ.
+! Roll into balls as small as chickpeas. Children do this best. | శనగల సైజు చిన్న ఉండలు చేయండి. పిల్లలు బాగా చేస్తారు. | चने जितनी छोटी गोलियाँ बनाएँ। बच्चे यह सबसे अच्छा करते हैं। | கொண்டைக்கடலை அளவு சிறு உருண்டைகள் பிடிக்கவும். குழந்தைகள் நன்றாகச் செய்வார்கள். | ಕಡಲೆ ಗಾತ್ರದ ಸಣ್ಣ ಉಂಡೆ ಮಾಡಿ. ಮಕ್ಕಳು ಚೆನ್ನಾಗಿ ಮಾಡುತ್ತಾರೆ.
+milk milk @9m
+! Drop in the balls and cook gently until they float. @9l | ఉండలు వేసి తేలే వరకు మెల్లగా ఉడికించండి. | गोलियाँ डालें और तैरने तक धीरे पकाएँ। | உருண்டைகளைப் போட்டு மிதக்கும் வரை மெதுவாக வேக வைக்கவும். | ಉಂಡೆ ಹಾಕಿ ತೇಲುವವರೆಗೆ ಮೆಲ್ಲಗೆ ಬೇಯಿಸಿ.
+sweeten sugar,cardamom
+top coconut,cashew
+* Boil the milk well before the balls go in, or they fall apart. | ఉండలు వేసే ముందు పాలు బాగా మరగాలి, లేదంటే విడిపోతాయి. | गोलियाँ डालने से पहले दूध अच्छी तरह उबले, वरना बिखर जाएँगी। | உருண்டை போடும் முன் பால் நன்றாகக் கொதிக்க வேண்டும், இல்லையெனில் உடையும். | ಉಂಡೆ ಹಾಕುವ ಮೊದಲು ಹಾಲು ಚೆನ್ನಾಗಿ ಕುದಿಯಲಿ, ಇಲ್ಲದಿದ್ದರೆ ಒಡೆಯುತ್ತವೆ.

@@ -1,0 +1,198 @@
+# undhiyu | Gujarati | ld | 3 45 50 6 | dry | 6C7A2B
+T Surti undhiyu | ఉంధియు | उंधियू | உந்தியூ | ಉಂಧಿಯು
+= field_beans 250 g; yam 200 g; sweet_potato 2 pc; raw_banana 2 pc; brinjal 200 g; potato 3 pc; methi 100 g; besan 100 g; coconut 0.6 pc; coriander 60 g; green_chilli 6 pc; ginger 25 g; sugar 1 tbsp; ajwain 1 tsp; turmeric 0.5 tsp; lemon 1 pc; oil 150 ml; salt 2.5 tsp
+! Knead the chopped methi with besan, a pinch of sugar, turmeric, salt and a spoon of oil, shape small muthiya and fry them. @6m | మెంతికూరను శనగపిండి, చిటికెడు పంచదార, పసుపు, ఉప్పు, చెంచా నూనెతో పిసికి, చిన్న ముఠియాలు చేసి వేయించండి. | कटी मेथी को बेसन, चुटकी चीनी, हल्दी, नमक और एक चम्मच तेल से गूँधकर छोटी मुठिया बनाएँ और तलें। | வெந்தயக் கீரையைக் கடலை மாவு, சிட்டிகை சர்க்கரை, மஞ்சள், உப்பு, ஒரு ஸ்பூன் எண்ணெயுடன் பிசைந்து, சிறு முட்டியாக்கிப் பொரிக்கவும். | ಮೆಂತ್ಯ ಸೊಪ್ಪನ್ನು ಕಡಲೆಹಿಟ್ಟು, ಚಿಟಿಕೆ ಸಕ್ಕರೆ, ಅರಿಶಿನ, ಉಪ್ಪು, ಒಂದು ಚಮಚ ಎಣ್ಣೆಯಿಂದ ನಾದಿ, ಸಣ್ಣ ಮುಠಿಯಾ ಮಾಡಿ ಕರಿಯಿರಿ.
+coarse coconut,coriander,green_chilli,ginger,sugar,salt
+! Slit the brinjals, potatoes and raw bananas and stuff them with half of this green masala. | వంకాయలు, బంగాళాదుంపలు, అరటికాయలు చీల్చి, ఈ పచ్చ మసాలా సగం కూరండి. | बैंगन, आलू और कच्चे केले चीरकर आधा हरा मसाला भरें। | கத்திரிக்காய், உருளை, வாழைக்காயைக் கீறி, இந்தப் பச்சை மசாலாவில் பாதியை அடைக்கவும். | ಬದನೆ, ಆಲೂಗಡ್ಡೆ, ಬಾಳೆಕಾಯಿ ಸೀಳಿ, ಈ ಹಸಿರು ಮಸಾಲೆಯ ಅರ್ಧ ತುಂಬಿ.
+temper oil > ajwain -
+! Layer the field beans, yam and sweet potatoes, then the stuffed vegetables, with the rest of the masala between. Sprinkle a cup of water. | అనపగింజలు, కంద, చిలగడదుంపలు, పైన కూరిన కూరగాయలు, మధ్యలో మిగతా మసాలా పేర్చి, కప్పు నీళ్ళు చల్లండి. | सेम के दाने, जिमीकंद, शकरकंद, ऊपर भरी सब्ज़ियाँ और बीच में बचा मसाला परतों में लगाएँ। एक कप पानी छिड़कें। | அவரை விதை, சேனை, சர்க்கரைவள்ளி, மேலே அடைத்த காய்கள், நடுவில் மீதி மசாலா அடுக்கி, ஒரு கப் நீர் தெளிக்கவும். | ಅವರೆಕಾಳು, ಸುವರ್ಣಗಡ್ಡೆ, ಸಿಹಿಗೆಣಸು, ಮೇಲೆ ತುಂಬಿದ ತರಕಾರಿ, ನಡುವೆ ಉಳಿದ ಮಸಾಲೆ ಪದರ ಮಾಡಿ, ಒಂದು ಕಪ್ ನೀರು ಚಿಮುಕಿಸಿ.
+dum @30l
+! Tuck in the muthiya, squeeze the lemon juice over and cover for five minutes more. @5l | ముఠియాలు పెట్టి, నిమ్మరసం పిండి ఇంకో అయిదు నిమిషాలు మూతపెట్టండి. | मुठिया रखें, नींबू का रस निचोड़ें और पाँच मिनट और ढकें। | முட்டியா சேர்த்து, எலுமிச்சைச் சாறு பிழிந்து, இன்னும் ஐந்து நிமிடம் மூடவும். | ಮುಠಿಯಾ ಇಟ್ಟು, ನಿಂಬೆರಸ ಹಿಂಡಿ, ಇನ್ನೂ ಐದು ನಿಮಿಷ ಮುಚ್ಚಿ.
+serve poori
+* Uttarayan's dish. It was first cooked upside down in a clay pot under the ground. | ఉత్తరాయణ్ వంటకం. మొదట మట్టి కుండను తలకిందులుగా భూమిలో పెట్టి వండేవారు. | उत्तरायण का व्यंजन। पहले मटके को उल्टा ज़मीन में दबाकर पकाते थे। | உத்தராயண உணவு. முதலில் மண்பானையைத் தலைகீழாகப் பூமியில் புதைத்துச் சமைத்தார்கள். | ಉತ್ತರಾಯಣದ ಅಡುಗೆ. ಮೊದಲು ಮಡಕೆಯನ್ನು ತಲೆಕೆಳಗಾಗಿ ನೆಲದಲ್ಲಿ ಹೂತು ಬೇಯಿಸುತ್ತಿದ್ದರು.
+# khandvi | Gujarati | s | 3 10 15 4 | dry | EFC94C
+T Khandvi | ఖాండ్వీ | खांडवी | காண்ட்வி | ಖಾಂಡ್ವಿ
+= besan 120 g; curd 200 g; ginger 5 g; green_chilli 2 pc; turmeric 0.25 tsp; hing 0.1 tsp; mustard 1 tsp; sesame 1 tsp; curry_leaf 8 pc; coconut 0.1 pc; coriander 10 g; oil 2 tbsp; salt 0.75 tsp
+! Whisk the besan with the curd, turmeric, hing, salt, crushed ginger and green chilli and two cups of water without a single lump. | శనగపిండిని పెరుగు, పసుపు, ఇంగువ, ఉప్పు, దంచిన అల్లం, పచ్చిమిర్చి, రెండు కప్పుల నీళ్ళతో ఒక్క ఉండ లేకుండా చిలకండి. | बेसन को दही, हल्दी, हींग, नमक, कुटी अदरक-हरी मिर्च और दो कप पानी के साथ बिना गाँठ फेंटें। | கடலை மாவைத் தயிர், மஞ்சள், பெருங்காயம், உப்பு, இடித்த இஞ்சி, பச்சை மிளகாய், இரண்டு கப் நீருடன் கட்டியின்றிக் கலக்கவும். | ಕಡಲೆಹಿಟ್ಟನ್ನು ಮೊಸರು, ಅರಿಶಿನ, ಇಂಗು, ಉಪ್ಪು, ಜಜ್ಜಿದ ಶುಂಠಿ, ಹಸಿಮೆಣಸು, ಎರಡು ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಗಂಟಿಲ್ಲದೆ ಕಡೆಯಿರಿ.
+! Cook on a low flame, stirring all the time, until a drop smeared on a plate can be rolled up. @9l | సన్నని మంటపై ఆపకుండా కలుపుతూ, పళ్ళెంపై రాసిన చుక్క చుట్టగలిగే వరకు ఉడికించండి. | धीमी आँच पर लगातार चलाएँ, जब तक थाली पर लगी बूँद लपेटी न जा सके। | சிறு தீயில் இடைவிடாமல் கிளறி, தட்டில் தடவிய துளியைச் சுருட்ட முடியும் வரை வேக வைக்கவும். | ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬಿಡದೆ ಕಲಕಿ, ತಟ್ಟೆಗೆ ಸವರಿದ ಹನಿಯನ್ನು ಸುತ್ತಲು ಬರುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Spread it at once, very thin, on the back of steel plates. Cool, cut strips and roll them. | వెంటనే స్టీలు పళ్ళెం వెనక చాలా పల్చగా పరచండి. చల్లారాక పట్టీలు కోసి చుట్టండి. | तुरंत स्टील की थाली के पीछे बहुत पतला फैलाएँ। ठंडा होने पर पट्टियाँ काटकर लपेटें। | உடனே தட்டின் பின்புறம் மிக மெல்லியதாகப் பரப்பவும். ஆறியதும் பட்டையாக நறுக்கிச் சுருட்டவும். | ಕೂಡಲೇ ಸ್ಟೀಲ್ ತಟ್ಟೆಯ ಹಿಂಭಾಗಕ್ಕೆ ತುಂಬಾ ತೆಳ್ಳಗೆ ಹರಡಿ. ಆರಿದ ಮೇಲೆ ಪಟ್ಟಿ ಕತ್ತರಿಸಿ ಸುತ್ತಿ.
+pour oil > mustard,sesame,curry_leaf
+top coconut,coriander
+* You have two minutes from pan to plate. Get someone to help you spread. | గిన్నె నుండి పళ్ళెంకు రెండు నిమిషాలే. పరచడానికి ఒకరి సాయం తీసుకోండి. | कड़ाही से थाली तक बस दो मिनट हैं। फैलाने में किसी की मदद लें। | சட்டியிலிருந்து தட்டுக்கு இரண்டு நிமிடம்தான். பரப்ப ஒருவர் உதவி தேவை. | ಪಾತ್ರೆಯಿಂದ ತಟ್ಟೆಗೆ ಎರಡೇ ನಿಮಿಷ. ಹರಡಲು ಒಬ್ಬರ ಸಹಾಯ ತೆಗೆದುಕೊಳ್ಳಿ.
+# handvo | Gujarati | bs | 2 20 35 6 | flat | C98A34
+T Handvo (savoury lentil cake) | హాండ్వో | हांडवो | ஹாண்ட்வோ | ಹಾಂಡ್ವೋ
+= rice 200 g; chana_dal 80 g; toor 60 g; urad 30 g; curd 200 g; bottle_gourd 300 g; ginger 15 g; green_chilli 4 pc; turmeric 0.5 tsp; chilli_powder 1 tsp; sugar 1 tsp; baking_soda 0.25 tsp; mustard 1 tsp; sesame 1.5 tbsp; curry_leaf 12 pc; oil 5 tbsp; salt 1.5 tsp
+soak rice,chana_dal,toor,urad ~5h
+! Drain and grind coarsely with the curd, then leave it to ferment. ~8h | నీళ్ళు వంపి పెరుగుతో బరకగా రుబ్బి పులియనివ్వండి. | निथारकर दही के साथ दरदरा पीसें और खमीर उठने दें। | வடித்துத் தயிருடன் கொரகொரப்பாக அரைத்துப் புளிக்க விடவும். | ಬಸಿದು ಮೊಸರಿನೊಂದಿಗೆ ತರಿಯಾಗಿ ರುಬ್ಬಿ ಹುಳಿ ಬರಲು ಬಿಡಿ.
+grate bottle_gourd -
+mix ggpaste,bottle_gourd,green_chilli,turmeric,chilli_powder,sugar,baking_soda,salt
+temper oil > mustard,sesame,curry_leaf
+! Pour the batter over the seeds in a small deep pan, cover and cook on a low flame until the bottom is dark and crisp. @13l | చిన్న లోతైన పెనంలో ఆ తాలింపుపై పిండి పోసి, మూతపెట్టి సన్నని మంటపై అడుగు కరకరలాడే వరకు కాల్చండి. | छोटे गहरे पैन में तड़के पर घोल डालें, ढककर धीमी आँच पर नीचे से गहरा कुरकुरा होने तक पकाएँ। | சிறிய ஆழமான சட்டியில் தாளிப்பின் மேல் மாவை ஊற்றி, மூடி சிறு தீயில் அடி மொறுமொறுப்பாகும் வரை வேக வைக்கவும். | ಸಣ್ಣ ಆಳದ ಬಾಣಲೆಯಲ್ಲಿ ಒಗ್ಗರಣೆಯ ಮೇಲೆ ಹಿಟ್ಟು ಹಾಕಿ, ಮುಚ್ಚಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಅಡಿ ಗರಿಗರಿಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Turn it over with a plate and brown the other side. @9l | పళ్ళెం సాయంతో తిప్పి రెండో వైపు కాల్చండి. | थाली की मदद से पलटकर दूसरी तरफ़ भी सेंकें। | தட்டின் உதவியால் திருப்பி மறுபக்கமும் சிவக்க விடவும். | ತಟ್ಟೆಯ ಸಹಾಯದಿಂದ ತಿರುಗಿಸಿ ಇನ್ನೊಂದು ಕಡೆ ಬೇಯಿಸಿ.
+serve gchutney,tea
+* box
+# dal_dhokli | Gujarati | ld | 2 25 35 4 | curry | C98F33
+T Dal dhokli | దాల్ ఢోక్లీ | दाल ढोकली | தால் டோக்ளி | ದಾಲ್ ಢೋಕ್ಲಿ
+= toor 150 g; atta 200 g; besan 2 tbsp; peanut 40 g; tomato 1 pc; jaggery 25 g; tamarind 10 g; ginger 10 g; green_chilli 3 pc; turmeric 0.5 tsp; chilli_powder 1.5 tsp; coriander_powder 1 tsp; ajwain 0.5 tsp; mustard 0.5 tsp; cumin 0.5 tsp; clove 3 pc; cinnamon 1 pc; curry_leaf 10 pc; hing 0.25 tsp; ghee 2 tbsp; oil 1 tbsp; coriander 10 g; salt 2 tsp
+pressure toor,peanut,turmeric ^3/4 @13m
+stiff atta,besan,ajwain,oil,salt ~15
+! Thin the dal with four cups of water, add the tomato, jaggery, tamarind, ginger, green chillies, chilli powder and coriander powder and boil. @8m | పప్పులో నాలుగు కప్పుల నీళ్ళు పోసి, టమాటా, బెల్లం, చింతపండు, అల్లం, పచ్చిమిర్చి, కారం, ధనియాల పొడి వేసి మరిగించండి. | दाल में चार कप पानी, टमाटर, गुड़, इमली, अदरक, हरी मिर्च, लाल मिर्च और धनिया पाउडर डालकर उबालें। | பருப்பில் நான்கு கப் நீர், தக்காளி, வெல்லம், புளி, இஞ்சி, பச்சை மிளகாய், மிளகாய்த்தூள், மல்லித்தூள் சேர்த்துக் கொதிக்க விடவும். | ಬೇಳೆಗೆ ನಾಲ್ಕು ಕಪ್ ನೀರು, ಟೊಮೆಟೊ, ಬೆಲ್ಲ, ಹುಣಸೆ, ಶುಂಠಿ, ಹಸಿಮೆಣಸು, ಖಾರ, ಧನಿಯಾ ಪುಡಿ ಹಾಕಿ ಕುದಿಸಿ.
+! Roll the dough thin, cut into diamonds and drop them one by one into the boiling dal. Simmer until cooked through. @14l | పిండి పల్చగా ఒత్తి డైమండ్లుగా కోసి, మరిగే పప్పులో ఒక్కొక్కటిగా వేసి ఉడికించండి. | आटा पतला बेलकर तिकोने टुकड़े काटें और उबलती दाल में एक-एक करके डालें। पकने तक धीमा पकाएँ। | மாவை மெல்லியதாகத் தேய்த்து டைமண்டாக நறுக்கி, கொதிக்கும் பருப்பில் ஒவ்வொன்றாகப் போட்டு வேக வைக்கவும். | ಹಿಟ್ಟು ತೆಳ್ಳಗೆ ಲಟ್ಟಿಸಿ ಡೈಮಂಡ್ ಆಕಾರ ಕತ್ತರಿಸಿ, ಕುದಿಯುವ ಬೇಳೆಗೆ ಒಂದೊಂದಾಗಿ ಹಾಕಿ ಬೇಯಿಸಿ.
+pour ghee > mustard,cumin,clove,cinnamon,curry_leaf,hing
+finish coriander
+* It thickens as it stands. Keep hot water ready for the second helping. | ఉంచితే చిక్కబడుతుంది. రెండోసారికి వేడి నీళ్ళు ఉంచుకోండి. | रखने पर गाढ़ी हो जाती है। दूसरी बार के लिए गरम पानी तैयार रखें। | நேரம் ஆக ஆகக் கெட்டியாகும். இரண்டாம் முறைக்குச் சுடுநீர் வைத்துக்கொள்ளவும். | ಇಟ್ಟಷ್ಟೂ ಗಟ್ಟಿಯಾಗುತ್ತದೆ. ಎರಡನೇ ಸಲಕ್ಕೆ ಬಿಸಿನೀರು ಇಟ್ಟುಕೊಳ್ಳಿ.
+# gujarati_kadhi | Gujarati | ld | 1 5 15 4 | curry | F0E3AE
+T Gujarati kadhi | గుజరాతీ కడ్హీ | गुजराती कढ़ी | குஜராத்தி கடி | ಗುಜರಾತಿ ಕಢಿ
+= curd 400 g; besan 2.5 tbsp; jaggery 20 g; ginger 10 g; green_chilli 3 pc; cumin 0.5 tsp; mustard 0.5 tsp; methi_seed 0.25 tsp; clove 3 pc; cinnamon 1 pc; red_chilli 2 pc; curry_leaf 10 pc; hing 0.1 tsp; ghee 1.5 tbsp; coriander 10 g; salt 1.25 tsp
+whisk curd,besan,salt
+! Thin with three cups of water, add the jaggery and crushed ginger and green chilli and bring slowly to a boil, stirring. @9l | మూడు కప్పుల నీళ్ళు, బెల్లం, దంచిన అల్లం, పచ్చిమిర్చి వేసి కలుపుతూ నెమ్మదిగా మరిగించండి. | तीन कप पानी, गुड़ और कुटी अदरक-हरी मिर्च डालकर चलाते हुए धीरे-धीरे उबालें। | மூன்று கப் நீர், வெல்லம், இடித்த இஞ்சி, பச்சை மிளகாய் சேர்த்துக் கிளறியபடி மெதுவாகக் கொதிக்க விடவும். | ಮೂರು ಕಪ್ ನೀರು, ಬೆಲ್ಲ, ಜಜ್ಜಿದ ಶುಂಠಿ, ಹಸಿಮೆಣಸು ಹಾಕಿ ಕಲಕುತ್ತಾ ನಿಧಾನವಾಗಿ ಕುದಿಸಿ.
+pour ghee > cumin,mustard,methi_seed,clove,cinnamon,red_chilli,curry_leaf,hing
+finish coriander
+serve rice
+* Pale, thin and a little sweet. Turmeric does not go in. | తెల్లగా, పల్చగా, కొంచెం తీపిగా ఉంటుంది. పసుపు వేయరు. | हल्की, पतली और थोड़ी मीठी। इसमें हल्दी नहीं डलती। | வெளிர் நிறம், நீர்த்த பதம், லேசான இனிப்பு. மஞ்சள் சேர்ப்பதில்லை. | ತಿಳಿ ಬಣ್ಣ, ತೆಳು, ಸ್ವಲ್ಪ ಸಿಹಿ. ಅರಿಶಿನ ಹಾಕುವುದಿಲ್ಲ.
+# gujarati_dal | Gujarati | ld | 1 10 30 4 | curry | D69A2B
+T Gujarati dal (sweet and sour) | గుజరాతీ దాల్ | गुजराती दाल (खट्टी-मीठी) | குஜராத்தி தால் | ಗುಜರಾತಿ ದಾಲ್
+= toor 180 g; peanut 30 g; tomato 1 pc; jaggery 25 g; lemon 0.5 pc; ginger 10 g; green_chilli 2 pc; turmeric 0.5 tsp; chilli_powder 0.75 tsp; coriander_powder 1 tsp; mustard 0.5 tsp; cumin 0.5 tsp; methi_seed 0.25 tsp; clove 3 pc; cinnamon 1 pc; curry_leaf 10 pc; hing 0.25 tsp; ghee 2 tbsp; coriander 10 g; salt 1.25 tsp
+pressure toor,peanut,turmeric ^3/4 @13m
+mash cdal
+add tomato,jaggery,ginger,green_chilli,chilli_powder,coriander_powder,salt
+boilin hotwater ^2
+simmer @12m
+pour ghee > mustard,cumin,methi_seed,clove,cinnamon,curry_leaf,hing
+lemon lemon
+finish coriander
+serve rice,roti
+* Let it boil well. The boiling, not the masala, brings out the taste. | బాగా మరగనివ్వండి. రుచి మసాలా వల్ల కాదు, మరగడం వల్ల వస్తుంది. | इसे खूब उबलने दें। स्वाद मसाले से नहीं, उबाल से आता है। | நன்றாகக் கொதிக்க விடவும். சுவை மசாலாவால் அல்ல, கொதிப்பதால் வரும். | ಚೆನ್ನಾಗಿ ಕುದಿಯಲಿ. ರುಚಿ ಬರುವುದು ಮಸಾಲೆಯಿಂದಲ್ಲ, ಕುದಿಯುವುದರಿಂದ.
+# patra | Gujarati | s | 2 30 30 5 | dry | 5F6B2A
+T Patra (taro leaf rolls) | పాత్రా (చేమ ఆకులు) | पात्रा (अरबी के पत्ते) | பாத்ரா (சேப்ப இலை) | ಪಾತ್ರಾ (ಕೆಸುವಿನ ಎಲೆ)
+= taro_leaf 10 pc; besan 250 g; tamarind 25 g; jaggery 50 g; ginger 10 g; green_chilli 4 pc; chilli_powder 1 tsp; turmeric 0.5 tsp; ajwain 0.5 tsp; hing 0.25 tsp; mustard 1 tsp; sesame 1 tbsp; curry_leaf 10 pc; coconut 0.1 pc; oil 3 tbsp; salt 1.5 tsp
+tam
+batter besan,ggpaste,green_chilli,chilli_powder,turmeric,ajwain,hing,salt
+! Stir the tamarind juice and jaggery into the batter. Shave the thick veins off the taro leaves. | చింతపండు రసం, బెల్లం పిండిలో కలపండి. చేమ ఆకుల లావు ఈనెలు చెక్కేయండి. | इमली का रस और गुड़ घोल में मिलाएँ। अरबी के पत्तों की मोटी नसें छील दें। | புளிக்கரைசல், வெல்லத்தை மாவில் கலக்கவும். சேப்ப இலையின் தடித்த நரம்பைச் சீவவும். | ಹುಣಸೆ ರಸ, ಬೆಲ್ಲವನ್ನು ಹಿಟ್ಟಿಗೆ ಬೆರೆಸಿ. ಕೆಸುವಿನ ಎಲೆಯ ದಪ್ಪ ನಾರು ಹೆರೆಯಿರಿ.
+! Spread batter on a leaf, lay another on top the other way round, spread again, and after four leaves fold in the sides and roll up tight. | ఆకుపై పిండి రాసి, ఇంకో ఆకు ఎదురుగా పెట్టి మళ్ళీ రాసి, నాలుగు ఆకుల తర్వాత అంచులు మడిచి గట్టిగా చుట్టండి. | पत्ते पर घोल फैलाएँ, दूसरा पत्ता उल्टी दिशा में रखें, फिर फैलाएँ, चार पत्तों बाद किनारे मोड़कर कसकर लपेटें। | இலையில் மாவு தடவி, இன்னொரு இலையை எதிர்த்திசையில் வைத்து மீண்டும் தடவி, நான்கு இலைக்குப் பின் ஓரங்களை மடித்து இறுக்கிச் சுருட்டவும். | ಎಲೆಗೆ ಹಿಟ್ಟು ಸವರಿ, ಇನ್ನೊಂದು ಎಲೆ ಎದುರು ದಿಕ್ಕಿನಲ್ಲಿಟ್ಟು ಮತ್ತೆ ಸವರಿ, ನಾಲ್ಕು ಎಲೆಯ ನಂತರ ಅಂಚು ಮಡಚಿ ಬಿಗಿಯಾಗಿ ಸುತ್ತಿ.
+steam @22h -
+! Cool, slice, and toss in the oil with crackled mustard, sesame and curry leaves until the edges are crisp. @5m | చల్లారాక ముక్కలు కోసి, నూనెలో ఆవాలు, నువ్వులు, కరివేపాకు వేసి అంచులు కరకరలాడే వరకు వేయించండి. | ठंडा करके काटें और तेल में राई, तिल, करी पत्ता चटकाकर किनारे कुरकुरे होने तक सेंकें। | ஆறியதும் நறுக்கி, எண்ணெயில் கடுகு, எள், கறிவேப்பிலை தாளித்து ஓரம் மொறுமொறுப்பாகும் வரை வறுக்கவும். | ಆರಿದ ಮೇಲೆ ಕತ್ತರಿಸಿ, ಎಣ್ಣೆಯಲ್ಲಿ ಸಾಸಿವೆ, ಎಳ್ಳು, ಕರಿಬೇವು ಸಿಡಿಸಿ ಅಂಚು ಗರಿಗರಿಯಾಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+top coconut
+* The sour tamarind is not only for taste: it stops the leaf from itching the throat. | చింతపండు రుచికే కాదు, గొంతు దురద రాకుండా కూడా. | इमली सिर्फ़ स्वाद के लिए नहीं, गले की खुजली भी रोकती है। | புளி சுவைக்கு மட்டுமல்ல, தொண்டை அரிப்பையும் தடுக்கும். | ಹುಣಸೆ ರುಚಿಗೆ ಮಾತ್ರವಲ್ಲ, ಗಂಟಲು ತುರಿಕೆಯನ್ನೂ ತಡೆಯುತ್ತದೆ.
+# sev_tameta | Gujarati | ld | 1 5 15 4 | curry | CE5A24
+T Sev tameta nu shaak | సేవ్ టమాటా కూర | सेव टमेटा नु शाक | சேவ் தக்காளி கறி | ಸೇವ್ ಟೊಮೆಟೊ ಪಲ್ಯ
+= tomato 6 pc; sev 120 g; garlic 5 pc; green_chilli 2 pc; cumin 0.5 tsp; mustard 0.5 tsp; hing 0.1 tsp; chilli_powder 1 tsp; coriander_powder 1.5 tsp; turmeric 0.25 tsp; jaggery 15 g; coriander 10 g; oil 3 tbsp; salt 1 tsp
+temper oil > mustard,cumin,hing
+raw garlicp,green_chilli @1m
+tomato tomato,turmeric,chilli_powder,coriander_powder,salt @7m
+add jaggery
+boilin hotwater ^1 @3m
+! Scatter in the sev just before you sit down to eat. | తినడానికి కూర్చునే ముందే సేవ్ వేయండి. | खाने बैठने से ठीक पहले सेव डालें। | சாப்பிட உட்காரும் முன்பே சேவ் போடவும். | ಊಟಕ್ಕೆ ಕೂರುವ ಮೊದಲಷ್ಟೇ ಸೇವ್ ಹಾಕಿ.
+finish coriander
+serve roti,bajra
+* The dish for a day with nothing but tomatoes in the house. | ఇంట్లో టమాటాలు తప్ప ఏమీ లేని రోజు కూర. | जिस दिन घर में टमाटर के सिवा कुछ न हो, उस दिन की सब्ज़ी। | வீட்டில் தக்காளி மட்டுமே இருக்கும் நாளுக்கான கறி. | ಮನೆಯಲ್ಲಿ ಟೊಮೆಟೊ ಬಿಟ್ಟು ಏನೂ ಇಲ್ಲದ ದಿನದ ಅಡುಗೆ.
+# lasaniya_batata | Gujarati | ld | 1 15 20 4 | dry | B23A18
+T Lasaniya batata (garlic potatoes) | లసణియా బటాటా | लसणिया बटाटा (लहसुनी आलू) | பூண்டு உருளை (லசணியா) | ಲಸಣಿಯಾ ಬಟಾಟಾ
+= potato 600 g; garlic 20 pc; red_chilli 8 pc; cumin 1 tsp; coriander_powder 1 tsp; tomato 1 pc; lemon 0.5 pc; coriander 10 g; oil 4 tbsp; salt 1.25 tsp
+! Boil small potatoes in their skins until just done and peel them. @13m | చిన్న బంగాళాదుంపలు తొక్కతో ఉడికించి పొట్టు తీయండి. | छोटे आलू छिलके समेत उबालकर छीलें। | சிறிய உருளைக்கிழங்கைத் தோலுடன் வேக வைத்து உரிக்கவும். | ಸಣ್ಣ ಆಲೂಗಡ್ಡೆಯನ್ನು ಸಿಪ್ಪೆಯೊಂದಿಗೆ ಬೇಯಿಸಿ ಸುಲಿಯಿರಿ.
+softsoak red_chilli ~20 -
+grind red_chilli,garlic,cumin,salt
+! Cook the paste in the oil on a low flame for three minutes, then add the tomato and coriander powder. @6l | ముద్దను నూనెలో సన్నని మంటపై మూడు నిమిషాలు వేయించి, టమాటా, ధనియాల పొడి వేయండి. | पेस्ट को तेल में धीमी आँच पर तीन मिनट पकाएँ, फिर टमाटर और धनिया पाउडर डालें। | விழுதை எண்ணெயில் சிறு தீயில் மூன்று நிமிடம் வதக்கி, தக்காளி, மல்லித்தூள் சேர்க்கவும். | ಮಸಾಲೆಯನ್ನು ಎಣ್ಣೆಯಲ್ಲಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಮೂರು ನಿಮಿಷ ಹುರಿದು, ಟೊಮೆಟೊ, ಧನಿಯಾ ಪುಡಿ ಹಾಕಿ.
+toss potato @5l
+lemon lemon
+finish coriander
+serve bajra,chaas
+* Prick the potatoes with a fork, so that the garlic gets inside. | బంగాళాదుంపలను ఫోర్క్‌తో గుచ్చితే వెల్లుల్లి లోపలికి వెళ్తుంది. | आलू को काँटे से गोदें, लहसुन अंदर जाएगा। | உருளையை முள்கரண்டியால் குத்தினால் பூண்டு உள்ளே போகும். | ಆಲೂಗಡ್ಡೆಯನ್ನು ಫೋರ್ಕ್‌ನಿಂದ ಚುಚ್ಚಿದರೆ ಬೆಳ್ಳುಳ್ಳಿ ಒಳಗೆ ಹೋಗುತ್ತದೆ.
+# ringan_olo | Gujarati | ld | 1 10 25 4 | bowl | 8C5A3A
+T Ringan no olo (smoky brinjal) | రింగణ్ నో ఓళో (కాల్చిన వంకాయ) | रींगण नो ओळो (भुना बैंगन) | ரிங்கண் ஓளோ (சுட்ட கத்திரிக்காய்) | ರಿಂಗಣ್ ಓಳೋ (ಸುಟ್ಟ ಬದನೆ)
+= brinjal 700 g; onion 1 pc; spring_onion 60 g; tomato 2 pc; garlic 10 pc; green_chilli 4 pc; cumin 1 tsp; turmeric 0.25 tsp; chilli_powder 0.5 tsp; coriander 15 g; oil 4 tbsp; salt 1.25 tsp
+char brinjal @14m
+temper oil > cumin
+raw garlicp,green_chilli @1m
+soft onion,spring_onion @5m
+tomato tomato,turmeric,chilli_powder,salt @5m
+add brinjal
+simmer @4l
+finish coriander
+serve bajra,chaas,jag
+* Winter evenings in Kathiawad: olo, bajra rotla, jaggery, buttermilk, a cot outside. | కాఠియావాడ్ చలి సాయంత్రాలు: ఓళో, సజ్జ రొట్టె, బెల్లం, మజ్జిగ. | काठियावाड़ की सर्द शामें: ओळो, बाजरे का रोटला, गुड़, छाछ और बाहर खाट। | கத்தியவாடின் குளிர்கால மாலை: ஓளோ, கம்பு ரொட்டி, வெல்லம், மோர். | ಕಾಠಿಯಾವಾಡದ ಚಳಿಗಾಲದ ಸಂಜೆ: ಓಳೋ, ಸಜ್ಜೆ ರೊಟ್ಟಿ, ಬೆಲ್ಲ, ಮಜ್ಜಿಗೆ.
+# khaman | Gujarati | bs | 1 10 20 5 | dry | F0D04A
+T Nylon khaman | నైలాన్ ఖమన్ | नायलॉन खमण | நைலான் கமன் | ನೈಲಾನ್ ಖಮಣ್
+= besan 200 g; rava 1 tbsp; sugar 3 tbsp; lemon 1 pc; ginger 5 g; green_chilli 5 pc; turmeric 0.1 tsp; baking_soda 0.75 tsp; mustard 1 tsp; sesame 1 tsp; curry_leaf 12 pc; coriander 10 g; coconut 0.05 pc ?; oil 3 tbsp; salt 1 tsp
+batter besan,rava,gpaste,lemon,turmeric,salt
+! Set the steamer boiling and grease a tin. Beat the baking soda into the batter for ten seconds and pour it in while it froths. | ఆవిరి పాత్ర మరిగించి, గిన్నెకు నూనె రాయండి. సోడా వేసి పది సెకన్లు కలిపి, నురగ ఉండగానే పోయండి. | स्टीमर उबाल लें और टिन चिकना करें। घोल में सोडा दस सेकंड फेंटें और झाग रहते डाल दें। | நீராவிப் பாத்திரத்தைக் கொதிக்க வைத்து, தட்டில் எண்ணெய் தடவவும். மாவில் சோடாவைப் பத்து நொடி கலந்து, நுரைக்கும்போதே ஊற்றவும். | ಹಬೆ ಪಾತ್ರೆ ಕುದಿಸಿ, ತಟ್ಟೆಗೆ ಎಣ್ಣೆ ಸವರಿ. ಹಿಟ್ಟಿಗೆ ಸೋಡಾ ಹತ್ತು ಸೆಕೆಂಡ್ ಬೆರೆಸಿ, ನೊರೆಯಿರುವಾಗಲೇ ಸುರಿಯಿರಿ.
+steam @15h -
+! Crackle the mustard, sesame, green chillies and curry leaves in the oil, add a cup of water and the sugar, boil once and pour it over the cut khaman. @3m | నూనెలో ఆవాలు, నువ్వులు, పచ్చిమిర్చి, కరివేపాకు వేసి, కప్పు నీళ్ళు, పంచదార పోసి మరిగించి, కోసిన ఖమన్‌పై పోయండి. | तेल में राई, तिल, हरी मिर्च और करी पत्ता चटकाएँ, एक कप पानी और चीनी डालकर उबालें और कटे खमण पर डालें। | எண்ணெயில் கடுகு, எள், பச்சை மிளகாய், கறிவேப்பிலை தாளித்து, ஒரு கப் நீர், சர்க்கரை சேர்த்துக் கொதிக்க வைத்து, நறுக்கிய கமன் மேல் ஊற்றவும். | ಎಣ್ಣೆಯಲ್ಲಿ ಸಾಸಿವೆ, ಎಳ್ಳು, ಹಸಿಮೆಣಸು, ಕರಿಬೇವು ಸಿಡಿಸಿ, ಒಂದು ಕಪ್ ನೀರು, ಸಕ್ಕರೆ ಹಾಕಿ ಕುದಿಸಿ, ಕತ್ತರಿಸಿದ ಖಮಣ್ ಮೇಲೆ ಹಾಕಿ.
+top coriander
+* Too much turmeric and soda together turn it red. A pinch is enough. | పసుపు, సోడా ఎక్కువైతే ఎర్రబడుతుంది. చిటికెడు చాలు. | हल्दी ज़्यादा हो तो सोडे से मिलकर लाल पड़ जाता है। चुटकी भर काफ़ी है। | மஞ்சள் அதிகமானால் சோடாவுடன் சேர்ந்து சிவக்கும். சிட்டிகை போதும். | ಅರಿಶಿನ ಹೆಚ್ಚಾದರೆ ಸೋಡಾದೊಂದಿಗೆ ಸೇರಿ ಕೆಂಪಾಗುತ್ತದೆ. ಚಿಟಿಕೆ ಸಾಕು.
+# methi_muthiya | Gujarati | bs | 1 20 25 4 | dry | 8A8B3A
+T Methi muthiya | మెంతి ముఠియా | मेथी मुठिया | மேத்தி முட்டியா (வெந்தயக் கீரை) | ಮೆಂತ್ಯ ಮುಠಿಯಾ
+= methi 150 g; atta 150 g; besan 80 g; rava 30 g; curd 60 g; ginger 10 g; green_chilli 3 pc; turmeric 0.5 tsp; chilli_powder 0.75 tsp; sugar 1 tsp; mustard 0.75 tsp; sesame 1 tbsp; curry_leaf 10 pc; hing 0.1 tsp; oil 4 tbsp; salt 1.25 tsp
+wash methi
+! Knead the methi with the atta, besan, rava, curd, crushed ginger and green chillies, turmeric, chilli powder, sugar, salt and two spoons of oil. | మెంతికూరను గోధుమ పిండి, శనగపిండి, రవ్వ, పెరుగు, దంచిన అల్లం, పచ్చిమిర్చి, పసుపు, కారం, పంచదార, ఉప్పు, రెండు చెంచాల నూనెతో పిసకండి. | मेथी को आटे, बेसन, रवे, दही, कुटी अदरक-हरी मिर्च, हल्दी, लाल मिर्च, चीनी, नमक और दो चम्मच तेल से गूँधें। | வெந்தயக் கீரையைக் கோதுமை மாவு, கடலை மாவு, ரவை, தயிர், இடித்த இஞ்சி, பச்சை மிளகாய், மஞ்சள், மிளகாய்த்தூள், சர்க்கரை, உப்பு, இரண்டு ஸ்பூன் எண்ணெயுடன் பிசையவும். | ಮೆಂತ್ಯ ಸೊಪ್ಪನ್ನು ಗೋಧಿ ಹಿಟ್ಟು, ಕಡಲೆಹಿಟ್ಟು, ರವೆ, ಮೊಸರು, ಜಜ್ಜಿದ ಶುಂಠಿ, ಹಸಿಮೆಣಸು, ಅರಿಶಿನ, ಖಾರ, ಸಕ್ಕರೆ, ಉಪ್ಪು, ಎರಡು ಚಮಚ ಎಣ್ಣೆಯಿಂದ ನಾದಿ.
+! Shape into logs as long as your hand. | చేయి పొడవు కడ్డీలుగా చేయండి. | हाथ जितने लंबे रोल बनाएँ। | கை நீள உருளைகளாக்கவும். | ಕೈ ಉದ್ದದ ರೋಲ್ ಮಾಡಿ.
+steam @17h -
+temper oil > mustard,sesame,curry_leaf,hing
+! Slice the logs and toss them in this until brown and crisp. @5m | ముక్కలు కోసి ఆ తాలింపులో ఎర్రగా కరకరలాడే వరకు వేయించండి. | काटकर इसी तड़के में भूरा कुरकुरा होने तक सेंकें। | நறுக்கி, இந்தத் தாளிப்பில் மொறுமொறுப்பாகும் வரை வறுக்கவும். | ಕತ್ತರಿಸಿ ಈ ಒಗ್ಗರಣೆಯಲ್ಲಿ ಗರಿಗರಿಯಾಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+serve gchutney,tea
+* box
+# methi_gota | Gujarati | s | 1 10 12 4 | dry | 9A7A2A
+T Methi na gota | మెంతి గోటా (పకోడీ) | मेथी के गोटे | மேத்தி கோட்டா (பக்கோடா) | ಮೆಂತ್ಯ ಗೋಟಾ
+= besan 200 g; rava 2 tbsp; methi 100 g; green_chilli 5 pc; ginger 10 g; coriander_seed 1 tbsp; pepper 1 tsp; ajwain 0.5 tsp; sugar 1.5 tsp; baking_soda 0.25 tsp; oil 250 ml; salt 1.25 tsp
+batter besan,rava,ajwain,sugar,salt
+mix methi,ginger,green_chilli,coriander_seed,pepper
+! Pour two spoons of hot oil over the baking soda in the batter and beat it in. | పిండిలో సోడాపై రెండు చెంచాల వేడి నూనె పోసి బాగా కలపండి. | घोल में सोडे पर दो चम्मच गरम तेल डालकर फेंटें। | மாவில் சோடாவின் மேல் இரண்டு ஸ்பூன் சூடான எண்ணெய் ஊற்றி அடிக்கவும். | ಹಿಟ್ಟಿನಲ್ಲಿ ಸೋಡಾದ ಮೇಲೆ ಎರಡು ಚಮಚ ಬಿಸಿ ಎಣ್ಣೆ ಹಾಕಿ ಕಡೆಯಿರಿ.
+drop oil @5m
+serve tea,gchutney
+* hotoil
+# vedmi | Gujarati | ls | 2 25 25 5 | flat | D0A04A
+T Vedmi (sweet dal roti) | వేడ్మీ (పప్పు పూరణ్ పోళీ) | वेडमी (पूरन पोली) | வேட்மி (பருப்பு போளி) | ವೇಡ್ಮಿ (ಬೇಳೆ ಹೋಳಿಗೆ)
+= toor 200 g; jaggery 180 g; atta 300 g; cardamom 5 pc; nutmeg 0.25 pc; ghee 5 tbsp; oil 1 tbsp; salt 0.25 tsp
+pressure toor ^2/4 @12m
+! Cook the drained dal with the jaggery until a spoon stands up in it. Add the cardamom and nutmeg and cool. @11l | వంపిన పప్పును బెల్లంతో గరిటె నిలబడేంత గట్టిగా ఉడికించి, యాలకులు, జాజికాయ వేసి చల్లార్చండి. | निथरी दाल को गुड़ के साथ तब तक पकाएँ जब चम्मच खड़ा रहे। इलायची, जायफल मिलाकर ठंडा करें। | வடித்த பருப்பை வெல்லத்துடன் கரண்டி நிற்கும் பதம் வரை கிளறி, ஏலக்காய், ஜாதிக்காய் சேர்த்து ஆற விடவும். | ಬಸಿದ ಬೇಳೆಯನ್ನು ಬೆಲ್ಲದೊಂದಿಗೆ ಚಮಚ ನಿಲ್ಲುವಷ್ಟು ಗಟ್ಟಿಯಾಗಿ ಕಾಯಿಸಿ, ಏಲಕ್ಕಿ, ಜಾಯಿಕಾಯಿ ಹಾಕಿ ಆರಿಸಿ.
+dough atta,oil,salt ~20
+fill
+rollout
+griddle ghee @10m
+serve gjdal
+* Eat it soaked in ghee, with Gujarati dal beside it. Diets start tomorrow. | నెయ్యిలో ముంచి, పక్కన గుజరాతీ దాల్‌తో తినండి. డైట్ రేపటి నుండి. | घी में डुबोकर, साथ में गुजराती दाल। डाइट कल से। | நெய்யில் தோய்த்து, குஜராத்தி தாலுடன் சாப்பிடவும். டயட் நாளை முதல். | ತುಪ್ಪದಲ್ಲಿ ಅದ್ದಿ, ಗುಜರಾತಿ ದಾಲ್ ಜೊತೆ ತಿನ್ನಿ. ಡಯಟ್ ನಾಳೆಯಿಂದ.
+# mohanthal | Gujarati | s | 3 15 30 10 | dry | B8762F
+T Mohanthal | మోహన్‌థాల్ | मोहनथाल | மோகன்தால் | ಮೋಹನ್‌ಥಾಲ್
+= besan 300 g; ghee 220 g; milk 60 ml; sugar 250 g; cardamom 5 pc; almond 20 g; saffron 0.1 g ?
+! Rub the warm milk and three spoons of ghee into the besan, press it down for fifteen minutes and rub through a coarse sieve. | శనగపిండిలో వెచ్చటి పాలు, మూడు చెంచాల నెయ్యి కలిపి, పావుగంట నొక్కి ఉంచి, బరక జల్లెడలో జల్లించండి. | बेसन में गुनगुना दूध और तीन चम्मच घी मसलें, पंद्रह मिनट दबाकर रखें और मोटी छलनी से छानें। | கடலை மாவில் வெதுவெதுப்பான பால், மூன்று ஸ்பூன் நெய் பிசிறி, கால் மணி நேரம் அழுத்தி வைத்து, பெரிய கண் சல்லடையில் சலிக்கவும். | ಕಡಲೆಹಿಟ್ಟಿಗೆ ಬೆಚ್ಚಗಿನ ಹಾಲು, ಮೂರು ಚಮಚ ತುಪ್ಪ ಉಜ್ಜಿ, ಕಾಲು ಗಂಟೆ ಒತ್ತಿ ಇಟ್ಟು, ದಪ್ಪ ಜರಡಿಯಲ್ಲಿ ಜರಡಿ ಮಾಡಿ.
+gheeroast ghee > besan @16l
+! Boil the sugar with half a cup of water to a one-thread syrup and pour it into the besan off the flame, stirring until it thickens. @7m | పంచదార, అర కప్పు నీళ్ళతో తీగపాకం చేసి, మంట ఆపి శనగపిండిలో పోసి చిక్కబడే వరకు కలపండి. | चीनी और आधे कप पानी की एक तार की चाशनी बनाएँ, आँच बंद करके बेसन में डालें और गाढ़ा होने तक चलाएँ। | சர்க்கரையை அரை கப் நீரில் ஒரு கம்பிப் பதமாக்கி, அடுப்பை அணைத்து மாவில் ஊற்றிக் கெட்டியாகும் வரை கிளறவும். | ಸಕ್ಕರೆ, ಅರ್ಧ ಕಪ್ ನೀರಿನಿಂದ ಒಂದೆಳೆ ಪಾಕ ಮಾಡಿ, ಉರಿ ಆರಿಸಿ ಹಿಟ್ಟಿಗೆ ಹಾಕಿ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಕಲಕಿ.
+add cardamom,almond
+cut
+* The sieve makes the grains, and the grains make it mohanthal and not just a besan sweet. | జల్లెడ వల్లే రవ్వ రవ్వగా వస్తుంది, అదే మోహన్‌థాల్ గుర్తు. | छलनी से ही दाना बनता है, और दाना ही इसे मोहनथाल बनाता है। | சல்லடையால்தான் மணல் மணலாக வரும், அதுவே மோகன்தாலின் அடையாளம். | ಜರಡಿಯಿಂದಲೇ ಕಣಕಣ ಬರುತ್ತದೆ, ಅದೇ ಮೋಹನ್‌ಥಾಲ್ ಗುರುತು.
+# sukhdi | Gujarati | s | 1 3 12 8 | dry | A96F33
+T Sukhdi (gol papdi) | సుఖ్డీ | सुखड़ी (गोल पापड़ी) | சுக்டி | ಸುಖ್ಡಿ
+= atta 250 g; ghee 180 g; jaggery 180 g; dry_ginger 0.5 tsp; cardamom 3 pc ?
+gheeroast ghee > atta @8l
+! Switch off, wait two minutes, and stir in the grated jaggery and dry ginger until it melts. | మంట ఆపి, రెండు నిమిషాలాగి, తురిమిన బెల్లం, శొంఠి వేసి కరిగే వరకు కలపండి. | आँच बंद करें, दो मिनट रुकें और कसा गुड़ व सोंठ मिलाकर पिघलने तक चलाएँ। | அடுப்பை அணைத்து, இரண்டு நிமிடம் கழித்து, துருவிய வெல்லம், சுக்கு சேர்த்து உருகும் வரை கிளறவும். | ಉರಿ ಆರಿಸಿ, ಎರಡು ನಿಮಿಷ ಬಿಟ್ಟು, ತುರಿದ ಬೆಲ್ಲ, ಶುಂಠಿ ಹಾಕಿ ಕರಗುವವರೆಗೆ ಕಲಕಿ.
+cut
+* Three things, twelve minutes. If the jaggery goes in while the pan is on the fire, it turns to stone. | మూడే వస్తువులు, పన్నెండు నిమిషాలు. మంట మీద బెల్లం వేస్తే రాయిలా గట్టిపడుతుంది. | तीन चीज़ें, बारह मिनट। आँच पर गुड़ डाला तो पत्थर बन जाएगी। | மூன்று பொருள், பன்னிரண்டு நிமிடம். தீயில் இருக்கும்போது வெல்லம் போட்டால் கல்லாகிவிடும். | ಮೂರೇ ವಸ್ತು, ಹನ್ನೆರಡು ನಿಮಿಷ. ಉರಿಯ ಮೇಲೆ ಬೆಲ್ಲ ಹಾಕಿದರೆ ಕಲ್ಲಾಗುತ್ತದೆ.
+* week
+# dabeli | Gujarati | s | 1 15 15 4 | flat | B5502A
+T Kutchi dabeli | కచ్ఛీ దాబేలి | कच्छी दाबेली | கட்சி தாபேலி | ಕಚ್ಛಿ ದಾಬೇಲಿ
+= bread 8 pc; potato 4 pc; peanut 60 g; onion 1 pc; pomegranate 0.5 pc; sev 60 g; red_chilli 4 pc; coriander_seed 1 tbsp; cumin 0.5 tsp; clove 3 pc; cinnamon 1 pc; sugar 1 tsp; tamarind 15 g; jaggery 25 g; butter 40 g; coriander 15 g; oil 2 tbsp; salt 1.25 tsp
+boil potato
+roastpowder red_chilli,coriander_seed,cumin,clove,cinnamon @2l
+! Heat the oil, stir in this masala, the mashed potatoes, sugar, salt and a little water and mash to a soft filling. @4l | నూనె వేడి చేసి, ఈ మసాలా, చిదిమిన ఆలూ, పంచదార, ఉప్పు, కొంచెం నీళ్ళతో మెత్తటి పూర్ణం చేయండి. | तेल गरम करके यह मसाला, मसले आलू, चीनी, नमक और थोड़ा पानी मिलाकर नरम भरावन बनाएँ। | எண்ணெயில் இந்த மசாலா, மசித்த உருளை, சர்க்கரை, உப்பு, சிறிது நீர் சேர்த்து மென்மையான பூரணமாக்கவும். | ಎಣ್ಣೆಯಲ್ಲಿ ಈ ಮಸಾಲೆ, ಹಿಸುಕಿದ ಆಲೂ, ಸಕ್ಕರೆ, ಉಪ್ಪು, ಸ್ವಲ್ಪ ನೀರು ಹಾಕಿ ಮೃದು ಹೂರಣ ಮಾಡಿ.
+! Boil the tamarind and jaggery with half a cup of water to a sticky chutney. @4m | చింతపండు, బెల్లం అర కప్పు నీళ్ళతో చిక్కటి చట్నీగా మరిగించండి. | इमली और गुड़ को आधे कप पानी के साथ गाढ़ी चटनी बनने तक उबालें। | புளி, வெல்லத்தை அரை கப் நீரில் கெட்டிச் சட்னியாகக் காய்ச்சவும். | ಹುಣಸೆ, ಬೆಲ್ಲವನ್ನು ಅರ್ಧ ಕಪ್ ನೀರಿನಲ್ಲಿ ಗಟ್ಟಿ ಚಟ್ನಿಯಾಗುವವರೆಗೆ ಕುದಿಸಿ.
+! Spread chutney on the bread or pav, fill with potato, onion, roasted peanuts, pomegranate and coriander leaves, and toast in butter. @4m | బ్రెడ్ లేదా పావ్‌కు చట్నీ రాసి, ఆలూ, ఉల్లి, వేయించిన వేరుశనగలు, దానిమ్మ, కొత్తిమీర పెట్టి వెన్నలో కాల్చండి. | ब्रेड या पाव पर चटनी लगाएँ, आलू, प्याज़, भुनी मूंगफली, अनार और हरा धनिया भरें और मक्खन में सेंकें। | பிரெட் அல்லது பாவில் சட்னி தடவி, உருளை, வெங்காயம், வறுத்த வேர்க்கடலை, மாதுளை, கொத்தமல்லி வைத்து வெண்ணெயில் சுடவும். | ಬ್ರೆಡ್ ಅಥವಾ ಪಾವ್‌ಗೆ ಚಟ್ನಿ ಸವರಿ, ಆಲೂ, ಈರುಳ್ಳಿ, ಹುರಿದ ಶೇಂಗಾ, ದಾಳಿಂಬೆ, ಕೊತ್ತಂಬರಿ ತುಂಬಿ ಬೆಣ್ಣೆಯಲ್ಲಿ ಸುಡಿ.
+! Roll the open sides in sev. | తెరిచిన అంచులను సేవ్‌లో అద్దండి. | खुले किनारों को सेव में लपेटें। | திறந்த ஓரங்களைச் சேவில் பிரட்டவும். | ತೆರೆದ ಅಂಚುಗಳನ್ನು ಸೇವ್‌ನಲ್ಲಿ ಹೊರಳಿಸಿ.
+* Dabeli means "pressed". Press it well on the tawa. | దాబేలి అంటే "నొక్కినది". పెనంపై బాగా నొక్కండి. | दाबेली यानी "दबाई हुई"। तवे पर अच्छी तरह दबाएँ। | தாபேலி என்றால் "அழுத்தியது". கல்லில் நன்றாக அழுத்தவும். | ದಾಬೇಲಿ ಎಂದರೆ "ಒತ್ತಿದ್ದು". ಕಾವಲಿಯಲ್ಲಿ ಚೆನ್ನಾಗಿ ಒತ್ತಿ.
+# khichu | Gujarati | bs | 1 2 12 3 | bowl | EDE6D3
+T Khichu (steamed rice dough) | ఖిచూ | खीचू | கிச்சூ | ಖೀಚು
+= rice_flour 200 g; cumin 1 tsp; ajwain 0.25 tsp; green_chilli 3 pc; baking_soda 0.1 tsp; oil 4 tbsp; chilli_powder 0.5 tsp; salt 1 tsp
+! Boil three cups of water with the cumin, ajwain, crushed green chillies, salt and baking soda for three minutes. @3m | మూడు కప్పుల నీళ్ళు జీలకర్ర, వాము, దంచిన పచ్చిమిర్చి, ఉప్పు, సోడాతో మూడు నిమిషాలు మరిగించండి. | तीन कप पानी में जीरा, अजवाइन, कुटी हरी मिर्च, नमक और सोडा डालकर तीन मिनट उबालें। | மூன்று கப் நீரில் சீரகம், ஓமம், இடித்த பச்சை மிளகாய், உப்பு, சோடா சேர்த்து மூன்று நிமிடம் கொதிக்க விடவும். | ಮೂರು ಕಪ್ ನೀರಿಗೆ ಜೀರಿಗೆ, ಓಮ, ಜಜ್ಜಿದ ಹಸಿಮೆಣಸು, ಉಪ್ಪು, ಸೋಡಾ ಹಾಕಿ ಮೂರು ನಿಮಿಷ ಕುದಿಸಿ.
+stirflour rice_flour
+! Beat it hard with a rolling pin until there are no dry spots, cover and steam on the lowest flame. @7l | అప్పడాల కర్రతో గట్టిగా కలిపి, మూతపెట్టి అతి సన్నని మంటపై మగ్గించండి. | बेलन से ज़ोर से घोटें, ढककर सबसे धीमी आँच पर भाप में पकाएँ। | பூரிக்கட்டையால் வலுவாகக் கிளறி, மூடி மிகச் சிறு தீயில் வேக வைக்கவும். | ಲಟ್ಟಣಿಗೆಯಿಂದ ಜೋರಾಗಿ ಕಲಕಿ, ಮುಚ್ಚಿ ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.
+! Serve in bowls with raw oil and chilli powder on top. | గిన్నెలలో వేసి, పైన పచ్చి నూనె, కారం వేసి ఇవ్వండి. | कटोरियों में डालकर ऊपर कच्चा तेल और लाल मिर्च डालें। | கிண்ணத்தில் வைத்து, மேலே பச்சை எண்ணெய், மிளகாய்த்தூள் ஊற்றிப் பரிமாறவும். | ಬಟ್ಟಲಲ್ಲಿ ಹಾಕಿ, ಮೇಲೆ ಹಸಿ ಎಣ್ಣೆ, ಖಾರದ ಪುಡಿ ಹಾಕಿ ಕೊಡಿ.
+* This is papad dough. Children stole it so often that it became a dish. | ఇది అప్పడాల పిండి. పిల్లలు అంతలా దొంగిలించి తిన్నారు, అదే వంటకమైంది. | यह पापड़ का आटा है। बच्चों ने इतना चुराकर खाया कि व्यंजन बन गया। | இது அப்பள மாவு. குழந்தைகள் அடிக்கடி திருடித் தின்றதால் உணவாகிவிட்டது. | ಇದು ಹಪ್ಪಳದ ಹಿಟ್ಟು. ಮಕ್ಕಳು ಕದ್ದು ತಿಂದು ತಿಂದು ಇದೇ ಒಂದು ತಿಂಡಿಯಾಯಿತು.
+# doodhpak | Gujarati | s | 1 5 45 6 | bowl | F3E4BF
+T Doodhpak | దూధ్‌పాక్ | दूधपाक | தூத்பாக் | ದೂಧ್‌ಪಾಕ್
+= milk 1.5 l; rice 40 g; sugar 120 g; almond 15 g; cardamom 4 pc; saffron 0.1 g ?; ghee 1 tsp
+! Rub the washed rice with the ghee, so that the grains stay apart. | కడిగిన బియ్యానికి నెయ్యి రాయండి, గింజలు విడిగా ఉంటాయి. | धुले चावल में घी मलें, ताकि दाने अलग रहें। | கழுவிய அரிசியில் நெய் பிசிறவும், சாதம் தனித்தனியாக இருக்கும். | ತೊಳೆದ ಅಕ್ಕಿಗೆ ತುಪ್ಪ ಉಜ್ಜಿ, ಅಗುಳು ಬೇರೆ ಬೇರೆ ಇರುತ್ತದೆ.
+milk milk
+! Add the rice and cook on a low flame, stirring often, until soft and the milk has gone down by a third. @32l | బియ్యం వేసి, తరచూ కలుపుతూ, మెత్తబడి పాలు మూడో వంతు తగ్గే వరకు సన్నని మంటపై ఉడికించండి. | चावल डालें और धीमी आँच पर बार-बार चलाते हुए नरम होने और दूध एक तिहाई घटने तक पकाएँ। | அரிசி சேர்த்து, அடிக்கடி கிளறி, மென்மையாகிப் பால் மூன்றில் ஒரு பங்கு வற்றும் வரை சிறு தீயில் வேக வைக்கவும். | ಅಕ್ಕಿ ಹಾಕಿ, ಆಗಾಗ ಕಲಕುತ್ತಾ, ಮೃದುವಾಗಿ ಹಾಲು ಮೂರನೇ ಒಂದು ಭಾಗ ಇಳಿಯುವವರೆಗೆ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.
+sweeten sugar @5l
+finish cardamom,almond
+servecool poori
+* Thinner than kheer, and that is right. | ఖీర్ కంటే పల్చగా ఉంటుంది, అదే సరైనది. | खीर से पतला होता है, और यही सही है। | கீரை விட நீர்த்தது, அதுவே சரி. | ಖೀರಿಗಿಂತ ತೆಳು, ಅದೇ ಸರಿ.

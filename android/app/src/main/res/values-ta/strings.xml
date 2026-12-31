@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_about">இன்றைய சமையல், முதலில் பயன்படுத்த வேண்டியவை</string>
+    <string name="widget_sample_title">இன்று</string>
+    <string name="widget_sample_meals">காலை: இட்லி\nமதியம்: சாம்பார் சாதம்\nஇரவு: தோசை</string>
+    <string name="widget_sample_soon">முதலில் பயன்படுத்த: கீரை, தயிர்</string>
+</resources>
