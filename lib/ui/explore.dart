@@ -10,6 +10,7 @@ import '../state.dart';
 import 'art.dart';
 import 'common.dart';
 import 'festivals_screen.dart';
+import 'recipe_screen.dart';
 
 /// A photo with words on its lower edge.
 class PhotoTile extends StatelessWidget {
@@ -28,13 +29,14 @@ class PhotoTile extends StatelessWidget {
       onTap: onTap,
       excludeSemantics: true,
       child: Lifted(
-        child: Material(
+        child: Closer(
+          builder: (context, scale) => Material(
           color: const Color(0xFF0E5C41),
           borderRadius: BorderRadius.circular(20),
           clipBehavior: Clip.antiAlias,
           child: Stack(
             children: [
-              if (dish != null) Positioned.fill(child: DishArt(dish!, size: width)),
+              if (dish != null) Positioned.fill(child: Close(scale, child: DishArt(dish!, size: width))),
               const Positioned.fill(
                 child: DecoratedBox(
                   decoration: BoxDecoration(
@@ -70,29 +72,36 @@ class PhotoTile extends StatelessWidget {
               Positioned.fill(child: Material(color: Colors.transparent, child: InkWell(onTap: onTap))),
             ],
           ),
+          ),
         ),
       ),
     );
   }
 }
 
-/// Tiles in one row that scrolls sideways, all as tall as the tallest.
+/// Tiles in one row that scrolls sideways, all as tall as the tallest. Where
+/// there is room for a wide page: as many as fit, and no scrolling.
 class TileRail extends StatelessWidget {
-  final List<Widget> tiles;
+  final List<Widget> Function(double width) tiles;
   const TileRail(this.tiles, {super.key});
   @override
-  Widget build(BuildContext context) => SingleChildScrollView(
-    scrollDirection: Axis.horizontal,
-    clipBehavior: Clip.none,
-    child: IntrinsicHeight(
+  Widget build(BuildContext context) {
+    final n = context.two ? ((context.room + 14) / 164).floor() : 0, space = n > 0 ? 14.0 : 12.0;
+    final all = tiles(n > 0 ? (context.room - space * (n - 1)) / n : 138);
+    final row = IntrinsicHeight(
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          for (final (i, w) in tiles.indexed) ...[if (i > 0) const SizedBox(width: 12), w],
+          for (final (i, w) in (n > 0 ? all.take(n) : all).indexed) ...[if (i > 0) SizedBox(width: space), w],
         ],
       ),
-    ),
-  );
+    );
+    return n > 0
+        ? row
+        : Sideways(
+            child: SingleChildScrollView(scrollDirection: Axis.horizontal, clipBehavior: Clip.none, child: row),
+          );
+  }
 }
 
 /// How many dishes each region has for this household.
@@ -169,10 +178,11 @@ class TilesScreen extends StatelessWidget {
       ],
     ),
     body: PageList(
+      wide: true,
       children: [
         LayoutBuilder(
           builder: (context, box) {
-            final n = (box.maxWidth / 190).floor().clamp(2, 4), w = (box.maxWidth - 12 * (n - 1)) / n;
+            final n = (box.maxWidth / 190).floor().clamp(2, 6), w = (box.maxWidth - 12 * (n - 1)) / n;
             final tiles = festival ? festivalTiles(context, w) : regionTiles(context, w);
             return Column(
               children: [
@@ -228,31 +238,34 @@ class _RegionScreenState extends State<RegionScreen> {
     return Scaffold(
       appBar: AppBar(title: Text(cuisineName(context, widget.region))),
       body: PageList(
+        wide: true,
         children: [
-          SingleChildScrollView(
-            scrollDirection: Axis.horizontal,
-            clipBehavior: Clip.none,
-            child: Row(
-              children: [
-                for (final m in [null, ...Meal.values])
-                  if (m == null || all.any((x) => x.recipe.meals.contains(m)))
-                    Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: ChoiceChip(
-                        label: Text(
-                          m == null
-                              ? context.tr('{0} dishes', '{0} వంటలు', [all.length])
-                              : mealName(context, m),
+          Sideways(
+            child: SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              clipBehavior: Clip.none,
+              child: Row(
+                children: [
+                  for (final m in [null, ...Meal.values])
+                    if (m == null || all.any((x) => x.recipe.meals.contains(m)))
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: ChoiceChip(
+                          label: Text(
+                            m == null
+                                ? context.tr('{0} dishes', '{0} వంటలు', [all.length])
+                                : mealName(context, m),
+                          ),
+                          selected: meal == m,
+                          onSelected: (_) => setState(() => meal = m),
                         ),
-                        selected: meal == m,
-                        onSelected: (_) => setState(() => meal = m),
                       ),
-                    ),
-              ],
+                ],
+              ),
             ),
           ),
           const SizedBox(height: 12),
-          for (final (i, m) in list.indexed) RecipeRow(m, big: i == 0, key: ValueKey(m.recipe.id)),
+          ...dishRows(context, list),
         ],
       ),
     );
@@ -273,12 +286,13 @@ class FestivalScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(f.name(app.lang))),
       body: PageList(
+        wide: true,
         children: [
           if (next != null)
             Text(whenText(context, next.day), style: t.titleMedium?.copyWith(color: c.leaf)),
           Text(f.note(app.lang), style: t.bodyLarge),
           const SizedBox(height: 14),
-          for (final (i, m) in list.indexed) RecipeRow(m, big: i == 0, key: ValueKey(m.recipe.id)),
+          ...dishRows(context, list),
           if (list.length < f.dishes.length)
             Text(
               context.tr('Some dishes are not shown because of your food rules.', 'మీ ఆహార నియమాల వల్ల కొన్ని వంటలు చూపలేదు.'),
@@ -286,8 +300,48 @@ class FestivalScreen extends StatelessWidget {
             ),
           if (next != null && list.isNotEmpty) ...[
             const SizedBox(height: 14),
-            PlanFeast(next, [for (final m in list) m.recipe]),
+            Align(
+              alignment: context.two ? AlignmentDirectional.centerStart : Alignment.center,
+              child: PlanFeast(next, [for (final m in list) m.recipe]),
+            ),
           ],
+        ],
+      ),
+    );
+  }
+}
+
+/// The dish of a link. Dishes of other people come from the server a moment
+/// after the app has started.
+class DishLink extends StatelessWidget {
+  final String id;
+  const DishLink(this.id, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    if (context.app.recipe(id) case final r?) return RecipeScreen(r);
+    return Scaffold(
+      appBar: AppBar(),
+      body: PageList(
+        children: [
+          Empty(
+            icon: Icons.search_off,
+            says: context.tr('Even three wishes did not find this one.', 'మూడు కోరికలు కోరినా ఇది దొరకలేదు!'),
+            title: context.tr('This dish is not here', 'ఈ వంట ఇక్కడ లేదు'),
+            body: context.tr(
+              'The link may be old, or the dish may be someone’s own recipe.',
+              'లింక్ పాతది కావచ్చు, లేదా అది ఎవరి సొంత వంటో కావచ్చు.',
+            ),
+            actions: [
+              FilledButton(
+                onPressed: () {
+                  context.appRead.tab.value = 1;
+                  Navigator.of(context).maybePop();
+                },
+                child: Text(context.tr('All dishes', 'అన్ని వంటలు')),
+              ),
+            ],
+          ),
         ],
       ),
     );

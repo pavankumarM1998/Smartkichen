@@ -18,6 +18,7 @@ import 'package:cookgenie/ui/diary_screen.dart';
 import 'package:cookgenie/ui/explore.dart';
 import 'package:cookgenie/ui/family_screen.dart';
 import 'package:cookgenie/ui/festivals_screen.dart';
+import 'package:cookgenie/ui/frame.dart';
 import 'package:cookgenie/ui/gas_screen.dart';
 import 'package:cookgenie/ui/genie_screen.dart';
 import 'package:cookgenie/ui/impact_screen.dart';
@@ -126,6 +127,12 @@ Future<void> tap(WidgetTester t, Finder f) async {
   await t.tap(f.first);
   await t.pump();
   await t.pump(const Duration(milliseconds: 600));
+}
+
+/// By the bottom bar, or by the side menu of a wide window.
+Future<void> openTab(WidgetTester t, int i) async {
+  final side = find.descendant(of: find.byType(SideMenu), matching: find.byType(InkWell));
+  await tap(t, (side.evaluate().isEmpty ? find.byType(NavigationDestination) : side).at(i));
 }
 
 /// Lets toasts and reminder timers run out so no timer outlives the test.
@@ -542,6 +549,7 @@ void main() {
       ('small phone, large text', const Size(340, 640), 1.4),
       ('phone', const Size(412, 915), 1.0),
       ('tablet', const Size(1000, 760), 1.0),
+      ('computer', const Size(1440, 900), 1.0),
     ]) {
       final p = busy(lang, theme: name == 'phone' ? 'dark' : 'light');
       Future<void> scrollThrough(WidgetTester t) async {
@@ -558,7 +566,7 @@ void main() {
         fill(app);
         await t.pump();
         for (var i = 0; i < 5; i++) {
-          await tap(t, find.byType(NavigationDestination).at(i));
+          await openTab(t, i);
           await scrollThrough(t);
         }
         await finish(t);

@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
@@ -43,13 +42,10 @@ class ShopTab extends StatelessWidget {
                   IconButton(
                     tooltip: context.tr('Send list', 'జాబితా పంపు'),
                     icon: const Icon(Icons.share_outlined),
-                    onPressed: () => SharePlus.instance.share(
-                      ShareParams(
-                        text: [
+                    onPressed: () => shareText(context, [
                           trIn(lang, 'Shopping list', 'కొనాల్సినవి'),
                           for (final s in open) '• ${s.label(lang)}: ${fmtQty(s.qty, s.unit, lang)}',
                         ].join('\n'),
-                      ),
                     ),
                   ),
                 ],

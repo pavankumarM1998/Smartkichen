@@ -50,9 +50,9 @@ class _PantryScreenState extends State<PantryScreen> {
         children: [
           SizedBox(
             height: 56,
-            child: ListView(
+            child: Sideways(child: ListView(
               scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: gap),
+              padding: const EdgeInsets.symmetric(horizontal: gap) + context.sides(),
               children: [
                 for (final x in [null, ...FoodCat.values])
                   Padding(
@@ -68,7 +68,7 @@ class _PantryScreenState extends State<PantryScreen> {
                     ),
                   ),
               ],
-            ),
+            )),
           ),
           Expanded(
             child: PageList(

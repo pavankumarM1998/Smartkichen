@@ -50,6 +50,9 @@ class AppState extends ChangeNotifier {
     _load();
   }
 
+  /// The open tab, for the bottom bar and the side menu.
+  final tab = ValueNotifier(0);
+
   Profile profile = const Profile();
   List<PantryItem> pantry = [];
   List<ShopItem> shopping = [];

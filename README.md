@@ -5,7 +5,8 @@ Kannada. It knows what is in your kitchen, suggests what to cook before food goe
 only what you need to buy.
 
 No ads, and no account needed: signing in with a mail address only adds a backup. Everything works offline except
-Genie, sign-in and backup, barcode lookup and, on some phones, speech. Version 1.3.0, for Android 7.0 and newer.
+Genie, sign-in and backup, barcode lookup and, on some phones, speech. Version 1.3.0, for Android 7.0 and newer, and
+for browsers on a phone, tablet or computer: **[cookgenie.pages.dev](https://cookgenie.pages.dev)**
 
 ![Kitchen, Cook, regions and a recipe](docs/screens.jpg)
 
@@ -54,6 +55,19 @@ Type a list ("2 kg onions, milk 1L, 6 eggs"), say it in any of the five language
 2. Tick what is at home.
 3. Open **Plan** and tap **Plan my week**, then **Make shopping list**.
 
+## In a browser
+
+The web version is the same app. On a computer it has a menu on the left, dishes in a grid, and the ingredients next to
+the method. It also works without internet after the first visit; dishes you have not seen yet then show a drawing
+instead of their photo.
+
+- Every dish has its own address, such as `/#/dish/idli`, so a link to it can be sent to anyone.
+- While cooking, the arrow keys turn the steps and Esc leaves. Keep the tab open for the timer bell.
+- Choose **Install** or **Add to Home screen** in the browser to open it like an app.
+- There is no daily reminder and no home screen widget. Reading aloud needs a voice for your language in the browser;
+  speaking to the app works in Chrome, Edge and Safari.
+- The data is kept in that browser. Sign in to have the same kitchen on your phone.
+
 ## Privacy
 
 Your pantry, plans, diary and recipes are kept on the phone. If you sign in, one copy is also kept in your account so
@@ -70,6 +84,8 @@ The photos of your own recipes and the AI key are not part of that copy. Setting
 | A request for new dishes, without anything about you | When the app is opened, at most once an hour, if the free AI is part of the app |
 | Your voice, to the phone's own speech service | When you speak to the app, if that service works online |
 
+In a browser the scanner is part of the app and sends nothing, and your voice goes to the browser's own speech service.
+
 | Permission | Used for |
 |---|---|
 | Camera | Barcodes, and photos for Genie or your own recipes |
@@ -82,7 +98,7 @@ The photos of your own recipes and the AI key are not part of that copy. Setting
 | Platform | State |
 |---|---|
 | Android | Tested on a real phone, in all five languages, light and dark |
-| Web | Same code; being prepared as the next version |
+| Web | Online at [cookgenie.pages.dev](https://cookgenie.pages.dev). Tested in Chrome on a computer, at phone, tablet and computer sizes, in all five languages, light and dark. Not tried yet in Safari or Firefox |
 | iOS | Project files are included, but it has not been built or tested yet |
 
 ---
@@ -96,10 +112,28 @@ flutter pub get
 flutter test
 flutter run                      # connected phone, or -d chrome
 flutter build apk --release --target-platform android-arm,android-arm64 --dart-define-from-file=config/firebase.json
-flutter build web --release --dart-define-from-file=config/firebase.json
 ```
 
 That APK is for real phones and leaves out the PC emulator libraries. On an emulator use `flutter run`.
+
+## Web version
+
+```sh
+flutter build web --release --no-web-resources-cdn --no-wasm-dry-run --pwa-strategy=none --dart-define-from-file=config/firebase.json
+dart run tool/web/pack.dart --server
+cd server
+npm run deploy
+```
+
+The second command gets the build ready and copies it into `server/public`, so the app and the Genie server share one
+address. Without `--server` it only prepares `build/web`. To try both on this computer, run
+`npx wrangler@4 pages dev` in `server` instead of the last command.
+
+- A first visit downloads about 5 MB. Hindi, Tamil and Kannada letters and the dish photos come when they are needed.
+- `web/sw.js` keeps the app for use without internet. A new build is shown on the next visit.
+- Nothing is loaded from other sites. `server/public/_headers` allows only the services the app uses; add a new one there.
+- `web/zxing/` reads barcodes in browsers that cannot do it themselves. It has to be the version that `mobile_scanner`
+  asks for (`lib/src/web/web_library_versions.dart` in that package); the top of `reader.js` says what was changed.
 
 ## Login and backup
 
@@ -160,9 +194,10 @@ Keep the key and its passwords backed up.
 | `lib/state.dart` | App data, saving, backup |
 | `lib/ui/` | Screens |
 | `assets/dishes/` | One picture per dish, named by the dish id |
-| `server/` | The free AI and the shared book of new dishes, for Cloudflare |
+| `server/` | The free AI and the shared book of new dishes, for Cloudflare. The web version goes online with it |
+| `web/`, `tool/web/` | Start page and offline use in a browser, and the script that gets a build ready |
 | `packages/speech_to_text/` | The speech plugin with one fix; its README says what and when to go back |
-| `test/` | Rules, recipes, translations, main flows, and every screen in five languages at three sizes |
+| `test/` | Rules, recipes, translations, main flows, and every screen in five languages at four sizes |
 | `tool/photos/` | What each dish looks like, and the script that turns that into pictures |
 | `design_samples/` | The look of the app and how to change its pictures. The app does not use this folder |
 
@@ -183,4 +218,5 @@ The tests fail if a recipe or text is missing in any of the five languages, or a
 - The dish pictures are made with AI (FLUX.2 klein 4B, Apache 2.0) on an ordinary laptop, from a written description
   of each dish. They show how a dish looks, but small details can differ from the real one. No credits are needed.
 - The Anek fonts are under the SIL Open Font License (`assets/fonts/OFL.txt`); their line spacing was adjusted.
+- The barcode reader for browsers is [zxing-wasm](https://github.com/Sec-ant/zxing-wasm) (MIT), made from zxing-cpp (Apache 2.0).
 - Product names come from [Open Food Facts](https://openfoodfacts.org), an open database under the ODbL.

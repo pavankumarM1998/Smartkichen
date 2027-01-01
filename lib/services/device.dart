@@ -10,6 +10,7 @@ import '../core/l10n.dart';
 import '../logic/calendar.dart';
 import '../logic/kitchen.dart';
 import '../models.dart';
+import 'browser.dart' as browser;
 
 bool get _phone =>
     !kIsWeb &&
@@ -30,8 +31,14 @@ class Voice {
         _waits = true;
       }
       await _tts.stop();
-      if (!kIsWeb && await _tts.isLanguageAvailable(code) != true) return false;
-      await _tts.setLanguage(code);
+      if (kIsWeb) {
+        final voice = await browser.voiceFor(lang);
+        if (voice == null) return false;
+        await _tts.setLanguage(voice);
+      } else {
+        if (await _tts.isLanguageAvailable(code) != true) return false;
+        await _tts.setLanguage(code);
+      }
       await _tts.setSpeechRate(kIsWeb ? 0.9 : 0.45);
       await _tts.speak(text);
       return true;
@@ -126,7 +133,7 @@ class Ears {
           }
         },
         listenOptions: SpeechListenOptions(
-          localeId: '${lang}_IN',
+          localeId: kIsWeb ? '$lang-IN' : '${lang}_IN',
           listenMode: command ? ListenMode.search : ListenMode.dictation,
           cancelOnError: true,
           pauseFor: command ? null : const Duration(seconds: 4),
@@ -265,6 +272,7 @@ class Reminders {
   /// Lets a kitchen timer ring while another app is open or the screen is off.
   /// False when the phone may then deliver it some minutes late.
   Future<bool> scheduleTimer(int step, DateTime at, String text) async {
+    if (kIsWeb) browser.ringAt(step, at);
     if (!await askPermission()) return true;
     try {
       // One that has rung may still be on show.
@@ -300,6 +308,7 @@ class Reminders {
   }
 
   Future<void> cancelTimer(int step) async {
+    if (kIsWeb) browser.stopRing(step);
     if (!_phone) return;
     try {
       await _init();

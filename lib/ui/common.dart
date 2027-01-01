@@ -1,5 +1,11 @@
+import 'dart:math';
+
+import 'package:flutter/foundation.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:share_plus/share_plus.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
@@ -9,14 +15,144 @@ import '../models.dart';
 import '../services/ai_service.dart';
 import '../state.dart';
 import 'art.dart';
+import 'cook_screen.dart';
+import 'frame.dart';
 import 'genie_art.dart';
 import 'recipe_screen.dart';
 
 const gap = 16.0;
 
-/// Keeps lines readable on tablets and in the coming web version.
 /// Room at the end of a tab for the genie button that floats above it.
 const tabRoom = EdgeInsets.fromLTRB(gap, 14, gap, 104);
+
+/// Whether the pages stand beside the side menu.
+class Desk extends InheritedWidget {
+  final bool on;
+  const Desk({super.key, required this.on, required super.child});
+  @override
+  bool updateShouldNotify(Desk old) => on != old.on;
+}
+
+extension Room on BuildContext {
+  bool get desk => dependOnInheritedWidgetOfExactType<Desk>()?.on ?? false;
+
+  /// What [PageList] leaves free on the left and right. Lines stay short enough
+  /// to read; cards side by side may use more of the page.
+  EdgeInsets sides({bool wide = false, bool middle = false}) {
+    final width = MediaQuery.sizeOf(this).width, most = wide ? 1272.0 : 640.0;
+    if (!desk || middle) return EdgeInsets.symmetric(horizontal: max(0, (width - most) / 2));
+    final left = deskEdge(width) - gap;
+    return EdgeInsets.only(left: left, right: max(left, width - left - most));
+  }
+
+  /// The width for the content of a wide page.
+  double get room => MediaQuery.sizeOf(this).width - sides(wide: true).horizontal - 2 * gap;
+
+  /// Room for two columns. Phones held upright never have it.
+  bool get two => room >= 720;
+
+  /// How many cards fit side by side.
+  int get cols => two ? ((room + 16) / 252).floor().clamp(2, 4) : 1;
+}
+
+/// Two columns where there is room, otherwise one below the other.
+List<Widget> columns(BuildContext context, List<Widget> a, List<Widget> b, {int left = 1, int right = 1}) => !context.two
+    ? [...a, ...b]
+    : [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              flex: left,
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: a),
+            ),
+            const SizedBox(width: 36),
+            Expanded(
+              flex: right,
+              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: b),
+            ),
+          ],
+        ),
+      ];
+
+/// Rows of [n] cards, each row as tall as its tallest card. Separate rows, so
+/// that of a long list only those in view are built.
+List<Widget> gridRows(int n, List<Widget> cards, {double space = 16}) => n < 2
+    ? cards
+    : [
+        for (var i = 0; i < cards.length; i += n)
+          Padding(
+            padding: EdgeInsets.only(bottom: space),
+            child: IntrinsicHeight(
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  for (var k = 0; k < n; k++) ...[
+                    if (k > 0) SizedBox(width: space),
+                    Expanded(child: i + k < cards.length ? cards[i + k] : const SizedBox.shrink()),
+                  ],
+                ],
+              ),
+            ),
+          ),
+      ];
+
+/// Dishes one below the other, or as a wall of cards on a wide page.
+List<Widget> dishRows(BuildContext context, List<Match> list, {void Function(Recipe)? onPick, bool big = true}) {
+  final n = context.cols;
+  return gridRows(n, [
+    for (final (i, m) in list.indexed)
+      RecipeRow(
+        m,
+        key: ValueKey(m.recipe.id),
+        big: big && n == 1 && i == 0,
+        card: n > 1,
+        onTap: onPick == null ? null : () => onPick(m.recipe),
+      ),
+  ]);
+}
+
+/// Something wider than the page. A mouse can pull it as a finger does.
+class Sideways extends StatelessWidget {
+  final Widget child;
+  const Sideways({super.key, required this.child});
+  @override
+  Widget build(BuildContext context) => ScrollConfiguration(
+    behavior: ScrollConfiguration.of(context).copyWith(
+      scrollbars: false,
+      dragDevices: {...ScrollConfiguration.of(context).dragDevices, PointerDeviceKind.mouse},
+    ),
+    child: child,
+  );
+}
+
+/// Brings a photo a little closer while the mouse is on it.
+class Closer extends StatefulWidget {
+  final Widget Function(BuildContext context, double scale) builder;
+  const Closer({super.key, required this.builder});
+  @override
+  State<Closer> createState() => _CloserState();
+}
+
+class _CloserState extends State<Closer> {
+  bool on = false;
+  @override
+  Widget build(BuildContext context) => MouseRegion(
+    onEnter: (_) => setState(() => on = true),
+    onExit: (_) => setState(() => on = false),
+    child: widget.builder(context, on && !MediaQuery.disableAnimationsOf(context) ? 1.05 : 1),
+  );
+}
+
+class Close extends StatelessWidget {
+  final double scale;
+  final Widget child;
+  const Close(this.scale, {super.key, required this.child});
+  @override
+  Widget build(BuildContext context) => ClipRect(
+    child: AnimatedScale(scale: scale, duration: const Duration(milliseconds: 240), curve: Curves.easeOut, child: child),
+  );
+}
 
 class PageList extends StatelessWidget {
   final List<Widget> children;
@@ -25,8 +161,16 @@ class PageList extends StatelessWidget {
 
   /// The green bar of a tab. It stays in view while the page scrolls.
   final Widget? bar;
+
+  /// Uses the width of a large window, for cards side by side.
+  final bool wide;
+
+  /// Stays in the middle of a large window, like a chat.
+  final bool middle;
   const PageList({
     super.key,
+    this.wide = false,
+    this.middle = false,
     required this.children,
     this.padding = const EdgeInsets.fromLTRB(gap, 14, gap, 32),
     this.controller,
@@ -34,14 +178,13 @@ class PageList extends StatelessWidget {
   });
   @override
   Widget build(BuildContext context) {
-    final side = ((MediaQuery.sizeOf(context).width - 640) / 2).clamp(0.0, 9999.0);
     final foot = MediaQuery.paddingOf(context).bottom;
     final list = CustomScrollView(
       controller: controller,
       slivers: [
         ?bar,
         SliverPadding(
-          padding: padding + EdgeInsets.fromLTRB(side, 0, side, foot),
+          padding: padding + context.sides(wide: wide, middle: middle) + EdgeInsets.only(bottom: foot),
           sliver: SliverList.list(children: children),
         ),
       ],
@@ -74,6 +217,15 @@ class TopBar extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c, scale = MediaQuery.textScalerOf(context).scale(1).clamp(1.0, 2.0);
     final back = ModalRoute.of(context)?.impliesAppBarDismissal ?? false;
+    if (context.desk) {
+      return SliverAppBar(
+        pinned: true,
+        toolbarHeight: 44 + 32 * scale,
+        titleSpacing: back ? null : deskEdge(MediaQuery.sizeOf(context).width),
+        title: Semantics(header: true, child: Text(title)),
+        actions: actions,
+      );
+    }
     return SliverAppBar(
       pinned: true,
       toolbarHeight: 40 + 26 * scale,
@@ -111,7 +263,7 @@ class BarButton extends StatelessWidget {
   const BarButton(this.text, {super.key, required this.onPressed});
   @override
   Widget build(BuildContext context) {
-    final on = context.c.onBar;
+    final on = Theme.of(context).appBarTheme.foregroundColor ?? context.c.onBar;
     return TextButton(
       style: TextButton.styleFrom(foregroundColor: on, disabledForegroundColor: on.withValues(alpha: .7)),
       onPressed: onPressed,
@@ -158,10 +310,13 @@ class Heading extends StatelessWidget {
   final String text;
   final String? action;
   final VoidCallback? onAction;
-  const Heading(this.text, {super.key, this.action, this.onAction});
+
+  /// Space above it. None at the head of a column.
+  final double top;
+  const Heading(this.text, {super.key, this.action, this.onAction, this.top = 26});
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(top: 26, bottom: 8),
+    padding: EdgeInsets.only(top: top, bottom: 8),
     child: Row(
       children: [
         Expanded(
@@ -387,6 +542,17 @@ const _cuisines = {
 };
 String cuisineName(BuildContext context, String c) => context.tr(c, _cuisines[c] ?? c);
 
+/// Hands text to another app. A browser without a share menu copies it.
+Future<void> shareText(BuildContext context, String text) async {
+  try {
+    await SharePlus.instance.share(ShareParams(text: text, mailToFallbackEnabled: !kIsWeb));
+  } catch (_) {
+    if (!kIsWeb) rethrow;
+    await Clipboard.setData(ClipboardData(text: text));
+    if (context.mounted) toast(context, trIn(context.appRead.lang, 'Copied. Paste it into a message.', 'కాపీ అయింది. సందేశంలో పేస్ట్ చేయండి.'));
+  }
+}
+
 /// Turning reminders on needs the phone's permission first.
 Future<void> setReminders(BuildContext context, bool on) async {
   final a = context.appRead;
@@ -402,22 +568,44 @@ Future<void> setReminders(BuildContext context, bool on) async {
   a.setProfile(a.profile.copyWith(reminders: on, offered: true));
 }
 
-Future<T?> sheet<T>(BuildContext context, Widget Function(BuildContext) builder) => showModalBottomSheet<T>(
-  context: context,
-  isScrollControlled: true,
-  useSafeArea: true,
-  constraints: const BoxConstraints(maxWidth: 640),
-  builder: (c) => Padding(
-    // The keyboard, or the phone's back and home buttons.
-    padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(c).bottom + MediaQuery.paddingOf(c).bottom),
-    child: builder(c),
+/// Comes up from the bottom edge, or opens in the middle of a large window.
+Future<T?> sheet<T>(BuildContext context, Widget Function(BuildContext) builder) => context.desk
+    ? showDialog<T>(
+        context: context,
+        builder: (c) => Dialog(
+          clipBehavior: Clip.antiAlias,
+          constraints: const BoxConstraints(maxWidth: 560),
+          child: Padding(padding: const EdgeInsets.only(top: 26, bottom: 4), child: builder(c)),
+        ),
+      )
+    : showModalBottomSheet<T>(
+        context: context,
+        isScrollControlled: true,
+        useSafeArea: true,
+        constraints: const BoxConstraints(maxWidth: 640),
+        builder: (c) => Padding(
+          // The keyboard, or the phone's back and home buttons.
+          padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(c).bottom + MediaQuery.paddingOf(c).bottom),
+          child: builder(c),
+        ),
+      );
+
+/// For a page that needs the whole window, without the side menu.
+const fullWindow = Object();
+
+/// A page with its address, if it has one: a dish can be opened by a link.
+MaterialPageRoute<T> pageRoute<T>(Widget page, {Object? about}) => MaterialPageRoute<T>(
+  settings: RouteSettings(
+    name: page is RecipeScreen ? '/dish/${Uri.encodeComponent(page.recipe.id)}' : null,
+    arguments: page is CookScreen ? fullWindow : about,
   ),
+  builder: (_) => page,
 );
 
 Future<T?> go<T>(BuildContext context, Widget page) {
   // Otherwise the keyboard comes back up on return, over the results.
   FocusManager.instance.primaryFocus?.unfocus();
-  return Navigator.of(context).push<T>(MaterialPageRoute(builder: (_) => page));
+  return Navigator.of(context).push<T>(pageRoute(page));
 }
 
 String mealIn(String lang, Meal m, {bool ramadan = false}) => switch (m) {
@@ -654,7 +842,10 @@ class RecipeRow extends StatelessWidget {
 
   /// The first dish of a list is shown large.
   final bool big;
-  const RecipeRow(this.match, {super.key, this.onTap, this.big = false});
+
+  /// The photo above the words, for cards side by side.
+  final bool card;
+  const RecipeRow(this.match, {super.key, this.onTap, this.big = false, this.card = false});
 
   @override
   Widget build(BuildContext context) {
@@ -694,6 +885,38 @@ class RecipeRow extends StatelessWidget {
         ),
       );
     }
+    final words = [
+      Text(r.title(lang), style: t.titleMedium, maxLines: 2, overflow: TextOverflow.ellipsis),
+      const SizedBox(height: 3),
+      Text(facts, style: t.bodySmall),
+      const SizedBox(height: 5),
+      Text(line, style: t.labelMedium?.copyWith(color: col), maxLines: 1, overflow: TextOverflow.ellipsis),
+      if (uses != null)
+        Text(uses, style: t.labelMedium?.copyWith(color: c.chilli), maxLines: 1, overflow: TextOverflow.ellipsis),
+    ];
+    if (card) {
+      return Appear(
+        id: r.id,
+        child: Lifted(
+          child: Closer(
+            builder: (context, scale) => Panel(
+              padding: EdgeInsets.zero,
+              onTap: open,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  AspectRatio(aspectRatio: 4 / 3, child: Close(scale, child: DishArt(r, size: 230))),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: words),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    }
     return Appear(
       id: r.id,
       child: Padding(
@@ -718,25 +941,7 @@ class RecipeRow extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Text(r.title(lang), style: t.titleMedium, maxLines: 2, overflow: TextOverflow.ellipsis),
-                        const SizedBox(height: 3),
-                        Text(facts, style: t.bodySmall),
-                        const SizedBox(height: 5),
-                        Text(
-                          line,
-                          style: t.labelMedium?.copyWith(color: col),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                        if (uses != null)
-                          Text(
-                            uses,
-                            style: t.labelMedium?.copyWith(color: c.chilli),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                          ),
-                      ],
+                      children: words,
                     ),
                   ),
                   const SizedBox(width: 4),
@@ -853,11 +1058,14 @@ class DishCard extends StatelessWidget {
                 ),
                 if (actions.isNotEmpty) ...[
                   const SizedBox(height: 14),
-                  Row(
-                    children: [
-                      for (final (i, a) in actions.indexed) ...[if (i > 0) const SizedBox(width: 10), Expanded(child: a)],
-                    ],
-                  ),
+                  if (_Slim.of(context))
+                    for (final (i, a) in actions.indexed) ...[if (i > 0) const SizedBox(height: 8), SizedBox(width: double.infinity, child: a)]
+                  else
+                    Row(
+                      children: [
+                        for (final (i, a) in actions.indexed) ...[if (i > 0) const SizedBox(width: 10), Expanded(child: a)],
+                      ],
+                    ),
                 ],
               ],
             ),
@@ -876,26 +1084,44 @@ class CardRail extends StatelessWidget {
   @override
   Widget build(BuildContext context) => LayoutBuilder(
     builder: (context, box) {
-      if (cards.length < 2) return cards.isEmpty ? const SizedBox.shrink() : cards.single;
+      if (cards.isEmpty) return const SizedBox.shrink();
+      // All of them in view where there is room.
+      if (box.maxWidth >= 720) {
+        final n = max(3, cards.length);
+        final w = (box.maxWidth - 16 * (n - 1)) / n;
+        if (w >= 250) return _Slim(on: w < 330, child: gridRows(n, cards, space: 16).single);
+      }
+      if (cards.length < 2) return cards.single;
       final w = (box.maxWidth * .9).clamp(0.0, 400.0);
-      return SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        clipBehavior: Clip.none,
-        physics: _Snap(w + 12),
-        child: IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              for (final (i, card) in cards.indexed) ...[
-                if (i > 0) const SizedBox(width: 12),
-                SizedBox(width: w, child: card),
+      return Sideways(
+        child: SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          clipBehavior: Clip.none,
+          physics: _Snap(w + 12),
+          child: IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (final (i, card) in cards.indexed) ...[
+                  if (i > 0) const SizedBox(width: 12),
+                  SizedBox(width: w, child: card),
+                ],
               ],
-            ],
+            ),
           ),
         ),
       );
     },
   );
+}
+
+/// Says whether the cards of a rail are too narrow for two buttons in a row.
+class _Slim extends InheritedWidget {
+  final bool on;
+  const _Slim({required this.on, required super.child});
+  static bool of(BuildContext context) => context.dependOnInheritedWidgetOfExactType<_Slim>()?.on ?? false;
+  @override
+  bool updateShouldNotify(_Slim old) => old.on != on;
 }
 
 class _Snap extends ScrollPhysics {

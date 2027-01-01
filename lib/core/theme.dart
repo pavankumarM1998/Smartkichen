@@ -1,3 +1,6 @@
+import 'dart:math';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../data/ingredients.dart';
@@ -119,7 +122,32 @@ IconData catIcon(FoodCat c) => switch (c) {
 };
 
 /// One family per script; Latin and Telugu come from the main font.
-const _scripts = ['AnekDevanagari', 'AnekTamil', 'AnekKannada'];
+const _scripts = [
+  'AnekDevanagari', 'AnekTamil', 'AnekKannada',
+  // In a browser the others come a little later; these have only the letters
+  // of "हिन्दी", "தமிழ்" and "ಕನ್ನಡ", for choosing a language.
+  if (kIsWeb) ...['NamesDevanagari', 'NamesTamil', 'NamesKannada'], //
+];
+
+/// The pages beside a side menu: that is green already, so their bars are quiet
+/// and their words start at [edge].
+ThemeData deskTheme(ThemeData t, double edge) {
+  final c = t.brightness == Brightness.dark ? Palette.night : Palette.light;
+  return t.copyWith(
+    appBarTheme: t.appBarTheme.copyWith(
+      backgroundColor: c.bg,
+      foregroundColor: c.ink,
+      titleTextStyle: t.textTheme.headlineMedium,
+      shape: const RoundedRectangleBorder(),
+      toolbarHeight: 76,
+      titleSpacing: 8,
+      scrolledUnderElevation: 1,
+      shadowColor: Colors.black38,
+      actionsPadding: EdgeInsetsDirectional.only(end: max(0, edge - 12)),
+    ),
+    snackBarTheme: t.snackBarTheme.copyWith(width: 480),
+  );
+}
 
 /// The lower edge of the green bar.
 const barShape = RoundedRectangleBorder(borderRadius: BorderRadius.vertical(bottom: Radius.circular(22)));

@@ -1,14 +1,19 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'core/fonts.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
 import 'state.dart';
 import 'ui/cook_tab.dart';
 import 'ui/common.dart';
+import 'ui/explore.dart';
+import 'ui/frame.dart';
 import 'ui/genie_art.dart';
 import 'ui/genie_screen.dart';
 import 'ui/kitchen_tab.dart';
@@ -22,33 +27,53 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   // Keeps the photos of the last few pages; the rest load again from the app itself.
   // The number counts most: a small photo takes about three times its size on the graphics chip.
+  // A computer shows many at once, and has the room.
   PaintingBinding.instance.imageCache
-    ..maximumSize = 40
-    ..maximumSizeBytes = 40 << 20;
+    ..maximumSize = kIsWeb ? 120 : 40
+    ..maximumSizeBytes = (kIsWeb ? 120 : 40) << 20;
   LicenseRegistry.addLicense(() async* {
     yield LicenseEntryWithLineBreaks(['Anek'], await rootBundle.loadString('assets/fonts/OFL.txt'));
   });
   final app = AppState(await SharedPreferences.getInstance());
-  runApp(CookGenie(app, opening: true));
+  if (kIsWeb) await loadLetters(app.lang);
+  // In a browser the opening is for the first visit: a page is opened far more often than an app is started.
+  runApp(CookGenie(app, opening: !kIsWeb || !app.profile.onboarded && Uri.base.fragment.length < 2));
   app.loadKey();
   app.loadPhotos();
   app.loadAccount();
   app.loadNewDishes();
   app.refreshPhone();
+  if (kIsWeb) Timer(const Duration(milliseconds: 1500), loadAllLetters);
 }
 
-class CookGenie extends StatelessWidget {
+class CookGenie extends StatefulWidget {
   final AppState state;
 
   /// Plays the opening first.
   final bool opening;
   const CookGenie(this.state, {super.key, this.opening = false});
+  @override
+  State<CookGenie> createState() => _CookGenieState();
+}
 
-  Widget _curtain(Widget page) => opening ? Opening(child: page) : page;
+class _CookGenieState extends State<CookGenie> {
+  final pages = Pages();
+
+  static Route<void> get _home =>
+      MaterialPageRoute(settings: const RouteSettings(name: '/'), builder: (_) => const _Home());
+
+  /// The page behind an address such as /dish/pongal.
+  static Route<void>? _link(String? name) => switch (Uri.tryParse(name ?? '')?.pathSegments) {
+    ['dish', final id] => MaterialPageRoute(
+      settings: RouteSettings(name: name),
+      builder: (_) => DishLink(id),
+    ),
+    _ => null,
+  };
 
   @override
   Widget build(BuildContext context) => AppScope(
-    state: state,
+    state: widget.state,
     child: Builder(
       builder: (context) {
         final p = context.app.profile;
@@ -63,6 +88,7 @@ class CookGenie extends StatelessWidget {
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
           // The phone's back and home buttons sit on the app's own colour.
           builder: (context, child) {
+            final Widget page = Frame(pages: pages, child: child!);
             final dark = Theme.of(context).brightness == Brightness.dark;
             return AnnotatedRegion(
               value: (dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark).copyWith(
@@ -72,14 +98,24 @@ class CookGenie extends StatelessWidget {
                 systemNavigationBarIconBrightness: dark ? Brightness.light : Brightness.dark,
                 systemNavigationBarContrastEnforced: false,
               ),
-              child: child!,
+              child: widget.opening ? Opening(child: page) : page,
             );
           },
-          home: _curtain(p.onboarded ? const Shell() : const Onboarding()),
+          navigatorObservers: [pages],
+          // A link opens its dish on top of the kitchen, so that back leads there.
+          onGenerateInitialRoutes: (name) => [_home, ?_link(name)],
+          onGenerateRoute: (s) => s.name == '/' ? _home : _link(s.name),
+          onUnknownRoute: (_) => MaterialPageRoute<void>(builder: (_) => const DishLink('')),
         );
       },
     ),
   );
+}
+
+class _Home extends StatelessWidget {
+  const _Home();
+  @override
+  Widget build(BuildContext context) => context.app.profile.onboarded ? const Shell() : const Onboarding();
 }
 
 class Shell extends StatefulWidget {
@@ -89,12 +125,16 @@ class Shell extends StatefulWidget {
 }
 
 class _ShellState extends State<Shell> {
-  int tab = 0;
+  late final ValueNotifier<int> _tab = context.appRead.tab;
+  int get tab => _tab.value;
   late final AppLifecycleListener _life;
+
+  void _turned() => setState(() {});
 
   @override
   void initState() {
     super.initState();
+    _tab.addListener(_turned);
     // Leaving the app: don't wait with the backup.
     // Coming back to it, perhaps days later: look for dishes that came meanwhile.
     _life = AppLifecycleListener(
@@ -105,6 +145,7 @@ class _ShellState extends State<Shell> {
 
   @override
   void dispose() {
+    _tab.removeListener(_turned);
     _life.dispose();
     super.dispose();
   }
@@ -112,12 +153,12 @@ class _ShellState extends State<Shell> {
   void _to(int i) {
     // A message left over from one tab would cover the buttons of the next.
     if (i != tab) ScaffoldMessenger.of(context).clearSnackBars();
-    setState(() => tab = i);
+    _tab.value = i;
   }
 
   @override
   Widget build(BuildContext context) {
-    final toBuy = context.app.shopping.where((s) => !s.done).length;
+    final toBuy = context.app.shopping.where((s) => !s.done).length, desk = context.desk;
     Widget basket(IconData i) => Badge(
       isLabelVisible: toBuy > 0,
       label: Text('$toBuy'),
@@ -140,7 +181,8 @@ class _ShellState extends State<Shell> {
             const ProfileTab(),
           ],
         ),
-        floatingActionButton: tab < 3
+        // On a wide window both are in the side menu.
+        floatingActionButton: tab < 3 && !desk
             ? FloatingActionButton(
                 tooltip: context.tr('Ask Genie', 'జీనీని అడగండి'),
                 backgroundColor: const Color(0xFFFFF4DA),
@@ -149,32 +191,16 @@ class _ShellState extends State<Shell> {
                 child: const GeniePic(width: 40),
               )
             : null,
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: tab,
-          onDestinationSelected: _to,
-          destinations: [
-            NavigationDestination(
-              icon: const Icon(Icons.kitchen_outlined),
-              label: context.tr('Kitchen', 'వంటిల్లు'),
-            ),
-            NavigationDestination(
-              icon: const Icon(Icons.soup_kitchen_outlined),
-              label: context.tr('Cook', 'వంటలు'),
-            ),
-            NavigationDestination(
-              icon: const Icon(Icons.calendar_month_outlined),
-              label: context.tr('Plan', 'ప్లాన్'),
-            ),
-            NavigationDestination(
-              icon: basket(Icons.shopping_basket_outlined),
-              label: context.tr('Shop', 'కొనాలి'),
-            ),
-            NavigationDestination(
-              icon: const Icon(Icons.person_outline),
-              label: context.tr('Profile', 'ప్రొఫైల్'),
-            ),
-          ],
-        ),
+        bottomNavigationBar: desk
+            ? null
+            : NavigationBar(
+                selectedIndex: tab,
+                onDestinationSelected: _to,
+                destinations: [
+                  for (final (i, (icon, name)) in tabs(context).indexed)
+                    NavigationDestination(icon: i == 3 ? basket(icon) : Icon(icon), label: name),
+                ],
+              ),
       ),
     );
   }

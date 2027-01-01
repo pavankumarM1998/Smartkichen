@@ -64,3 +64,10 @@ local.properties
 
 # The key of the owner page of the server
 /config/owner-key.txt
+
+# The web version, put next to the server by tool/web/pack.dart
+/server/public/*
+!/server/public/_worker.js
+!/server/public/_routes.json
+!/server/public/_headers
+!/server/public/_redirects

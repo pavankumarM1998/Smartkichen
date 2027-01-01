@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
@@ -29,6 +30,13 @@ class _BarcodeScreenState extends State<BarcodeScreen> {
   );
   final added = <String>[];
   bool busy = false;
+
+  @override
+  void initState() {
+    super.initState();
+    // Browsers without a scanner of their own get ours, kept beside the app.
+    if (kIsWeb) MobileScannerPlatform.instance.setBarcodeLibraryScriptUrl('/zxing/reader.js');
+  }
 
   @override
   void dispose() {
@@ -89,7 +97,9 @@ class _BarcodeScreenState extends State<BarcodeScreen> {
                   errorBuilder: (context, _) => Empty(
                     icon: Icons.no_photography_outlined,
                     title: context.tr('The camera is not available', 'కెమెరా అందుబాటులో లేదు'),
-                    body: context.tr(
+                    body: kIsWeb
+                        ? context.tr('Allow the camera for this site in the browser, or type the number under the barcode.', 'బ్రౌజర్‌లో ఈ సైట్‌కు కెమెరా అనుమతి ఇవ్వండి, లేదా బార్‌కోడ్ కింది నంబర్ టైప్ చేయండి.')
+                        : context.tr(
                       'Allow the camera for CookGenie in phone settings, or type the number under the barcode.',
                       'ఫోన్ సెట్టింగ్స్‌లో CookGenie కి కెమెరా అనుమతి ఇవ్వండి, లేదా బార్‌కోడ్ కింది నంబర్ టైప్ చేయండి.',
                     ),
@@ -111,7 +121,9 @@ class _BarcodeScreenState extends State<BarcodeScreen> {
                 ),
                 const SizedBox(height: 4),
                 Text(
-                  context.tr(
+                  kIsWeb
+                      ? context.tr('The number is looked up on Open Food Facts, a free public list. The picture stays on this device.', 'నంబర్‌ను Open Food Facts అనే ఉచిత జాబితాలో వెతుకుతాం. ఫోటో ఈ పరికరంలోనే ఉంటుంది.')
+                      : context.tr(
                     'The number is looked up on Open Food Facts, a free public list. The picture stays on this phone. The scanner is made by Google and sends it technical data, such as the phone model and errors.',
                     'నంబర్‌ను Open Food Facts అనే ఉచిత జాబితాలో వెతుకుతాం. ఫోటో ఈ ఫోన్‌లోనే ఉంటుంది. స్కానర్ Google తయారుచేసింది; ఫోన్ మోడల్, లోపాల వంటి సాంకేతిక వివరాలు Google కి వెళ్తాయి.',
                   ),

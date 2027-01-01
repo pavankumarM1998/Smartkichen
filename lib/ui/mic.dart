@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
@@ -59,7 +60,9 @@ class _MicBarState extends State<MicBar> {
     if (ok || !mounted) return;
     setState(() {
       on = false;
-      problem = app.tr(
+      problem = kIsWeb
+          ? app.tr('Could not listen. Allow the microphone for this site, or try Chrome or Edge.', 'వినలేకపోయాం. ఈ సైట్‌కు మైక్ అనుమతి ఇవ్వండి, లేదా Chrome, Edge లో ప్రయత్నించండి.')
+          : app.tr(
         'Could not listen. Allow the microphone for CookGenie in phone settings.',
         'వినలేకపోయాం. ఫోన్ సెట్టింగ్స్‌లో CookGenie కి మైక్ అనుమతి ఇవ్వండి.',
       );

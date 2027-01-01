@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
@@ -15,7 +16,7 @@ String accountErrorText(BuildContext c, Object e) => switch (e is AccountExcepti
   AccountError.offline => c.tr('No internet. Your kitchen still works, try this again later.', 'ఇంటర్నెట్ లేదు. యాప్ పనిచేస్తుంది, ఇది తర్వాత ప్రయత్నించండి.'),
   AccountError.tooBig => c.tr('There is too much data for one backup.', 'ఒక బ్యాకప్‌కు డేటా ఎక్కువైంది.'),
   AccountError.signedOut => c.tr('Please sign in again.', 'దయచేసి మళ్ళీ సైన్ ఇన్ చేయండి.'),
-  AccountError.newerCopy => c.tr('Another phone has saved something newer.', 'వేరే ఫోన్ కొత్త డేటా సేవ్ చేసింది.'),
+  AccountError.newerCopy => c.tr('Another device has saved something newer.', 'వేరే పరికరం కొత్త డేటా సేవ్ చేసింది.'),
   AccountError.failed => c.tr('That did not work. Try again in a while.', 'ఇది కుదరలేదు. కాసేపటి తర్వాత ప్రయత్నించండి.'),
 };
 
@@ -214,8 +215,8 @@ class _SignInScreenState extends State<SignInScreen> {
             const SizedBox(height: 10),
             Text(
               context.tr(
-                'With an account, a copy of your kitchen (lists, plan, recipes, diary and food rules) is kept on Google’s servers, so you can bring it to another phone. Only you can open it, and you can delete it any time. Photos and the AI key stay on this phone.',
-                'ఖాతా ఉంటే మీ వంటింటి కాపీ (జాబితాలు, ప్లాన్, వంటలు, డైరీ, ఆహార నియమాలు) గూగుల్ సర్వర్లలో ఉంటుంది, వేరే ఫోన్‌కు తెచ్చుకోవచ్చు. దాన్ని మీరే తెరవగలరు, ఎప్పుడైనా తొలగించవచ్చు. ఫోటోలు, AI కీ ఈ ఫోన్‌లోనే ఉంటాయి.',
+                'With an account, a copy of your kitchen (lists, plan, recipes, diary and food rules) is kept on Google’s servers, so you can bring it to another device. Only you can open it, and you can delete it any time. Photos and the AI key stay on this device.',
+                'ఖాతా ఉంటే మీ వంటింటి కాపీ (జాబితాలు, ప్లాన్, వంటలు, డైరీ, ఆహార నియమాలు) గూగుల్ సర్వర్లలో ఉంటుంది, వేరే పరికరానికి తెచ్చుకోవచ్చు. దాన్ని మీరే తెరవగలరు, ఎప్పుడైనా తొలగించవచ్చు. ఫోటోలు, AI కీ ఈ పరికరంలోనే ఉంటాయి.',
               ),
               style: t.bodySmall,
             ),
@@ -235,7 +236,9 @@ Future<void> chooseKitchen(BuildContext context, CloudCopy there) async {
     builder: (c) => AlertDialog(
       title: Text(c.tr('Two kitchens found', 'రెండు వంటిళ్ళు ఉన్నాయి')),
       content: Text(
-        c.tr(
+        kIsWeb
+            ? c.tr('Your account has a copy from {0}, and this browser has its own data. Which one do you want to keep? The other one is replaced.', 'మీ ఖాతాలో {0} నాటి కాపీ ఉంది, ఈ బ్రౌజర్‌లోనూ డేటా ఉంది. ఏది ఉంచాలి? రెండోది దీనితో మారిపోతుంది.', [when])
+            : c.tr(
           'Your account has a copy from {0}, and this phone has its own data. Which one do you want to keep? The other one is replaced.',
           'మీ ఖాతాలో {0} నాటి కాపీ ఉంది, ఈ ఫోన్‌లోనూ డేటా ఉంది. ఏది ఉంచాలి? రెండోది దీనితో మారిపోతుంది.',
           [when],
@@ -244,7 +247,9 @@ Future<void> chooseKitchen(BuildContext context, CloudCopy there) async {
       actionsOverflowButtonSpacing: 4,
       actions: [
         TextButton(onPressed: () => Navigator.pop(c), child: Text(c.tr('Decide later', 'తర్వాత చెప్తా'))),
-        TextButton(onPressed: () => Navigator.pop(c, false), child: Text(c.tr('Keep this phone’s', 'ఈ ఫోన్‌ది ఉంచు'))),
+        TextButton(onPressed: () => Navigator.pop(c, false), child: Text(kIsWeb
+            ? c.tr('Keep this browser’s', 'ఈ బ్రౌజర్‌ది ఉంచు')
+            : c.tr('Keep this phone’s', 'ఈ ఫోన్‌ది ఉంచు'))),
         TextButton(onPressed: () => Navigator.pop(c, true), child: Text(c.tr('Use the account’s', 'ఖాతాలోది వాడు'))),
       ],
     ),

@@ -26,6 +26,7 @@ dependencies:
     path: packages/speech_to_text # 7.4.0 with one fix, see its README
   timezone: ^0.11.2
   wakelock_plus: ^1.6.1
+  web: ^1.1.1
 
 dev_dependencies:
   flutter_test:

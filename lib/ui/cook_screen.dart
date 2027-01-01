@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
@@ -126,7 +127,9 @@ class _CookScreenState extends State<CookScreen> {
     setState(() => hands = false);
     toast(
       context,
-      app.tr(
+      kIsWeb
+          ? app.tr('Could not listen. Allow the microphone for this site, or try Chrome or Edge.', 'వినలేకపోయాం. ఈ సైట్‌కు మైక్ అనుమతి ఇవ్వండి, లేదా Chrome, Edge లో ప్రయత్నించండి.')
+          : app.tr(
         'Could not listen. Allow the microphone for CookGenie in phone settings.',
         'వినలేకపోయాం. ఫోన్ సెట్టింగ్స్‌లో CookGenie కి మైక్ అనుమతి ఇవ్వండి.',
       ),
@@ -277,7 +280,8 @@ class _CookScreenState extends State<CookScreen> {
       for (final x in timers.values)
         if (x.step != at) x,
     ];
-    return Scaffold(
+    final two = context.two;
+    final page = Scaffold(
       backgroundColor: c.surface,
       // A quiet bar here, so the step stands out.
       appBar: AppBar(
@@ -295,11 +299,12 @@ class _CookScreenState extends State<CookScreen> {
             icon: Icon(hands ? Icons.mic : Icons.mic_off_outlined),
             onPressed: _toggleHands,
           ),
-          IconButton(
-            tooltip: context.tr('Ingredients', 'కావలసినవి'),
-            icon: const Icon(Icons.list_alt),
-            onPressed: _showIngredients,
-          ),
+          if (!two)
+            IconButton(
+              tooltip: context.tr('Ingredients', 'కావలసినవి'),
+              icon: const Icon(Icons.list_alt),
+              onPressed: _showIngredients,
+            ),
           IconButton(
             tooltip: voice
                 ? context.tr('Turn voice off', 'వాయిస్ ఆపు')
@@ -341,7 +346,9 @@ class _CookScreenState extends State<CookScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(gap, 10, gap, 0),
                 child: Text(
-                  context.tr('This phone has no voice for reading aloud. Add one under Text-to-speech in phone settings.', 'ఈ ఫోన్‌లో తెలుగు వాయిస్ లేదు. ఫోన్ సెట్టింగ్స్‌లో Text-to-speech లో తెలుగు డౌన్‌లోడ్ చేయండి.'),
+                  kIsWeb
+                      ? context.tr('This browser has no voice for this language, so the steps are not read aloud.', 'ఈ బ్రౌజర్‌లో ఈ భాషకు వాయిస్ లేదు. అందుకే దశలు చదివి వినిపించడం లేదు.')
+                      : context.tr('This phone has no voice for reading aloud. Add one under Text-to-speech in phone settings.', 'ఈ ఫోన్‌లో తెలుగు వాయిస్ లేదు. ఫోన్ సెట్టింగ్స్‌లో Text-to-speech లో తెలుగు డౌన్‌లోడ్ చేయండి.'),
                   style: t.bodySmall,
                 ),
               ),
@@ -378,112 +385,137 @@ class _CookScreenState extends State<CookScreen> {
                 ),
               ),
             Expanded(
-              child: PageView.builder(
-                controller: pages,
-                itemCount: steps.length,
-                onPageChanged: (i) {
-                  setState(() => at = i);
-                  _say();
-                },
-                itemBuilder: (context, i) {
-                  final s = steps[i], timer = timers[i];
-                  return Center(
-                    child: SingleChildScrollView(
-                      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
-                      child: ConstrainedBox(
-                        constraints: const BoxConstraints(maxWidth: 620),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              context.tr('Step {0} of {1}', '{1} లో {0}వ దశ', [i + 1, steps.length]),
-                              style: t.titleMedium?.copyWith(color: c.leaf),
-                            ),
-                            const SizedBox(height: 10),
-                            Text(
-                              s.text,
-                              style: t.titleLarge?.copyWith(
-                                fontSize: 26,
-                                fontWeight: FontWeight.w600,
-                                height: 1.42,
-                              ),
-                            ),
-                            if (uses[i].isNotEmpty) ...[
-                              const SizedBox(height: 16),
-                              Wrap(
-                                spacing: 8,
-                                runSpacing: 8,
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Expanded(
+                    child: PageView.builder(
+                      controller: pages,
+                      itemCount: steps.length,
+                      onPageChanged: (i) {
+                        setState(() => at = i);
+                        _say();
+                      },
+                      itemBuilder: (context, i) {
+                        final s = steps[i], timer = timers[i];
+                        return Center(
+                          child: SingleChildScrollView(
+                            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
+                            child: ConstrainedBox(
+                              constraints: const BoxConstraints(maxWidth: 620),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  for (final g in uses[i])
-                                    Container(
-                                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                                      decoration: BoxDecoration(
-                                        color: c.leafTint,
-                                        borderRadius: BorderRadius.circular(18),
-                                      ),
-                                      child: Text(_amount(g), style: t.titleSmall),
-                                    ),
-                                ],
-                              ),
-                            ],
-                            if (s.sign.isNotEmpty) ...[
-                              const SizedBox(height: 18),
-                              StepSign(s.sign, large: true),
-                            ],
-                            if (s.heat != null) ...[const SizedBox(height: 18), StepFacts(s)],
-                            if (s.minutes != null) ...[
-                              const SizedBox(height: 22),
-                              if (timer == null)
-                                OutlinedButton.icon(
-                                  icon: const Icon(Icons.timer_outlined),
-                                  label: Text(
-                                    context.tr('Start {0} min timer', '{0} నిమిషాల టైమర్', [s.minutes]),
+                                  Text(
+                                    context.tr('Step {0} of {1}', '{1} లో {0}వ దశ', [i + 1, steps.length]),
+                                    style: t.titleMedium?.copyWith(color: c.leaf),
                                   ),
-                                  onPressed: () => _start(i),
-                                )
-                              else
-                                Row(
-                                  children: [
-                                    Text(
-                                      timer.rung
-                                          ? context.tr('Time is up', 'సమయం అయింది')
-                                          : _clock(timer.left),
-                                      style: t.displaySmall?.copyWith(
-                                        color: timer.rung ? c.chilli : c.ink,
-                                        fontFeatures: const [FontFeature.tabularFigures()],
-                                      ),
+                                  const SizedBox(height: 10),
+                                  Text(
+                                    s.text,
+                                    style: t.titleLarge?.copyWith(
+                                      fontSize: 26,
+                                      fontWeight: FontWeight.w600,
+                                      height: 1.42,
                                     ),
-                                    const SizedBox(width: 14),
-                                    TextButton(
-                                      onPressed: () => setState(() {
-                                        final base = timer.left.isNegative ? DateTime.now() : timer.ends;
-                                        timer.ends = base.add(const Duration(minutes: 1));
-                                        timer.rung = false;
-                                        _schedule(timer);
-                                      }),
-                                      child: Text(context.tr('+1 min', '+1 ని.')),
-                                    ),
-                                    IconButton(
-                                      tooltip: context.tr('Remove timer', 'టైమర్ తీసేయి'),
-                                      icon: const Icon(Icons.close),
-                                      onPressed: () {
-                                        app.reminders.cancelTimer(i);
-                                        setState(() => timers.remove(i));
-                                      },
+                                  ),
+                                  if (uses[i].isNotEmpty) ...[
+                                    const SizedBox(height: 16),
+                                    Wrap(
+                                      spacing: 8,
+                                      runSpacing: 8,
+                                      children: [
+                                        for (final g in uses[i])
+                                          Container(
+                                            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                                            decoration: BoxDecoration(
+                                              color: c.leafTint,
+                                              borderRadius: BorderRadius.circular(18),
+                                            ),
+                                            child: Text(_amount(g), style: t.titleSmall),
+                                          ),
+                                      ],
                                     ),
                                   ],
-                                ),
-                            ],
-                          ],
+                                  if (s.sign.isNotEmpty) ...[
+                                    const SizedBox(height: 18),
+                                    StepSign(s.sign, large: true),
+                                  ],
+                                  if (s.heat != null) ...[const SizedBox(height: 18), StepFacts(s)],
+                                  if (s.minutes != null) ...[
+                                    const SizedBox(height: 22),
+                                    if (timer == null)
+                                      OutlinedButton.icon(
+                                        icon: const Icon(Icons.timer_outlined),
+                                        label: Text(
+                                          context.tr('Start {0} min timer', '{0} నిమిషాల టైమర్', [s.minutes]),
+                                        ),
+                                        onPressed: () => _start(i),
+                                      )
+                                    else
+                                      Row(
+                                        children: [
+                                          Text(
+                                            timer.rung
+                                                ? context.tr('Time is up', 'సమయం అయింది')
+                                                : _clock(timer.left),
+                                            style: t.displaySmall?.copyWith(
+                                              color: timer.rung ? c.chilli : c.ink,
+                                              fontFeatures: const [FontFeature.tabularFigures()],
+                                            ),
+                                          ),
+                                          const SizedBox(width: 14),
+                                          TextButton(
+                                            onPressed: () => setState(() {
+                                              final base = timer.left.isNegative ? DateTime.now() : timer.ends;
+                                              timer.ends = base.add(const Duration(minutes: 1));
+                                              timer.rung = false;
+                                              _schedule(timer);
+                                            }),
+                                            child: Text(context.tr('+1 min', '+1 ని.')),
+                                          ),
+                                          IconButton(
+                                            tooltip: context.tr('Remove timer', 'టైమర్ తీసేయి'),
+                                            icon: const Icon(Icons.close),
+                                            onPressed: () {
+                                              app.reminders.cancelTimer(i);
+                                              setState(() => timers.remove(i));
+                                            },
+                                          ),
+                                        ],
+                                      ),
+                                  ],
+                                ],
+                              ),
+                            ),
+                          ),
+                        );
+                      },
+                    ),
+                  ),
+                  // No need to ask for the list where it fits beside the step.
+                  if (two)
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(0, 16, 24, 8),
+                      child: Align(
+                        alignment: Alignment.topCenter,
+                        child: SizedBox(
+                          width: 340,
+                          child: Panel(
+                            color: c.bg,
+                            padding: const EdgeInsets.only(top: 20),
+                            child: _ingredients(context),
+                          ),
                         ),
                       ),
                     ),
-                  );
-                },
+                ],
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(gap, 8, gap, gap),
+              padding:
+                  const EdgeInsets.fromLTRB(gap, 8, gap, gap) +
+                  (two ? context.sides(middle: true) : EdgeInsets.zero),
               child: Row(
                 children: [
                   IconButton.outlined(
@@ -518,6 +550,18 @@ class _CookScreenState extends State<CookScreen> {
           ],
         ),
       ),
+    );
+    // The arrow keys turn the pages.
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.arrowRight): () {
+          if (!last) _go(at + 1);
+        },
+        const SingleActivator(LogicalKeyboardKey.arrowLeft): () {
+          if (at > 0) _go(at - 1);
+        },
+      },
+      child: Focus(autofocus: true, child: page),
     );
   }
 

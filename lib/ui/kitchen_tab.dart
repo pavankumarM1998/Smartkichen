@@ -43,7 +43,7 @@ class KitchenTab extends StatelessWidget {
     final ideas = [
       for (final m in app.ranked)
         if (m.pct >= .5 && !sideDishes.contains(m.recipe.id) && !needsLeftovers(m.recipe)) m,
-    ].take(4).toList();
+    ].take(context.cols == 3 ? 3 : 4).toList();
     final today = app.planFor(now);
     final left = app.leftovers;
     final reuse = [
@@ -70,145 +70,191 @@ class KitchenTab extends StatelessWidget {
           : context.tr('What shall we cook?', 'ఈరోజు ఏం వండుదాం?');
     }
 
+    // With nothing planned there is room beside the wheel.
+    final beside = context.two && today.isEmpty && left.isEmpty;
+    final inSeason = [
+      if (season.isNotEmpty) ...[
+        Heading(context.tr('In season now', 'ఈ సీజన్‌లో దొరికేవి')),
+        Text(
+          context.tr('Usually fresher and cheaper this month. Tap to add to your shopping list.', 'ఈ నెలలో తాజాగా, తక్కువ ధరకు దొరుకుతాయి. కొనాల్సిన జాబితాలో చేర్చడానికి నొక్కండి.'),
+          style: t.bodyMedium?.copyWith(color: c.soft),
+        ),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 8,
+          runSpacing: 4,
+          children: [
+            for (final i in season)
+              ActionChip(
+                label: Text(i.name(lang)),
+                onPressed: () {
+                  context.appRead.addToShopping([
+                    shopItemFor(
+                      RecipeIng(i.id, i.en, 1, i.unit),
+                      i.unit == 'pc' ? i.gramsPerPiece * 2 : 500,
+                    ),
+                  ]);
+                  toast(
+                    context,
+                    trIn(lang, '{0} added to your list', '{1} జాబితాలో చేర్చాం', [i.name(lang)]),
+                  );
+                },
+              ),
+          ],
+        ),
+      ],
+    ];
+
     return SafeArea(
       top: false,
       bottom: false,
       child: PageList(
+        wide: true,
         padding: tabRoom,
-        bar: const TopBar('CookGenie'),
+        // The side menu has the name of the app.
+        bar: TopBar(context.desk ? context.tr('Kitchen', 'వంటిల్లు') : 'CookGenie'),
         children: [
-          Semantics(header: true, child: Text(headline, style: t.displaySmall)),
-          const SizedBox(height: 14),
-          const GenieWheel(),
-          Heading(
-            context.tr('In your kitchen', 'మీ వంటింట్లో'),
-            action: app.pantry.isEmpty ? null : context.tr('See pantry', 'అన్నీ చూడు'),
-            onAction: () => go(context, const PantryScreen()),
-          ),
-          if (app.pantry.isEmpty)
-            Text(
-              context.tr('Tell Genie what you have at home, and the dishes you can cook right now come first.', 'ఇంట్లో ఏమున్నాయో జీనీకి చెప్పండి. ఇప్పుడే వండగలిగే వంటలు ముందు వస్తాయి.'),
-              style: t.bodyMedium?.copyWith(color: c.soft),
-            )
-          else
-            _shelves(context, app, soon),
-          const SizedBox(height: 12),
-          FilledButton.icon(
-            onPressed: () => sheet(context, (_) => const AddItemsSheet()),
-            icon: const Icon(Icons.add),
-            label: Text(context.tr('Add items', 'సరుకులు చేర్చు')),
-          ),
-          if (expired.isNotEmpty)
-            _notice(
-              context,
-              Icons.warning_amber_rounded,
-              context.tr('Past its date: {0}. Check before using.', 'గడువు దాటింది: {0}. వాడే ముందు చూసుకోండి.', [
-                expired.map((e) => e.label(lang)).join(', '),
-              ]),
-              const PantryScreen(),
-              urgent: true,
-            ),
-          ..._notices(context, app, now),
-          if (app.reminders.supported &&
-              app.pantry.isNotEmpty &&
-              !app.profile.reminders &&
-              !app.profile.offered) ...[
-            const SizedBox(height: 14),
-            Panel(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    context.tr('Get a reminder before food goes bad?', 'పాడయ్యే ముందు గుర్తు చేయాలా?'),
-                    style: t.titleMedium,
-                  ),
-                  Text(
-                    context.tr('Only on mornings when something needs using.', 'ఏదైనా త్వరగా వాడాల్సిన రోజు ఉదయం మాత్రమే.'),
-                    style: t.bodyMedium?.copyWith(color: c.soft),
-                  ),
-                  const SizedBox(height: 10),
-                  Wrap(
-                    spacing: 8,
+          ...columns(
+            context,
+            [
+              Semantics(header: true, child: Text(headline, style: t.displaySmall)),
+              const SizedBox(height: 14),
+              const GenieWheel(),
+            ],
+            [
+              Heading(
+                context.tr('In your kitchen', 'మీ వంటింట్లో'),
+                top: context.two ? 4 : 26,
+                action: app.pantry.isEmpty ? null : context.tr('See pantry', 'అన్నీ చూడు'),
+                onAction: () => go(context, const PantryScreen()),
+              ),
+              if (app.pantry.isEmpty)
+                Text(
+                  context.tr('Tell Genie what you have at home, and the dishes you can cook right now come first.', 'ఇంట్లో ఏమున్నాయో జీనీకి చెప్పండి. ఇప్పుడే వండగలిగే వంటలు ముందు వస్తాయి.'),
+                  style: t.bodyMedium?.copyWith(color: c.soft),
+                )
+              else
+                _shelves(context, app, soon),
+              const SizedBox(height: 12),
+              FilledButton.icon(
+                onPressed: () => sheet(context, (_) => const AddItemsSheet()),
+                icon: const Icon(Icons.add),
+                label: Text(context.tr('Add items', 'సరుకులు చేర్చు')),
+              ),
+              if (beside) ...inSeason,
+              if (expired.isNotEmpty)
+                _notice(
+                  context,
+                  Icons.warning_amber_rounded,
+                  context.tr('Past its date: {0}. Check before using.', 'గడువు దాటింది: {0}. వాడే ముందు చూసుకోండి.', [
+                    expired.map((e) => e.label(lang)).join(', '),
+                  ]),
+                  const PantryScreen(),
+                  urgent: true,
+                ),
+              ..._notices(context, app, now),
+              if (app.reminders.supported &&
+                  app.pantry.isNotEmpty &&
+                  !app.profile.reminders &&
+                  !app.profile.offered) ...[
+                const SizedBox(height: 14),
+                Panel(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      FilledButton(
-                        onPressed: () => setReminders(context, true),
-                        child: Text(context.tr('Remind me', 'గుర్తు చేయి')),
+                      Text(
+                        context.tr('Get a reminder before food goes bad?', 'పాడయ్యే ముందు గుర్తు చేయాలా?'),
+                        style: t.titleMedium,
                       ),
-                      TextButton(
-                        onPressed: () {
-                          final a = context.appRead;
-                          a.setProfile(a.profile.copyWith(offered: true));
-                        },
-                        child: Text(context.tr('Not now', 'ఇప్పుడు వద్దు')),
+                      Text(
+                        context.tr('Only on mornings when something needs using.', 'ఏదైనా త్వరగా వాడాల్సిన రోజు ఉదయం మాత్రమే.'),
+                        style: t.bodyMedium?.copyWith(color: c.soft),
+                      ),
+                      const SizedBox(height: 10),
+                      Wrap(
+                        spacing: 8,
+                        children: [
+                          FilledButton(
+                            onPressed: () => setReminders(context, true),
+                            child: Text(context.tr('Remind me', 'గుర్తు చేయి')),
+                          ),
+                          TextButton(
+                            onPressed: () {
+                              final a = context.appRead;
+                              a.setProfile(a.profile.copyWith(offered: true));
+                            },
+                            child: Text(context.tr('Not now', 'ఇప్పుడు వద్దు')),
+                          ),
+                        ],
                       ),
                     ],
                   ),
-                ],
-              ),
-            ),
-          ],
-          const MisfitNotice(),
-          if (today.isNotEmpty) ...[
-            Heading(
-              context.tr('Planned for today', 'ఈరోజు ప్లాన్'),
-              action: context.tr('For the cook', 'వంట చేసేవారికి'),
-              onAction: () => go(context, const CookSheetScreen()),
-            ),
-            for (final m in Meal.values)
-              if (today[m] != null)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: Panel(
-                    padding: EdgeInsets.zero,
-                    onTap: () => go(context, RecipeScreen(today[m]!)),
-                    child: Row(
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.fromLTRB(8, 8, 0, 8),
-                          child: ClipRRect(
-                            borderRadius: BorderRadius.circular(14),
-                            child: SizedBox(width: 84, height: 68, child: DishArt(today[m]!, size: 92)),
-                          ),
+                ),
+              ],
+              const MisfitNotice(),
+              if (today.isNotEmpty) ...[
+                Heading(
+                  context.tr('Planned for today', 'ఈరోజు ప్లాన్'),
+                  action: context.tr('For the cook', 'వంట చేసేవారికి'),
+                  onAction: () => go(context, const CookSheetScreen()),
+                ),
+                for (final m in Meal.values)
+                  if (today[m] != null)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: Panel(
+                        padding: EdgeInsets.zero,
+                        onTap: () => go(context, RecipeScreen(today[m]!)),
+                        child: Row(
+                          children: [
+                            Padding(
+                              padding: const EdgeInsets.fromLTRB(8, 8, 0, 8),
+                              child: ClipRRect(
+                                borderRadius: BorderRadius.circular(14),
+                                child: SizedBox(width: 84, height: 68, child: DishArt(today[m]!, size: 92)),
+                              ),
+                            ),
+                            const SizedBox(width: 14),
+                            Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text(today[m]!.title(lang), style: t.titleSmall),
+                                  Text(mealName(context, m, now), style: t.bodySmall),
+                                ],
+                              ),
+                            ),
+                            Icon(Icons.chevron_right, color: c.soft),
+                            const SizedBox(width: 10),
+                          ],
                         ),
-                        const SizedBox(width: 14),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(today[m]!.title(lang), style: t.titleSmall),
-                              Text(mealName(context, m, now), style: t.bodySmall),
-                            ],
-                          ),
-                        ),
-                        Icon(Icons.chevron_right, color: c.soft),
-                        const SizedBox(width: 10),
-                      ],
+                      ),
                     ),
+              ],
+              if (left.isNotEmpty) ...[
+                Heading(
+                  context.tr('Left over', 'మిగిలినవి'),
+                  action: context.tr('Add', 'చేర్చు'),
+                  onAction: () => logLeftovers(context),
+                ),
+                Panel(
+                  padding: EdgeInsets.zero,
+                  child: Column(
+                    children: [
+                      for (final (i, p) in left.indexed) ...[if (i > 0) const Divider(), PantryRow(p)],
+                    ],
                   ),
                 ),
-          ],
-          if (left.isNotEmpty) ...[
-            Heading(
-              context.tr('Left over', 'మిగిలినవి'),
-              action: context.tr('Add', 'చేర్చు'),
-              onAction: () => logLeftovers(context),
-            ),
-            Panel(
-              padding: EdgeInsets.zero,
-              child: Column(
-                children: [
-                  for (final (i, p) in left.indexed) ...[if (i > 0) const Divider(), PantryRow(p)],
-                ],
-              ),
-            ),
-            const SizedBox(height: 10),
-            if (reuse.isEmpty)
-              Text(
-                context.tr('Warm it well once and finish it.', 'ఒకసారి బాగా వేడి చేసి తినేయండి.'),
-                style: t.bodyMedium?.copyWith(color: c.soft),
-              ),
-            for (final m in reuse) RecipeRow(m),
-          ],
+                const SizedBox(height: 10),
+                if (reuse.isEmpty)
+                  Text(
+                    context.tr('Warm it well once and finish it.', 'ఒకసారి బాగా వేడి చేసి తినేయండి.'),
+                    style: t.bodyMedium?.copyWith(color: c.soft),
+                  ),
+                for (final m in reuse) RecipeRow(m),
+              ],
+            ],
+          ),
           if (ideas.isNotEmpty) ...[
             Heading(
               fresh.isEmpty
@@ -217,40 +263,11 @@ class KitchenTab extends StatelessWidget {
               action: context.tr('See all', 'అన్నీ'),
               onAction: onCook,
             ),
-            for (final (i, m) in ideas.indexed) RecipeRow(m, big: i == 0),
+            ...dishRows(context, ideas),
           ],
           Heading(context.tr('Run the kitchen', 'వంటింటి నిర్వహణ')),
-          _tools(context, app, now),
-          if (season.isNotEmpty) ...[
-            Heading(context.tr('In season now', 'ఈ సీజన్‌లో దొరికేవి')),
-            Text(
-              context.tr('Usually fresher and cheaper this month. Tap to add to your shopping list.', 'ఈ నెలలో తాజాగా, తక్కువ ధరకు దొరుకుతాయి. కొనాల్సిన జాబితాలో చేర్చడానికి నొక్కండి.'),
-              style: t.bodyMedium?.copyWith(color: c.soft),
-            ),
-            const SizedBox(height: 8),
-            Wrap(
-              spacing: 8,
-              runSpacing: 4,
-              children: [
-                for (final i in season)
-                  ActionChip(
-                    label: Text(i.name(lang)),
-                    onPressed: () {
-                      context.appRead.addToShopping([
-                        shopItemFor(
-                          RecipeIng(i.id, i.en, 1, i.unit),
-                          i.unit == 'pc' ? i.gramsPerPiece * 2 : 500,
-                        ),
-                      ]);
-                      toast(
-                        context,
-                        trIn(lang, '{0} added to your list', '{1} జాబితాలో చేర్చాం', [i.name(lang)]),
-                      );
-                    },
-                  ),
-              ],
-            ),
-          ],
+          ..._tools(context, app, now),
+          if (!beside) ...inSeason,
         ],
       ),
     );
@@ -376,7 +393,7 @@ class KitchenTab extends StatelessWidget {
   }
 
   /// Each line says where things stand, so most days nobody has to open it.
-  Widget _tools(BuildContext context, AppState app, DateTime now) {
+  List<Widget> _tools(BuildContext context, AppState app, DateTime now) {
     final t = Theme.of(context).textTheme, c = context.c, p = app.profile;
     final spent = app.spentIn(now.year, now.month);
     final low = runningLow(app.keeps, app.pantry).length;
@@ -441,29 +458,54 @@ class KitchenTab extends StatelessWidget {
         const CookSheetScreen(),
       ),
     ];
-    return Panel(
-      padding: EdgeInsets.zero,
-      child: Column(
-        children: [
-          for (final (icon, title, line, page) in rows) ...[
-            ListTile(
-              leading: Icon(icon, color: c.leaf),
-              title: Text(title, style: t.titleSmall),
-              subtitle: line.isEmpty ? null : Text(line, maxLines: 1, overflow: TextOverflow.ellipsis),
-              trailing: Icon(Icons.chevron_right, color: c.soft),
-              onTap: () => go(context, page),
-            ),
-            const Divider(),
-          ],
-          ListTile(
-            leading: Icon(Icons.takeout_dining_outlined, color: c.leaf),
-            title: Text(context.tr('Left over', 'మిగిలినవి'), style: t.titleSmall),
-            subtitle: Text(context.tr('Note what is left and get ideas for it', 'మిగిలినవి రాస్తే వాటితో ఏం చేయాలో చెబుతాం')),
-            trailing: Icon(Icons.add, color: c.soft),
-            onTap: () => logLeftovers(context),
-          ),
-        ],
-      ),
+    final left = (
+      Icons.takeout_dining_outlined,
+      context.tr('Left over', 'మిగిలినవి'),
+      context.tr('Note what is left and get ideas for it', 'మిగిలినవి రాస్తే వాటితో ఏం చేయాలో చెబుతాం'),
     );
+    if (context.two) {
+      Widget tile(IconData icon, String title, String line, VoidCallback open) => Panel(
+        onTap: open,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(icon, color: c.leaf, size: 28),
+            const SizedBox(height: 10),
+            Text(title, style: t.titleSmall),
+            if (line.isNotEmpty) Text(line, style: t.bodySmall, maxLines: 2, overflow: TextOverflow.ellipsis),
+          ],
+        ),
+      );
+      return gridRows(context.cols == 3 ? 4 : context.cols, [
+        for (final (icon, title, line, page) in rows) tile(icon, title, line, () => go(context, page)),
+        tile(left.$1, left.$2, left.$3, () => logLeftovers(context)),
+      ], space: 14);
+    }
+    return [
+      Panel(
+        padding: EdgeInsets.zero,
+        child: Column(
+          children: [
+            for (final (icon, title, line, page) in rows) ...[
+              ListTile(
+                leading: Icon(icon, color: c.leaf),
+                title: Text(title, style: t.titleSmall),
+                subtitle: line.isEmpty ? null : Text(line, maxLines: 1, overflow: TextOverflow.ellipsis),
+                trailing: Icon(Icons.chevron_right, color: c.soft),
+                onTap: () => go(context, page),
+              ),
+              const Divider(),
+            ],
+            ListTile(
+              leading: Icon(left.$1, color: c.leaf),
+              title: Text(left.$2, style: t.titleSmall),
+              subtitle: Text(left.$3),
+              trailing: Icon(Icons.add, color: c.soft),
+              onTap: () => logLeftovers(context),
+            ),
+          ],
+        ),
+      ),
+    ];
   }
 }

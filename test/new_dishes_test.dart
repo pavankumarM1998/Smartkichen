@@ -555,6 +555,7 @@ void main() {
       ('small phone, large text', const Size(340, 640), 1.4),
       ('phone', const Size(412, 915), 1.0),
       ('tablet', const Size(1000, 760), 1.0),
+      ('computer', const Size(1440, 900), 1.0),
     ]) {
       testWidgets('new dishes fit: $lang, $name', (t) async {
         final app = await state(
@@ -602,7 +603,7 @@ void main() {
         await wait(t);
         nav.pop();
         await wait(t);
-        await t.tap(find.byType(NavigationDestination).at(1));
+        app.tab.value = 1;
         await wait(t);
         await finish(t);
       });

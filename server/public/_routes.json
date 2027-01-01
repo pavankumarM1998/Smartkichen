@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "include": ["/genie", "/share", "/dishes", "/dishes/*", "/owner", "/owner/*"],
+  "exclude": []
+}

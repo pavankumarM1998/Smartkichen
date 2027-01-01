@@ -143,11 +143,59 @@ class _CookTabState extends State<CookTab> {
       for (final r in app.newDishes.recipes(app.lang))
         if (shown.contains(r.id)) r,
     ];
+    final two = context.two;
+    final filters = [
+      FilterChip(
+        avatar: Icon(Icons.map_outlined, size: 18, color: c.leaf),
+        showCheckmark: false,
+        label: Text(region.isEmpty ? context.tr('Region', 'ప్రాంతం') : cuisineName(context, region)),
+        selected: region.isNotEmpty,
+        onSelected: (_) => _pickRegion(),
+      ),
+      for (final f in _Filter.values)
+        if ((f != _Filter.mine || app.myRecipes.any((r) => r.mine)) &&
+            (f != _Filter.genie || app.recipes.any((r) => r.fromAi || r.online)))
+          FilterChip(
+            label: Text(_name(context, f)),
+            selected: on.contains(f),
+            onSelected: (v) => setState(() => v ? on.add(f) : on.remove(f)),
+          ),
+    ];
+    final invent = Panel(
+      color: c.leafTint,
+      onTap: () => inventRecipe(context, onPick: widget.onPick),
+      child: Row(
+        children: [
+          Icon(Icons.auto_awesome, color: c.leaf),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(context.tr('Ask Genie for a new recipe', 'జీనీని కొత్త వంట అడగండి'), style: t.titleMedium),
+                Text(context.tr('Made from what is in your kitchen', 'మీ వంటింట్లో ఉన్నవాటితో'), style: t.bodyMedium),
+              ],
+            ),
+          ),
+          Icon(Icons.chevron_right, color: c.soft),
+        ],
+      ),
+    );
+    final write = TextButton.icon(
+      icon: const Icon(Icons.edit_note),
+      label: Text(context.tr('Write your own recipe', 'మీ వంట మీరే రాయండి')),
+      onPressed: () async {
+        final r = await go<Recipe>(context, const OwnRecipeScreen());
+        if (r == null || !context.mounted) return;
+        widget.onPick != null ? widget.onPick!(r) : go(context, RecipeScreen(r));
+      },
+    );
     final home = widget.onPick == null && on.isEmpty && region.isEmpty && who.isEmpty && search.text.isEmpty;
     return SafeArea(
       top: false,
       bottom: false,
       child: PageList(
+        wide: true,
         padding: tabRoom,
         bar: TopBar(
           widget.onPick == null ? context.tr('Cook', 'వంటలు') : context.tr('Choose a dish', 'ఒక వంట ఎంచుకోండి'),
@@ -169,37 +217,23 @@ class _CookTabState extends State<CookTab> {
             ),
           ),
           const SizedBox(height: 6),
-          SizedBox(
-            height: 56,
-            child: ListView(
-              scrollDirection: Axis.horizontal,
-              children: [
-                Padding(
-                  padding: const EdgeInsets.only(right: 8),
-                  child: FilterChip(
-                    avatar: Icon(Icons.map_outlined, size: 18, color: c.leaf),
-                    showCheckmark: false,
-                    label: Text(
-                      region.isEmpty ? context.tr('Region', 'ప్రాంతం') : cuisineName(context, region),
-                    ),
-                    selected: region.isNotEmpty,
-                    onSelected: (_) => _pickRegion(),
-                  ),
+          if (two)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Wrap(spacing: 8, runSpacing: 4, children: filters),
+            )
+          else
+            SizedBox(
+              height: 56,
+              child: Sideways(
+                child: ListView(
+                  scrollDirection: Axis.horizontal,
+                  children: [
+                    for (final f in filters) Padding(padding: const EdgeInsets.only(right: 8), child: f),
+                  ],
                 ),
-                for (final f in _Filter.values)
-                  if ((f != _Filter.mine || app.myRecipes.any((r) => r.mine)) &&
-                      (f != _Filter.genie || app.recipes.any((r) => r.fromAi || r.online)))
-                    Padding(
-                      padding: const EdgeInsets.only(right: 8),
-                      child: FilterChip(
-                        label: Text(_name(context, f)),
-                        selected: on.contains(f),
-                        onSelected: (v) => setState(() => v ? on.add(f) : on.remove(f)),
-                      ),
-                    ),
-              ],
+              ),
             ),
-          ),
           if (family.isNotEmpty) ...[
             const SizedBox(height: 4),
             Wrap(
@@ -222,10 +256,10 @@ class _CookTabState extends State<CookTab> {
           if (home) ...[
             if (fresh.isNotEmpty) ...[
               Heading(context.tr('New dishes', 'కొత్త వంటలు')),
-              TileRail([
+              TileRail((width) => [
                 for (final r in fresh.take(10))
                   PhotoTile(
-                    width: 138,
+                    width: width,
                     dish: r,
                     title: r.title(app.lang),
                     line: cuisineName(context, r.cuisine),
@@ -238,52 +272,23 @@ class _CookTabState extends State<CookTab> {
               action: context.tr('See all', 'అన్నీ'),
               onAction: () => go(context, const TilesScreen()),
             ),
-            TileRail(regionTiles(context, 138)),
+            TileRail((width) => regionTiles(context, width)),
             Heading(
               context.tr('Festival specials', 'పండుగ వంటలు'),
               action: context.tr('See all', 'అన్నీ'),
               onAction: () => go(context, const TilesScreen(festival: true)),
             ),
-            TileRail(festivalTiles(context, 138, most: 10)),
+            TileRail((width) => festivalTiles(context, width, most: 10)),
             const SizedBox(height: 14),
           ],
           const SizedBox(height: 10),
-          Panel(
-            color: c.leafTint,
-            onTap: () => inventRecipe(context, onPick: widget.onPick),
-            child: Row(
-              children: [
-                Icon(Icons.auto_awesome, color: c.leaf),
-                const SizedBox(width: 14),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        context.tr('Ask Genie for a new recipe', 'జీనీని కొత్త వంట అడగండి'),
-                        style: t.titleMedium,
-                      ),
-                      Text(
-                        context.tr('Made from what is in your kitchen', 'మీ వంటింట్లో ఉన్నవాటితో'),
-                        style: t.bodyMedium,
-                      ),
-                    ],
-                  ),
-                ),
-                Icon(Icons.chevron_right, color: c.soft),
-              ],
-            ),
-          ),
-          const SizedBox(height: 8),
-          TextButton.icon(
-            icon: const Icon(Icons.edit_note),
-            label: Text(context.tr('Write your own recipe', 'మీ వంట మీరే రాయండి')),
-            onPressed: () async {
-              final r = await go<Recipe>(context, const OwnRecipeScreen());
-              if (r == null || !context.mounted) return;
-              widget.onPick != null ? widget.onPick!(r) : go(context, RecipeScreen(r));
-            },
-          ),
+          if (two)
+            Row(children: [Expanded(child: invent), const SizedBox(width: 20), write])
+          else ...[
+            invent,
+            const SizedBox(height: 8),
+            write,
+          ],
           const SizedBox(height: 8),
           if (home) Heading(context.tr('All dishes', 'అన్ని వంటలు')),
           if (rules.fasting)
@@ -311,13 +316,7 @@ class _CookTabState extends State<CookTab> {
                 ),
               ],
             ),
-          for (final (i, m) in list.indexed)
-            RecipeRow(
-              m,
-              big: i == 0,
-              key: ValueKey(m.recipe.id),
-              onTap: widget.onPick == null ? null : () => widget.onPick!(m.recipe),
-            ),
+          ...dishRows(context, list, onPick: widget.onPick),
           if (left.isNotEmpty) ...[
             Padding(
               padding: const EdgeInsets.only(top: 14, bottom: 8),

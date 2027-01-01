@@ -1,5 +1,5 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../core/l10n.dart';
 import '../core/theme.dart';
@@ -36,9 +36,7 @@ class _CookSheetScreenState extends State<CookSheetScreen> {
             IconButton(
               tooltip: context.tr('Send', 'పంపు'),
               icon: const Icon(Icons.share_outlined),
-              onPressed: () => SharePlus.instance.share(
-                ShareParams(text: cookMessage(app, date, lang, withSteps: steps)),
-              ),
+              onPressed: () => shareText(context, cookMessage(app, date, lang, withSteps: steps)),
             ),
         ],
       ),
@@ -83,13 +81,13 @@ class _CookSheetScreenState extends State<CookSheetScreen> {
             FilledButton.icon(
               icon: const Icon(Icons.share_outlined),
               label: Text(context.tr('Send on WhatsApp', 'వాట్సాప్‌లో పంపు')),
-              onPressed: () => SharePlus.instance.share(
-                ShareParams(text: cookMessage(app, date, lang, withSteps: steps)),
-              ),
+              onPressed: () => shareText(context, cookMessage(app, date, lang, withSteps: steps)),
             ),
             const SizedBox(height: 8),
             Text(
-              context.tr(
+              kIsWeb
+                  ? context.tr('Opens the share menu, or copies the message so that you can paste it into WhatsApp.', 'షేర్ మెనూ తెరుచుకుంటుంది, లేదా సందేశం కాపీ అవుతుంది. దాన్ని వాట్సాప్‌లో పేస్ట్ చేయండి.')
+                  : context.tr(
                 'Opens your phone\'s share menu. Pick WhatsApp and the person.',
                 'ఫోన్ షేర్ మెనూ తెరుచుకుంటుంది. వాట్సాప్, తర్వాత వ్యక్తిని ఎంచుకోండి.',
               ),

@@ -201,6 +201,7 @@ class _GenieScreenState extends State<GenieScreen> {
               context: context,
               removeBottom: true,
               child: PageList(
+              middle: true,
               controller: scroll,
               padding: const EdgeInsets.fromLTRB(gap, 14, gap, 16),
               bar: TopBar(
@@ -322,7 +323,7 @@ class _GenieScreenState extends State<GenieScreen> {
           ),
           Container(
             color: c.surface,
-            padding: EdgeInsets.fromLTRB(gap, 10, 8, 10 + foot),
+            padding: EdgeInsets.fromLTRB(gap, 10, 8, 10 + foot) + context.sides(middle: true),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.end,
               children: [

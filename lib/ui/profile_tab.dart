@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
@@ -64,6 +65,7 @@ class ProfileTab extends StatelessWidget {
       top: false,
       bottom: false,
       child: PageList(
+        wide: true,
         bar: TopBar(
           context.tr('Profile', 'ప్రొఫైల్'),
           actions: [
@@ -75,133 +77,140 @@ class ProfileTab extends StatelessWidget {
           ],
         ),
         children: [
-          _Me(cooked: cooked),
-          const SizedBox(height: 12),
-          if (app.cloud.available) ...[const _AccountPanel(), const SizedBox(height: 12)],
-          _Numbers([
-            ('$cooked', context.tr('dishes cooked', 'వండిన వంటలు'), () => go(context, const ImpactScreen())),
-            (rupees(saved), context.tr('of food saved', 'ఆదా అయిన ఆహారం'), () => go(context, const ImpactScreen())),
-            (
-              '${app.favourites.length}',
-              context.tr('saved dishes', 'నచ్చిన వంటలు'),
-              () => go(context, const MyDishesScreen(own: false)),
-            ),
-            (
-              '${app.myRecipes.length}',
-              context.tr('my recipes', 'నా వంటలు'),
-              () => go(context, const MyDishesScreen(own: true)),
-            ),
-          ]),
-          Heading(context.tr('My food', 'నా ఆహారం')),
-          group([
-            (
-              Icons.favorite_border,
-              context.tr('Saved dishes', 'నచ్చిన వంటలు'),
-              null,
-              () => go(context, const MyDishesScreen(own: false)),
-            ),
-            (
-              Icons.menu_book_outlined,
-              context.tr('My recipes', 'నా వంటలు'),
-              context.tr('Write down the family’s own dishes', 'మీ ఇంటి వంటలు రాసి పెట్టుకోండి'),
-              () => go(context, const MyDishesScreen(own: true)),
-            ),
-            (
-              Icons.restaurant_outlined,
-              context.tr('Food diary', 'నేను తిన్నది'),
-              null,
-              () => go(context, const DiaryScreen()),
-            ),
-            (
-              Icons.eco_outlined,
-              context.tr('Food you saved', 'మీరు ఆదా చేసిన ఆహారం'),
-              null,
-              () => go(context, const ImpactScreen()),
-            ),
-          ]),
-          Heading(context.tr('My household', 'నా ఇల్లు')),
-          group([
-            (
-              Icons.home_outlined,
-              context.tr('People and food rules', 'మనుషులు, ఆహార నియమాలు'),
-              [
-                p.people == 1 ? context.tr('1 person', '1 మనిషి') : context.tr('{0} people', '{0} మంది', [p.people]),
-                dietName(context, p.diet),
-                for (final a in p.allergies) context.tr('no {0}', '{0} వద్దు', [allergyName(context, a).toLowerCase()]),
-                if (p.health != HealthMode.none) healthName(context, p.health),
-              ].join(' · '),
-              () => go(context, const HouseholdScreen()),
-            ),
-            (
-              Icons.group_outlined,
-              context.tr('Each person', 'ఒక్కొక్కరి అవసరాలు'),
-              p.family.isEmpty
-                  ? context.tr('Diabetes, a child, no onion or garlic', 'మధుమేహం, పిల్లలు, ఉల్లి వెల్లుల్లి తిననివారు')
-                  : p.family.map((f) => f.name).join(', '),
-              () => go(context, const FamilyScreen()),
-            ),
-            (
-              Icons.event_outlined,
-              context.tr('Festivals and fasting', 'పండుగలు, ఉపవాసాలు'),
-              null,
-              () => go(context, const FestivalsScreen()),
-            ),
-            (
-              Icons.savings_outlined,
-              context.tr('Grocery budget', 'సరుకుల బడ్జెట్'),
-              p.budget > 0 ? context.tr('{0} a month', 'నెలకు {0}', [rupees(p.budget)]) : null,
-              () => go(context, const BudgetScreen()),
-            ),
-          ]),
-          Heading(context.tr('The app', 'యాప్')),
-          group([
-            (
-              Icons.tune,
-              context.tr('Settings', 'సెట్టింగ్స్'),
-              context.tr('Language, look, voice, reminders, Genie AI', 'భాష, రూపం, వాయిస్, గుర్తు చేయడం, జీనీ AI'),
-              () => go(context, const SettingsScreen()),
-            ),
-            (
-              Icons.info_outline,
-              context.tr('About CookGenie', 'CookGenie గురించి'),
-              appVersion,
-              () => showAboutDialog(
-                context: context,
-                applicationName: 'CookGenie',
-                applicationVersion: appVersion,
-                applicationIcon: const GeniePic(width: 64),
-                children: [
-                  Text(
-                    context.tr(
-                      'The dish pictures are made with AI to show how each dish looks. Yours may look a little different.',
-                      'ప్రతి వంట ఎలా ఉంటుందో చూపే చిత్రాలు AI తో చేసినవి. మీ వంట కొంచెం వేరుగా ఉండవచ్చు.',
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ]),
-          if (app.account != null) ...[
-            const SizedBox(height: 18),
-            Row(
-              children: [
-                Expanded(
-                  child: OutlinedButton(
-                    onPressed: () => _signOut(context),
-                    child: Text(context.tr('Sign out', 'సైన్ అవుట్')),
+          ...columns(
+            context,
+            [
+              _Me(cooked: cooked),
+              const SizedBox(height: 12),
+              if (app.cloud.available) ...[const _AccountPanel(), const SizedBox(height: 12)],
+              _Numbers([
+                ('$cooked', context.tr('dishes cooked', 'వండిన వంటలు'), () => go(context, const ImpactScreen())),
+                (rupees(saved), context.tr('of food saved', 'ఆదా అయిన ఆహారం'), () => go(context, const ImpactScreen())),
+                (
+                  '${app.favourites.length}',
+                  context.tr('saved dishes', 'నచ్చిన వంటలు'),
+                  () => go(context, const MyDishesScreen(own: false)),
+                ),
+                (
+                  '${app.myRecipes.length}',
+                  context.tr('my recipes', 'నా వంటలు'),
+                  () => go(context, const MyDishesScreen(own: true)),
+                ),
+              ]),
+              Heading(context.tr('My food', 'నా ఆహారం')),
+              group([
+                (
+                  Icons.favorite_border,
+                  context.tr('Saved dishes', 'నచ్చిన వంటలు'),
+                  null,
+                  () => go(context, const MyDishesScreen(own: false)),
+                ),
+                (
+                  Icons.menu_book_outlined,
+                  context.tr('My recipes', 'నా వంటలు'),
+                  context.tr('Write down the family’s own dishes', 'మీ ఇంటి వంటలు రాసి పెట్టుకోండి'),
+                  () => go(context, const MyDishesScreen(own: true)),
+                ),
+                (
+                  Icons.restaurant_outlined,
+                  context.tr('Food diary', 'నేను తిన్నది'),
+                  null,
+                  () => go(context, const DiaryScreen()),
+                ),
+                (
+                  Icons.eco_outlined,
+                  context.tr('Food you saved', 'మీరు ఆదా చేసిన ఆహారం'),
+                  null,
+                  () => go(context, const ImpactScreen()),
+                ),
+              ]),
+            ],
+            [
+              Heading(context.tr('My household', 'నా ఇల్లు'), top: context.two ? 4 : 26),
+              group([
+                (
+                  Icons.home_outlined,
+                  context.tr('People and food rules', 'మనుషులు, ఆహార నియమాలు'),
+                  [
+                    p.people == 1 ? context.tr('1 person', '1 మనిషి') : context.tr('{0} people', '{0} మంది', [p.people]),
+                    dietName(context, p.diet),
+                    for (final a in p.allergies) context.tr('no {0}', '{0} వద్దు', [allergyName(context, a).toLowerCase()]),
+                    if (p.health != HealthMode.none) healthName(context, p.health),
+                  ].join(' · '),
+                  () => go(context, const HouseholdScreen()),
+                ),
+                (
+                  Icons.group_outlined,
+                  context.tr('Each person', 'ఒక్కొక్కరి అవసరాలు'),
+                  p.family.isEmpty
+                      ? context.tr('Diabetes, a child, no onion or garlic', 'మధుమేహం, పిల్లలు, ఉల్లి వెల్లుల్లి తిననివారు')
+                      : p.family.map((f) => f.name).join(', '),
+                  () => go(context, const FamilyScreen()),
+                ),
+                (
+                  Icons.event_outlined,
+                  context.tr('Festivals and fasting', 'పండుగలు, ఉపవాసాలు'),
+                  null,
+                  () => go(context, const FestivalsScreen()),
+                ),
+                (
+                  Icons.savings_outlined,
+                  context.tr('Grocery budget', 'సరుకుల బడ్జెట్'),
+                  p.budget > 0 ? context.tr('{0} a month', 'నెలకు {0}', [rupees(p.budget)]) : null,
+                  () => go(context, const BudgetScreen()),
+                ),
+              ]),
+              Heading(context.tr('The app', 'యాప్')),
+              group([
+                (
+                  Icons.tune,
+                  context.tr('Settings', 'సెట్టింగ్స్'),
+                  context.tr('Language, look, voice, reminders, Genie AI', 'భాష, రూపం, వాయిస్, గుర్తు చేయడం, జీనీ AI'),
+                  () => go(context, const SettingsScreen()),
+                ),
+                (
+                  Icons.info_outline,
+                  context.tr('About CookGenie', 'CookGenie గురించి'),
+                  appVersion,
+                  () => showAboutDialog(
+                    context: context,
+                    applicationName: 'CookGenie',
+                    applicationVersion: appVersion,
+                    applicationIcon: const GeniePic(width: 64),
+                    children: [
+                      Text(
+                        context.tr(
+                          'The dish pictures are made with AI to show how each dish looks. Yours may look a little different.',
+                          'ప్రతి వంట ఎలా ఉంటుందో చూపే చిత్రాలు AI తో చేసినవి. మీ వంట కొంచెం వేరుగా ఉండవచ్చు.',
+                        ),
+                      ),
+                    ],
                   ),
                 ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: TextButton(
-                    style: TextButton.styleFrom(foregroundColor: c.chilli),
-                    onPressed: () => showDialog<void>(context: context, builder: (_) => const _DeleteAccount()),
-                    child: Text(context.tr('Delete account', 'ఖాతా తొలగించు'), textAlign: TextAlign.center),
-                  ),
+              ]),
+              if (app.account != null) ...[
+                const SizedBox(height: 18),
+                Row(
+                  children: [
+                    Expanded(
+                      child: OutlinedButton(
+                        onPressed: () => _signOut(context),
+                        child: Text(context.tr('Sign out', 'సైన్ అవుట్')),
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: TextButton(
+                        style: TextButton.styleFrom(foregroundColor: c.chilli),
+                        onPressed: () => showDialog<void>(context: context, builder: (_) => const _DeleteAccount()),
+                        child: Text(context.tr('Delete account', 'ఖాతా తొలగించు'), textAlign: TextAlign.center),
+                      ),
+                    ),
+                  ],
                 ),
               ],
-            ),
-          ],
+            ],
+          ),
         ],
       ),
     );
@@ -214,7 +223,9 @@ class ProfileTab extends StatelessWidget {
     if (context.mounted) {
       toast(
         context,
-        trIn(app.lang, 'Signed out. Your data stays on this phone.', 'సైన్ అవుట్ అయింది. మీ డేటా ఈ ఫోన్‌లోనే ఉంది.'),
+        kIsWeb
+            ? trIn(app.lang, 'Signed out. Your data stays in this browser.', 'సైన్ అవుట్ అయింది. మీ డేటా ఈ బ్రౌజర్‌లోనే ఉంది.')
+            : trIn(app.lang, 'Signed out. Your data stays on this phone.', 'సైన్ అవుట్ అయింది. మీ డేటా ఈ ఫోన్‌లోనే ఉంది.'),
       );
     }
   }
@@ -567,7 +578,7 @@ class _AccountPanel extends StatelessWidget {
               Expanded(
                 child: Text(
                   app.newerCopy
-                      ? context.tr('Another phone has saved something newer.', 'వేరే ఫోన్ కొత్త డేటా సేవ్ చేసింది.')
+                      ? context.tr('Another device has saved something newer.', 'వేరే పరికరం కొత్త డేటా సేవ్ చేసింది.')
                       : at == null
                       ? context.tr('No backup yet', 'ఇంకా బ్యాకప్ లేదు')
                       : context.tr('Backed up {0}', 'బ్యాకప్ అయింది: {0}', [
@@ -687,7 +698,9 @@ class _DeleteAccountState extends State<_DeleteAccount> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            context.tr(
+            kIsWeb
+                ? context.tr('The account and its backup are removed for good. The data in this browser stays.', 'ఖాతా, దాని బ్యాకప్ శాశ్వతంగా పోతాయి. ఈ బ్రౌజర్‌లోని డేటా ఉంటుంది.')
+                : context.tr(
               'The account and its backup are removed for good. The data on this phone stays.',
               'ఖాతా, దాని బ్యాకప్ శాశ్వతంగా పోతాయి. ఈ ఫోన్‌లోని డేటా ఉంటుంది.',
             ),
@@ -748,6 +761,7 @@ class MyDishesScreen extends StatelessWidget {
         ],
       ),
       body: PageList(
+        wide: true,
         children: [
           if (list.isEmpty)
             Empty(
@@ -771,7 +785,7 @@ class MyDishesScreen extends StatelessWidget {
                 if (own) FilledButton(onPressed: write, child: Text(context.tr('Write a recipe', 'వంట రాయండి'))),
               ],
             ),
-          for (final m in list) RecipeRow(m, key: ValueKey(m.recipe.id)),
+          ...dishRows(context, list, big: false),
         ],
       ),
     );

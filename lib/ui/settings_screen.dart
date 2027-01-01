@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -97,7 +98,7 @@ class SettingsScreen extends StatelessWidget {
             spacing: 8,
             children: [
               for (final (v, en, te) in const [
-                ('system', 'Same as phone', 'ఫోన్ లాగే'),
+                kIsWeb ? ('system', 'Same as this device', 'ఈ పరికరం లాగే') : ('system', 'Same as phone', 'ఫోన్ లాగే'),
                 ('light', 'Light', 'లైట్'),
                 ('dark', 'Dark', 'డార్క్'),
               ])
@@ -210,8 +211,8 @@ class SettingsScreen extends StatelessWidget {
         children: [
           Text(
             context.tr(
-              'On, and free for everyone, so each phone can use it a certain amount a day. Your question or photo, your food rules and what is in your kitchen go to our server without your name.',
-              'ఆన్‌లో ఉంది, అందరికీ ఉచితం. అందుకే ప్రతి ఫోన్‌కు రోజుకు కొంత వాడుక ఉంటుంది. మీ ప్రశ్న లేదా ఫోటో, మీ ఆహార నియమాలు, మీ వంటింట్లో ఉన్నవి మీ పేరు లేకుండా మా సర్వర్‌కు వెళ్తాయి.',
+              'On, and free for everyone, so each person can use it a certain amount a day. Your question or photo, your food rules and what is in your kitchen go to our server without your name.',
+              'ఆన్‌లో ఉంది, అందరికీ ఉచితం. అందుకే ఒక్కొక్కరికీ రోజుకు కొంత వాడుక ఉంటుంది. మీ ప్రశ్న లేదా ఫోటో, మీ ఆహార నియమాలు, మీ వంటింట్లో ఉన్నవి మీ పేరు లేకుండా మా సర్వర్‌కు వెళ్తాయి.',
             ),
             style: t.bodyMedium,
           ),

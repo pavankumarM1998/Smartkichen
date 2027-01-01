@@ -1,39 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
-
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="theme-color" content="#0A7D55">
-  <meta name="description" content="Cook what you have, waste less, plan the week. In English, Telugu, Hindi, Tamil and Kannada.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>CookGenie: cook what you have at home</title>
+  <meta name="description" content="Cook what you have, waste less, plan the week. 556 Indian dishes with step-by-step recipes in English, Telugu, Hindi, Tamil and Kannada.">
+  <meta name="theme-color" content="#F7B02E" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#06261B" media="(prefers-color-scheme: dark)">
 
-  <!-- iOS meta tags & icons -->
+  <!-- What a chat shows when someone sends the link. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CookGenie">
+  <meta property="og:title" content="CookGenie: cook what you have at home">
+  <meta property="og:description" content="556 Indian dishes, a weekly plan and a shopping list, in five languages. Free.">
+  <meta property="og:url" content="https://cookgenie.pages.dev/">
+  <meta property="og:image" content="https://cookgenie.pages.dev/icons/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="CookGenie">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>CookGenie</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="start.css">
 </head>
 <body>
+  <!-- Shown until the app draws its first picture. -->
+  <div id="start" role="status" aria-label="CookGenie is loading">
+    <img src="icons/Icon-192.png" width="132" height="132" alt="">
+    <b>CookGenie</b>
+    <i></i>
+    <p id="trouble" hidden>CookGenie could not start. Check the internet connection, then <a href="">try again</a>.</p>
+    <noscript>CookGenie needs JavaScript. Please turn it on for this site.</noscript>
+  </div>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

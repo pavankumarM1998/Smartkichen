@@ -48,7 +48,8 @@ You need a free [Cloudflare account](https://dash.cloudflare.com/sign-up) (no ca
    "GENIE_URL": "https://cookgenie.pages.dev"
    ```
 
-After a change in this folder, `npm run deploy` is enough.
+After a change in this folder, `npm run deploy` is enough. It sends everything in `public`, so if the web version is
+online too, that folder must hold its latest build: see **Web version** in the main README.
 
 ## Your page
 
@@ -87,6 +88,9 @@ Questions, photos of food and kitchen details go to the AI models at Cloudflare 
 | File | |
 |---|---|
 | `public/_worker.js` | Where Cloudflare starts the server |
+| `public/_routes.json` | Which addresses belong to the server. All others are files of the web version |
+| `public/_headers` | Safety and caching rules for the web version |
+| `public/_redirects` | Lets an address such as `/dish/idli` open the dish |
 | `src/index.js` | Ways in, fair use, the shared book, the owner's actions |
 | `src/ai.js` | What the AI models are asked, and translations |
 | `src/dish.js` | What a dish looks like, and the checks every dish goes through |

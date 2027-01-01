@@ -716,7 +716,7 @@ ${_household(profile)}
 In their kitchen now: ${have.isEmpty ? 'nothing added yet' : have.join(', ')}.
 Use soon: ${useFirst.isEmpty ? 'nothing' : useFirst.join(', ')}.
 
-${_lang(profile)} Keep replies short enough to read while cooking: usually two to five sentences, plain text with no markdown. If food may be unsafe to eat, say so clearly. For medical questions, suggest asking a doctor. If they ask about something unrelated to food or the kitchen, say briefly that you can only help in the kitchen.''',
+${_lang(profile)} Keep replies short enough to read while cooking: usually two to five sentences, plain text with no markdown. If food may be unsafe to eat, say so clearly. For medical questions, suggest asking a doctor. Food customs, history and where a dish comes from are kitchen questions too. If they ask about something unrelated to food or the kitchen, say briefly that you can only help in the kitchen.''',
       schema: _chatSchema,
       effort: 'low',
       messages: [

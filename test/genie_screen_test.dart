@@ -159,6 +159,7 @@ void main() {
       ('small phone, large text', const Size(340, 640), 1.4),
       ('phone', const Size(412, 915), 1.0),
       ('tablet', const Size(1000, 760), 1.0),
+      ('computer', const Size(1440, 900), 1.0),
     ]) {
       testWidgets('talk fits: $lang, $name', (t) async {
         final app = await open(t, lang: lang, size: size, text: text, theme: name == 'phone' ? 'dark' : 'light');

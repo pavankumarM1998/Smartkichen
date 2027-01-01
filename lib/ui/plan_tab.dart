@@ -136,6 +136,18 @@ class _PlanTabState extends State<PlanTab> {
       if (fastingOn(p, d)) context.tr('Fasting day', 'ఉపవాసం'),
       if (ramadanOn(p, d)) context.tr('Ramadan', 'రంజాన్'),
     ];
+    final two = context.two;
+    final fill = FilledButton.icon(
+      icon: const Icon(Icons.auto_fix_high),
+      label: Text(any ? context.tr('Fill empty meals', 'ఖాళీలు నింపు') : context.tr('Plan my week', 'వారం ప్లాన్ చేయి')),
+      onPressed: meals.isEmpty ? null : () => _fill(replace: false),
+    );
+    final clear = TextButton.icon(
+      icon: const Icon(Icons.delete_sweep_outlined),
+      style: TextButton.styleFrom(foregroundColor: c.chilli),
+      label: Text(context.tr('Clear plan', 'ప్లాన్ ఖాళీ చేయి')),
+      onPressed: _clear,
+    );
     final which = [
       Wrap(
         spacing: 8,
@@ -157,6 +169,7 @@ class _PlanTabState extends State<PlanTab> {
       top: false,
       bottom: false,
       child: PageList(
+        wide: true,
         padding: tabRoom,
         bar: TopBar(
           context.tr('This week', 'ఈ వారం'),
@@ -206,19 +219,27 @@ class _PlanTabState extends State<PlanTab> {
             ], key: ValueKey(dateKey(day))),
           ],
           const SizedBox(height: 14),
-          if (gaps) ...[
-            FilledButton.icon(
-              icon: const Icon(Icons.auto_fix_high),
-              label: Text(
-                any
-                    ? context.tr('Fill empty meals', 'ఖాళీలు నింపు')
-                    : context.tr('Plan my week', 'వారం ప్లాన్ చేయి'),
-              ),
-              onPressed: meals.isEmpty ? null : () => _fill(replace: false),
-            ),
-            const SizedBox(height: 8),
-          ],
-          if (any)
+          if (gaps && !two) ...[fill, const SizedBox(height: 8)],
+          if (two)
+            Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                if (gaps) fill,
+                if (any) ...[
+                  gaps
+                      ? OutlinedButton(onPressed: _list, child: listLabel)
+                      : FilledButton(onPressed: _list, child: listLabel),
+                  OutlinedButton(
+                    onPressed: meals.isEmpty ? null : () => _fill(replace: true),
+                    child: Text(context.tr('Start over', 'కొత్తగా ప్లాన్')),
+                  ),
+                  clear,
+                ],
+              ],
+            )
+          else if (any)
             Row(
               children: [
                 Expanded(
@@ -234,29 +255,25 @@ class _PlanTabState extends State<PlanTab> {
                       : FilledButton(onPressed: _list, child: listLabel),
                 ),
               ],
-            )
-          else
+            ),
+          if (two) const SizedBox(height: 12),
+          if (!any)
             Text(
               context.tr('The plan uses up food that expires first, follows your diet and avoids repeats.', 'ముందు పాడయ్యేవి వాడుతూ, మీ ఆహార నియమాలు పాటిస్తూ, మళ్ళీ మళ్ళీ అదే రాకుండా ప్లాన్ చేస్తుంది.'),
               style: t.bodyMedium?.copyWith(color: c.soft),
             ),
           if (any) ...[
-            Center(
-              child: TextButton.icon(
-                icon: const Icon(Icons.delete_sweep_outlined),
-                style: TextButton.styleFrom(foregroundColor: c.chilli),
-                label: Text(context.tr('Clear plan', 'ప్లాన్ ఖాళీ చేయి')),
-                onPressed: _clear,
-              ),
-            ),
+            if (!two) Center(child: clear),
             Text(
               context.tr('About {0} for {1} people, {2} kcal a meal before rice or roti', '{1} మందికి సుమారు {0}, అన్నం లేదా రొట్టె కాకుండా పూటకు {2} kcal', [rupees(cost), p.people, avg.round()]),
               style: t.bodyMedium?.copyWith(color: c.soft),
             ),
           ],
           const MisfitNotice(),
-          for (final d in days)
-            if (!any || d != day) _rows(context, d, marks(d)),
+          ...gridRows(two ? 3 : 1, [
+            for (final d in days)
+              if (!any || d != day) _rows(context, d, marks(d)),
+          ], space: 20),
           if (any) ...[Heading(context.tr('Meals to plan', 'ఏ పూటలు ప్లాన్ చేయాలి')), ...which],
         ],
       ),
