@@ -62,7 +62,7 @@ erissery: pumpkin erissery, mashed orange pumpkin with red cowpeas and toasted b
 parippu_curry: Kerala parippu curry, thin smooth yellow dal and coconut curry with ghee, red chilli and small onion tempering, @s
 moru_curry: moru curry, thin smooth bright yellow buttermilk curry with mustard seeds, fenugreek, curry leaves and dried red chilli, @c
 meen_moilee: meen moilee, white fish fillets in pale yellow creamy coconut milk gravy with tomato slices, green chillies and curry leaves, @c
-kerala_fish_curry: Kerala red fish curry, round fish steaks with silver skin in fiery dark red thin gravy with curry leaves, @c
+kerala_fish_curry: Kerala fish curry, chunky pieces of white fish fillet in thick dark red chilli gravy, curry leaves, shallots, thin coconut oil on top, @c
 chemmeen_curry: Kerala prawn curry, prawns with raw mango pieces in orange coconut gravy, curry leaves, @c
 nadan_kozhi: nadan kozhi curry, chicken pieces in dark brown thin gravy with coconut slivers and curry leaves, @c
 varutharacha_kozhi: varutharacha chicken curry, chicken pieces in thick dark brown roasted coconut gravy, curry leaves, @c

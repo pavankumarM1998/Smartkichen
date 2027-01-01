@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'package:cookgenie/data/dish_photos.dart';
 import 'package:cookgenie/data/recipes.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -14,11 +13,9 @@ void main() {
     final ids = {for (final r in builtInRecipes) r.id};
     expect(ids.difference(files.keys.toSet()), isEmpty, reason: 'dishes without a photo');
     expect(files.keys.toSet().difference(ids), isEmpty, reason: 'photos without a dish');
-    expect(dishPhotos.keys.toSet(), ids, reason: 'credits');
   });
 
   test('no two dishes share a photo', () {
-    expect({for (final p in dishPhotos.values) p.page}.length, dishPhotos.length);
     final seen = <int, String>{}, same = <String>[];
     files.forEach((id, f) {
       final first = seen.putIfAbsent(Object.hashAll(f.readAsBytesSync()), () => id);
@@ -30,20 +27,19 @@ void main() {
   test('photos are small enough to keep the app light', () {
     final big = [
       for (final MapEntry(key: id, value: f) in files.entries)
-        if (f.lengthSync() > 260 * 1024) '$id: ${f.lengthSync() ~/ 1024} KB',
+        if (f.lengthSync() > 100 * 1024) '$id: ${f.lengthSync() ~/ 1024} KB',
     ];
     expect(big, isEmpty);
-    expect(files.values.fold(0, (a, f) => a + f.lengthSync()), lessThan(26 * 1024 * 1024));
+    expect(files.values.fold(0, (a, f) => a + f.lengthSync()), lessThan(42 * 1024 * 1024));
   });
 
-  test('every credit names the photo, its author and a licence that allows use', () {
-    for (final MapEntry(key: id, value: p) in dishPhotos.entries) {
-      expect(p.title.trim(), isNotEmpty, reason: id);
-      expect(p.author.trim(), isNotEmpty, reason: id);
-      expect(p.license, matches(r'^(CC0|CC BY(-SA)? \d\.\d|Public domain)$'), reason: id);
-      expect(p.licenseUrl.startsWith('https://') || p.license == 'Public domain', isTrue, reason: id);
-      expect(p.page, startsWith('https://commons.wikimedia.org/wiki/File:'), reason: id);
-      expect('${p.title}${p.author}', isNot(matches(r'<[a-z/]|&[a-z]+;')), reason: id);
-    }
+  test('every dish has its picture order, so any photo can be made again', () {
+    final orders = {
+      for (final f in Directory('tool/photos').listSync().whereType<File>())
+        if (f.uri.pathSegments.last.startsWith('looks'))
+          for (final l in f.readAsLinesSync())
+            if (l.isNotEmpty && !l.startsWith('#')) l.split(':').first,
+    };
+    expect(orders, {for (final r in builtInRecipes) r.id});
   });
 }

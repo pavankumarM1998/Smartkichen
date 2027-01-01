@@ -5,8 +5,15 @@ import 'data/ingredients.dart';
 import 'logic/calendar.dart';
 
 final _rnd = Random();
-String newId() =>
-    '${DateTime.now().microsecondsSinceEpoch.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36)}';
+var _lastId = 0;
+
+/// Never the same twice: the clock can stand still while many items are made, so each id is later than the last one.
+/// The random end keeps ids from two phones apart.
+String newId() {
+  final now = DateTime.now().microsecondsSinceEpoch;
+  _lastId = now > _lastId ? now : _lastId + 1;
+  return '${_lastId.toRadixString(36)}${_rnd.nextInt(1 << 20).toRadixString(36).padLeft(4, '0')}';
+}
 
 DateTime dayOf(DateTime d) => DateTime(d.year, d.month, d.day);
 
@@ -224,6 +231,14 @@ class Recipe {
   /// Name of the saved photo, for own recipes.
   final String? photo;
 
+  /// For a dish from the free AI: [note] in every language it came in, and how
+  /// the finished dish looks. Both go along when the dish is offered to everyone.
+  final Map<String, String> notesIn;
+  final String looks;
+
+  /// The server's mark on a dish it wrote; it makes a photo only of those.
+  final String stamp;
+
   /// Only set for AI recipes with ingredients the catalogue doesn't know.
   final Nutrition? aiNutrition;
   final double? aiCost;
@@ -246,6 +261,9 @@ class Recipe {
     this.fromAi = false,
     this.mine = false,
     this.photo,
+    this.notesIn = const {},
+    this.looks = '',
+    this.stamp = '',
     this.aiNutrition,
     this.aiCost,
   });
@@ -260,6 +278,9 @@ class Recipe {
   /// Not one of the built-in dishes, so it can be edited away or deleted.
   bool get own => fromAi || mine;
 
+  /// From the shared book of new dishes, which came after this version of the app.
+  bool get online => id.startsWith('net_');
+
   Map<String, dynamic> toJson() => {
     'id': id,
     'titles': titles,
@@ -273,9 +294,16 @@ class Recipe {
     'form': form.name,
     'color': color,
     'ings': [for (final i in ings) i.toJson()],
-    'steps': [
-      for (final s in steps('en')) {'t': s.full, 'm': s.minutes},
-    ],
+    'steps': _stepsToJson(steps('en')),
+    // Dishes from the free AI come in English and in the language of the person.
+    if (own && stepsIn.length > 1)
+      'stepsIn': {
+        for (final e in stepsIn.entries)
+          if (e.key != 'en') e.key: _stepsToJson(e.value),
+      },
+    if (notesIn.isNotEmpty) 'notesIn': notesIn,
+    if (looks.isNotEmpty) 'looks': looks,
+    if (stamp.isNotEmpty) 'stamp': stamp,
     if (mine) 'mine': true,
     if (photo != null) 'photo': photo,
     if (aiNutrition != null)
@@ -283,8 +311,16 @@ class Recipe {
     if (aiCost != null) 'cost': aiCost,
   };
 
+  Recipe withPhoto(String name) => Recipe.fromJson({...toJson(), 'photo': name});
+
+  static List<Map<String, dynamic>> _stepsToJson(List<RecipeStep> l) => [
+    for (final s in l) {'t': s.full, 'm': s.minutes},
+  ];
+  static List<RecipeStep> _stepsFrom(dynamic l) => [
+    for (final s in l as List) RecipeStep(s['t'], (s['m'] as num?)?.toInt()),
+  ];
+
   factory Recipe.fromJson(Map<String, dynamic> j) {
-    final steps = [for (final s in j['steps'] as List) RecipeStep(s['t'], (s['m'] as num?)?.toInt())];
     final n = (j['nutrition'] as List?)?.map((e) => (e as num).toDouble()).toList();
     return Recipe(
       id: j['id'],
@@ -302,10 +338,16 @@ class Recipe {
       form: DishForm.values.byName(j['form']),
       color: j['color'],
       ings: [for (final i in j['ings'] as List) RecipeIng.fromJson(i)],
-      stepsIn: {'en': steps},
+      stepsIn: {
+        'en': _stepsFrom(j['steps']),
+        for (final e in (j['stepsIn'] as Map<String, dynamic>? ?? const {}).entries) e.key: _stepsFrom(e.value),
+      },
       fromAi: j['mine'] != true,
       mine: j['mine'] == true,
       photo: j['photo'],
+      notesIn: {...(j['notesIn'] as Map<String, dynamic>? ?? const {}).cast<String, String>()},
+      looks: j['looks'] ?? '',
+      stamp: j['stamp'] ?? '',
       aiNutrition: n == null ? null : Nutrition(n[0], n[1], n[2], n[3]),
       aiCost: (j['cost'] as num?)?.toDouble(),
     );
@@ -702,18 +744,59 @@ class LogEntry {
   );
 }
 
+/// A dish Genie suggests that is not in the book. The recipe comes when asked for.
+class Idea {
+  /// The name in English letters and in the language of the person.
+  final String title, local, about;
+
+  /// Id of the recipe, once it has been written.
+  final String made;
+  const Idea(this.title, this.local, this.about, [this.made = '']);
+
+  Map<String, dynamic> toJson() => {'title': title, 'local': local, 'about': about, if (made.isNotEmpty) 'made': made};
+  factory Idea.fromJson(Map<String, dynamic> j) => Idea(j['title'], j['local'], j['about'], j['made'] ?? '');
+}
+
 class ChatMsg {
   final bool mine;
   final String text;
   final List<String> shopping;
   final String dish;
-  const ChatMsg(this.mine, this.text, {this.shopping = const [], this.dish = ''});
 
-  Map<String, dynamic> toJson() => {'mine': mine, 'text': text, 'shop': shopping, 'dish': dish};
+  /// Ids of dishes in the book that go with the answer.
+  final List<String> dishes;
+
+  /// Answered from the book and the kitchen, without any AI.
+  final bool free;
+
+  /// New dishes to choose from.
+  final List<Idea> ideas;
+  const ChatMsg(
+    this.mine,
+    this.text, {
+    this.shopping = const [],
+    this.dish = '',
+    this.dishes = const [],
+    this.free = false,
+    this.ideas = const [],
+  });
+
+  Map<String, dynamic> toJson() => {
+    'mine': mine,
+    'text': text,
+    'shop': shopping,
+    'dish': dish,
+    if (dishes.isNotEmpty) 'dishes': dishes,
+    if (free) 'free': true,
+    if (ideas.isNotEmpty) 'ideas': [for (final i in ideas) i.toJson()],
+  };
   factory ChatMsg.fromJson(Map<String, dynamic> j) => ChatMsg(
     j['mine'],
     j['text'],
     shopping: [...?(j['shop'] as List?)?.cast<String>()],
     dish: j['dish'] ?? '',
+    dishes: [...?(j['dishes'] as List?)?.cast<String>()],
+    free: j['free'] ?? false,
+    ideas: [for (final i in (j['ideas'] ?? const []) as List) Idea.fromJson(i)],
   );
 }

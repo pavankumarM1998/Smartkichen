@@ -33,6 +33,7 @@ Future<void> main() async {
   app.loadKey();
   app.loadPhotos();
   app.loadAccount();
+  app.loadNewDishes();
   app.refreshPhone();
 }
 

@@ -34,6 +34,13 @@ const regions = [
   Region('Everyday', 'veg_sandwich'),
 ];
 
+/// What the AI can choose from: the regions above and wider names, all with a name in every language.
+final cuisines = [
+  'Indian',
+  for (final r in regions) r.id,
+  'South Indian', 'North Indian', 'Indo-Chinese', 'Italian', 'Mediterranean', 'Asian', 'Global', //
+];
+
 /// The five southern states have the most dishes.
 const south = {'Andhra', 'Telangana', 'Tamil', 'Karnataka', 'Kerala'};
 

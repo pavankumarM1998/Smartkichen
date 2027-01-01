@@ -5,10 +5,24 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 
 import '../data/ingredients.dart';
+import '../data/regions.dart';
+import '../logic/kitchen.dart';
 import '../logic/quick_add.dart';
 import '../models.dart';
 
-enum AiError { noKey, badKey, credit, busy, offline, refused, failed }
+enum AiError {
+  noKey,
+  badKey,
+  credit,
+  busy,
+  offline,
+  refused,
+  failed,
+
+  /// The free AI has nothing left for today: for everyone, or for this phone.
+  limit,
+  yours,
+}
 
 class AiException implements Exception {
   final AiError kind;
@@ -30,28 +44,41 @@ const aiModels = {
   'claude-haiku-5-5': 'Claude Haiku 5.5',
 };
 
-/// Talks to the Claude API over plain HTTPS (there is no official Dart SDK).
+/// The AI behind Genie, in one of two ways:
 ///
-/// For personal use the person's own key is stored on their phone. For a
-/// public release, build with --dart-define=AI_BASE_URL=https://your-server
-/// and let that server add the key, so no key ever ships inside the app.
+/// - The CookGenie server (see server/README.md): free for everyone who uses
+///   the app. The server decides which AI answers, so that can change without
+///   a new version of the app, and no key ever ships inside it.
+/// - A person's own Claude key, kept on their phone. Talks to the Claude API
+///   over plain HTTPS, as there is no official Dart SDK.
 class AiService {
-  static const baseUrl = String.fromEnvironment('AI_BASE_URL', defaultValue: 'https://api.anthropic.com');
-  static const usesOwnServer = baseUrl != 'https://api.anthropic.com';
+  static const baseUrl = 'https://api.anthropic.com';
+
+  /// Set when building: --dart-define=GENIE_URL=https://...
+  static const serverUrl = String.fromEnvironment('GENIE_URL');
 
   final http.Client client;
+  final String server;
   String? apiKey;
-  AiService({http.Client? client, this.apiKey}) : client = client ?? http.Client();
 
-  bool get ready => usesOwnServer || (apiKey?.isNotEmpty ?? false);
+  /// A made-up name for this phone, so that the server can share the free AI
+  /// fairly. It says nothing about the person.
+  String phone = '';
+  AiService({http.Client? client, this.apiKey, this.server = serverUrl}) : client = client ?? http.Client();
+
+  bool get ownKey => apiKey?.isNotEmpty ?? false;
+  bool get ready => server.isNotEmpty || ownKey;
+
+  /// A person's own key goes first: they chose it.
+  bool get _free => !ownKey;
 
   Map<String, String> _headers(String model) => {
     'content-type': 'application/json',
     'anthropic-version': '2026-10-21',
-    if (!usesOwnServer) 'x-api-key': apiKey ?? '',
+    'x-api-key': apiKey ?? '',
     // Lets another model answer if a safety filter wrongly blocks a recipe.
     if (_hasFallback(model)) 'anthropic-beta': 'server-side-fallback-2026-07-01',
-    if (kIsWeb && !usesOwnServer) 'anthropic-dangerous-direct-browser-access': 'true',
+    if (kIsWeb) 'anthropic-dangerous-direct-browser-access': 'true',
   };
 
   static bool _hasFallback(String model) => !model.contains('haiku');
@@ -68,6 +95,29 @@ class AiService {
       // dart:io socket errors have no common type that also exists on the web.
       throw AiException(AiError.offline, '$e');
     }
+  }
+
+  /// Asks the CookGenie server. It writes the prompts itself, so that it can
+  /// only ever be used for cooking.
+  Future<Map<String, dynamic>> _server(String kind, Profile p, Map<String, dynamic> more) async {
+    final r = await _send(
+      () => client.post(
+        Uri.parse('$server/genie'),
+        headers: {'content-type': 'application/json', 'x-phone': phone},
+        body: jsonEncode({'kind': kind, 'lang': p.lang, 'people': p.people, 'home': _household(p), ...more}),
+      ),
+    );
+    Map<String, dynamic>? j;
+    try {
+      j = jsonDecode(utf8.decode(r.bodyBytes)) as Map<String, dynamic>;
+    } catch (_) {}
+    if (r.statusCode == 200 && j != null) return j;
+    throw AiException(switch (j?['error']) {
+      'limit' => AiError.limit,
+      'yours' => AiError.yours,
+      'busy' => AiError.busy,
+      _ => r.statusCode == 429 || r.statusCode >= 500 ? AiError.busy : AiError.failed,
+    }, '${r.statusCode} ${j?['error'] ?? ''}');
   }
 
   Never _fail(http.Response r) {
@@ -234,7 +284,7 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
   static final recipeSchema = _obj({
     'title_en': _str,
     'title_local': _str,
-    'cuisine': _str,
+    'cuisine': {'type': 'string', 'enum': cuisines},
     'why_it_works': {'type': 'string', 'description': 'One or two sentences about the dish.'},
     'meals': {
       'type': 'array',
@@ -334,7 +384,19 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
     required List<String> have,
     required List<String> useFirst,
     String wish = '',
+    List<String> known = const [],
   }) async {
+    if (_free) {
+      final ask = {'have': have, 'useFirst': useFirst, 'known': known};
+      var r = recipeFromServer((await _server('dish', profile, {...ask, 'text': wish}))['dish'], profile.lang);
+      // The free AI sometimes forgets a food rule. Once more, with the foods by name; the recipe page warns if it is still wrong.
+      final bad = conflicts(r, profile);
+      if (bad.isNotEmpty) {
+        final without = 'Never use ${bad.map((i) => i.ing?.en ?? i.name).join(', ')}: they must not eat it.';
+        r = recipeFromServer((await _server('dish', profile, {...ask, 'text': '$wish\n$without'.trim()}))['dish'], profile.lang);
+      }
+      return r;
+    }
     final j = await _ask(
       model: profile.model,
       system: _cookSystem(profile),
@@ -347,6 +409,7 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
             'Create one recipe.',
             if (have.isNotEmpty) 'In the kitchen: ${have.join(', ')}.',
             if (useFirst.isNotEmpty) 'Going bad soon, so use these if they fit: ${useFirst.join(', ')}.',
+            if (known.isNotEmpty) 'They already have recipes for: ${known.join(', ')}.',
             if (wish.trim().isNotEmpty) 'What they asked for: ${wish.trim()}',
           ].join('\n'),
         },
@@ -360,6 +423,10 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
     required Recipe recipe,
     required String style,
   }) async {
+    if (_free) {
+      final j = await _server('rework', profile, {'text': style, 'dish': toServer(recipe)});
+      return recipeFromServer(j['dish'], profile.lang);
+    }
     final j = await _ask(
       model: profile.model,
       system: _cookSystem(profile),
@@ -381,6 +448,149 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
       ],
     );
     return recipeFrom(j, profile.people, profile.lang);
+  }
+
+  /// New dishes to choose from, by name. The recipe comes when one is chosen.
+  Future<List<Idea>> ideas({
+    required Profile profile,
+    required List<String> have,
+    required List<String> useFirst,
+    required List<String> known,
+    String wish = '',
+  }) async {
+    final List<dynamic> found;
+    if (_free) {
+      final j = await _server('ideas', profile, {'have': have, 'useFirst': useFirst, 'text': wish, 'known': known});
+      found = j['ideas'];
+    } else {
+      final j = await _ask(
+        model: profile.model,
+        system:
+            '''
+You suggest dishes in CookGenie, a kitchen app used mostly by Indian families. Suggest six different dishes that most families do not know yet: little known regional dishes of India, or new ones that an experienced cook would call sensible. They must suit everyone in the household.
+
+The household:
+${_household(profile)}
+
+${_lang(profile)} title is the name in English letters, local is the same name in the language you write in, and about is one short sentence: what it is, where it comes from and why it is good.''',
+        schema: _obj({
+          'ideas': {
+            'type': 'array',
+            'items': _obj({'title': _str, 'local': _str, 'about': _str}),
+          },
+        }),
+        effort: 'low',
+        messages: [
+          {
+            'role': 'user',
+            'content': [
+              if (have.isNotEmpty) 'In the kitchen: ${have.join(', ')}.',
+              if (useFirst.isNotEmpty) 'Going bad soon: ${useFirst.join(', ')}.',
+              if (known.isNotEmpty) 'They already have recipes for: ${known.join(', ')}.',
+              wish.trim().isEmpty ? 'Suggest new dishes.' : 'What they asked for: ${wish.trim()}',
+            ].join('\n'),
+          },
+        ],
+      );
+      found = j['ideas'];
+    }
+    return [
+      for (final i in found)
+        if ('${i['title']}'.trim().isNotEmpty) Idea(i['title'], i['local'], i['about']),
+    ];
+  }
+
+  // ── The server's way of writing a dish ──────────────────────────────────
+
+  static Recipe recipeFromServer(Map<String, dynamic> j, String lang, {String? id, String? photo}) {
+    Map<String, String> words(dynamic m) => {
+      for (final e in (m as Map<String, dynamic>? ?? const {}).entries) e.key: '${e.value}',
+    };
+    final titles = words(j['titles']), why = words(j['why']);
+    final steps = {
+      for (final e in (j['steps'] as Map<String, dynamic>).entries)
+        e.key: [
+          for (final s in e.value as List)
+            RecipeStep(s['text'], (s['minutes'] as num? ?? 0) > 0 ? (s['minutes'] as num).toInt() : null),
+        ],
+    };
+    final ings = [
+      for (final i in j['ingredients'] as List)
+        RecipeIng(
+          findIngredient(i['name']),
+          i['name'],
+          (i['qty'] as num).toDouble(),
+          i['unit'],
+          optional: i['optional'] == true,
+        ),
+    ];
+    if (ings.isEmpty || (steps['en'] ?? const []).isEmpty || (titles['en'] ?? '').isEmpty) {
+      throw const AiException(AiError.failed, 'empty recipe');
+    }
+    final notUsed = ((j['notUsed'] ?? const []) as List).cast<String>();
+    final meals = {for (final m in j['meals'] as List) ?Meal.values.asNameMap()[m]};
+    double d(String k) => (j[k] as num).toDouble();
+    return Recipe(
+      id: id ?? 'ai_${newId()}',
+      titles: titles,
+      cuisine: j['cuisine'],
+      note: [
+        ?(why[lang] ?? why['en']),
+        if (id == null && notUsed.isNotEmpty) '✕ ${notUsed.join(', ')}',
+      ].join('\n'),
+      meals: meals.isEmpty ? {Meal.lunch, Meal.dinner} : meals,
+      level: (j['level'] as num).toInt().clamp(1, 3),
+      prep: (j['prep'] as num).toInt(),
+      cook: (j['cook'] as num).toInt(),
+      serves: (j['serves'] as num).toInt().clamp(1, 50),
+      form: DishForm.values.asNameMap()[j['looks']] ?? DishForm.bowl,
+      color: 0xFF000000 | (int.tryParse('${j['color']}', radix: 16) ?? 0xC97A2B),
+      ings: ings,
+      stepsIn: steps,
+      fromAi: id == null,
+      photo: photo,
+      notesIn: why,
+      looks: j['photo'] is String ? j['photo'] : '',
+      stamp: j['stamp'] is String ? j['stamp'] : '',
+      aiNutrition: Nutrition(d('kcal'), d('protein'), d('carbs'), d('fat')),
+      aiCost: d('cost'),
+    );
+  }
+
+  static Map<String, dynamic> toServer(Recipe r) => {
+    'titles': r.titles,
+    'cuisine': r.cuisine,
+    'why': r.notesIn.isEmpty ? {'en': r.note.split('\n✕').first} : r.notesIn,
+    'photo': r.looks,
+    'meals': [for (final m in r.meals) m.name],
+    'level': r.level,
+    'prep': r.prep,
+    'cook': r.cook,
+    'looks': r.form.name,
+    'color': (r.color & 0xFFFFFF).toRadixString(16).padLeft(6, '0'),
+    'serves': r.serves,
+    'ingredients': [
+      for (final i in r.ings) {'name': i.ing?.en ?? i.name, 'qty': i.qty, 'unit': i.unit, 'optional': i.optional},
+    ],
+    'steps': {
+      for (final l in {'en', ...r.stepsIn.keys})
+        l: [for (final s in r.steps(l)) {'text': s.full, 'minutes': s.minutes ?? 0}],
+    },
+    if (r.aiNutrition case final n?) ...{'kcal': n.kcal, 'protein': n.protein, 'carbs': n.carbs, 'fat': n.fat},
+    'cost': ?r.aiCost,
+  };
+
+  /// Whether the free AI can make a photo of [r].
+  bool canPicture(Recipe r) => server.isNotEmpty && r.stamp.isNotEmpty && r.looks.isNotEmpty;
+
+  /// A photo of a dish the server wrote.
+  Future<Uint8List> picture(Profile profile, Recipe r) async {
+    final j = await _server('photo', profile, {'title': r.en, 'looks': r.looks, 'stamp': r.stamp});
+    try {
+      return base64Decode(j['image']);
+    } catch (_) {
+      throw const AiException(AiError.failed, 'no picture');
+    }
   }
 
   // ── Photos ──────────────────────────────────────────────────────────────
@@ -412,6 +622,14 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
     required Uint8List bytes,
     required bool bill,
   }) async {
+    if (_free) {
+      return _scanned(
+        await _server('scan', profile, {
+          'bill': bill,
+          'image': 'data:${mediaType(bytes)};base64,${base64Encode(bytes)}',
+        }),
+      );
+    }
     final j = await _ask(
       model: profile.model,
       system:
@@ -440,15 +658,17 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
         },
       ],
     );
-    return [
-      for (final i in j['items'] as List)
-        if ((i['quantity'] as num) > 0 && '${i['name']}'.trim().isNotEmpty)
-          ScannedItem(
-            Parsed(findIngredient(i['name']), i['name'], (i['quantity'] as num).toDouble(), i['unit']),
-            i['sure'] == true,
-          ),
-    ];
+    return _scanned(j);
   }
+
+  static List<ScannedItem> _scanned(Map<String, dynamic> j) => [
+    for (final i in j['items'] as List)
+      if ((i['quantity'] as num) > 0 && '${i['name']}'.trim().isNotEmpty)
+        ScannedItem(
+          Parsed(findIngredient(i['name']), i['name'], (i['quantity'] as num).toDouble(), i['unit']),
+          i['sure'] == true,
+        ),
+  ];
 
   // ── Chat ────────────────────────────────────────────────────────────────
 
@@ -474,6 +694,14 @@ Quantities are for ${p.people} servings. Nutrition and cost are per serving, wit
   }) async {
     var recent = history.length > 16 ? history.sublist(history.length - 16) : history;
     recent = recent.skipWhile((m) => !m.mine).toList();
+    if (_free) {
+      final j = await _server('chat', profile, {
+        'have': have,
+        'useFirst': useFirst,
+        'messages': [for (final m in recent) {'mine': m.mine, 'text': m.text}],
+      });
+      return ChatMsg(false, j['reply'], shopping: (j['shopping'] as List).cast<String>(), dish: j['dish']);
+    }
     final j = await _ask(
       model: profile.model,
       system:

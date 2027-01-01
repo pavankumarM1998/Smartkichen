@@ -21,6 +21,11 @@ PantryItem have(String id, double qty, String unit, [int? days]) => PantryItem(
 Recipe rec(String id) => builtInRecipes.firstWhere((r) => r.id == id);
 
 void main() {
+  test('ids are never the same', () {
+    final ids = [for (var i = 0; i < 50000; i++) newId()];
+    expect(ids.toSet(), hasLength(ids.length));
+  });
+
   group('built-in data', () {
     test('substitutes point at real ingredients', () {
       for (final e in substitutes.entries) {

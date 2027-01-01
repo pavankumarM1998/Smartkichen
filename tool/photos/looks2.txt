@@ -19,12 +19,12 @@ vatha_kuzhambu: vatha kuzhambu, thick very dark reddish brown tamarind gravy wit
 murungakkai_sambar: sambar, smooth orange brown dal stew with many short cut pieces of thin green moringa pods, small whole onions and curry leaves, @s
 milagu_rasam: pepper rasam, thin clear dark brown soup with crushed black pepper, curry leaves and garlic, @s
 paruppu_usili: beans paruppu usili, chopped green beans mixed with golden crumbled steamed lentils, mustard seeds, @s
-avial: avial, long pieces of carrot, green moringa pods, beans, plantain and yam coated in thick pale coconut and yogurt paste, curry leaves, @lf
+avial: avial, fully cooked soft sticks of carrot, green beans, pumpkin and raw banana, all mixed and coated in a thick pale yellow ground coconut and yogurt sauce, curry leaves on top, @c
 sorakkai_kootu: bottle gourd kootu, pale green gourd cubes in thick smooth yellow coconut gravy, mustard seeds, @s
 thengai_sadam: coconut rice, white rice with grated coconut, cashews, mustard seeds, curry leaves and green chilli, @lf
 keerai_masiyal: keerai masiyal, smooth thick mashed dark green spinach with garlic and dried red chilli tempering, @c
 chettinad_chicken: Chettinad chicken curry, chicken pieces in dark brown roasted spice and coconut gravy, curry leaves, star anise, @k
-meen_kuzhambu: Tamil fish curry, fish slices in fiery red orange tamarind gravy with small onions and curry leaves, @c
+meen_kuzhambu: Tamil fish curry, round fish steaks with silver skin and white flesh in a dark red orange tamarind gravy, small whole onions and curry leaves, @c
 masala_vadai: masala vadai, flat round rough golden brown lentil fritters with bits of onion and curry leaf, small bowl of chutney, @lf
 adai: adai, thick round golden orange lentil pancake with brown crisp spots, a cube of jaggery and a little butter on top, @sp
 kuzhi_paniyaram: kuzhi paniyaram, small round golden brown batter dumplings, crisp outside, red tomato chutney, @sp
@@ -66,7 +66,7 @@ puliyodarai: tamarind rice, separate grains of cooked rice coloured dark brown, 
 bisi_bele_bath: bisi bele bath, thick moist orange brown mashed spiced rice with peas, carrot, cashews and ghee, crunchy boondi on top, @s
 ragi_mudde: ragi mudde, one smooth large round dark brown finger millet ball, small bowl of green leafy curry, @sp
 soppina_saaru: soppina saaru, thin smooth yellow brown broth full of chopped dark green leaves, garlic and dried red chilli, @c
-vangi_bath: vangi bath, brownish spiced rice with long pieces of green brinjal, peanuts, cashews and curry leaves, @lf
+vangi_bath: vangi bath, brown spiced rice mixed with soft cooked pieces of purple eggplant, cashews, peanuts and curry leaves, @lf
 menthya_bath: methi rice, rice with chopped green fenugreek leaves, peas, whole spices and browned onions, light green, @k2
 neer_dosa: neer dosa, very thin soft lacy pure white rice crepes folded into triangles, coconut and jaggery beside, @lf
 akki_rotti: akki rotti, round thick white rice flour flatbread with brown spots, with bits of onion, dill, carrot and green chilli, @lf
@@ -85,7 +85,7 @@ khara_bath: khara bath, a soft moist mound of yellow orange semolina upma with g
 menthya_tambuli: menthya tambuli, thin pale creamy yogurt curry with fenugreek leaves, mustard and dried red chilli, @s
 kashi_halwa: kashi halwa, translucent glossy golden orange ash gourd pudding with cashews and saffron, @b
 hayagreeva: hayagreeva, soft smooth thick golden brown sweet mash shining with ghee, coconut slivers, cashews and raisins on top, @lf
-girmit: girmit, bhel of light crisp white puffed rice grains tossed with chopped onion, tomato, green chilli and coriander, @w
+girmit: girmit, crisp light airy puffed rice cereal tossed yellow with turmeric and masala, chopped onion, tomato and coriander, heaped like a snack, @pl
 bassaru: bassaru, thin smooth brown spiced curry, @s, with a small mound of cooked chopped green leaves beside
 hurali_saaru: hurali saaru, thick dark brown horse gram soup curry with garlic and coriander, @c
 pineapple_menaskai: pineapple menaskai, yellow pineapple cubes in thick brown sesame and coconut gravy with mustard seeds, @s
@@ -108,10 +108,10 @@ chakkuli: chakkuli, round spiral crunchy golden brown rice flour snacks with spi
 nippattu: nippattu, flat round reddish brown crisp crackers with peanuts and sesame seeds, stacked, @pl
 kodubale: kodubale, thick reddish orange crunchy ring shaped snacks, @w
 karigadubu: karigadubu, half moon shaped golden fried pastries with crimped edge, one open showing coconut jaggery filling, @t
-menasinakai_bajji: mirchi bajji, whole long green chillies coated in smooth thick puffed golden brown deep fried batter like tempura, green stems sticking out, chopped onion and lemon, @pl
+menasinakai_bajji: mirchi pakora, four long thick banana peppers completely covered in a smooth puffy golden yellow fried batter shell, short green stem at one end, chopped onion and lemon wedge, @pl
 dharwad_peda: Dharwad peda, small rough round brown caramelised milk sweets rolled in white sugar, irregular handmade balls, @pl
 set_dosa: set dosa, stack of three small thick soft spongy pancakes with tiny holes, vegetable curry and coconut chutney, @lf
-mysore_masala_dosa: Mysore masala dosa, a large thin crisp golden brown dosa crepe rolled into a long cylinder with yellow potato filling at the open end, cube of butter on top, small steel bowls of coconut chutney and sambar, @sp
+mysore_masala_dosa: Mysore masala dosa, very thin crisp golden brown rice crepe folded into a long roll with shiny buttery surface, red chutney and yellow mashed potato inside, coconut chutney and sambar beside, @sp
 mangalore_buns: Mangalore buns, round puffed fluffy deep golden brown fried breads, one torn open showing soft airy inside, @pl
 kayi_holige: kayi holige, two very thin round soft golden flatbreads with light brown spots, folded in half, shining with ghee, @lf
 ragi_ambli: ragi ambli, thin light brown finger millet and buttermilk drink with chopped onion and curry leaves, @s2

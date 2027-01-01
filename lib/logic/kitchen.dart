@@ -16,42 +16,71 @@ bool allergic(Ing? ing, Profile p) =>
     ing != null &&
     (ing.tags.any(p.allergies.contains) || p.family.any((f) => ing.tags.any(f.allergies.contains)));
 
-/// Words that give an allergen away in an ingredient the catalogue doesn't know.
-const _allergenWords = {
-  'dairy': ['milk', 'curd', 'yog', 'cheese', 'paneer', 'cream', 'butter', 'ghee', 'khoya', 'mawa', 'whey'],
-  'gluten': [
-    'wheat',
-    'flour',
-    'bread',
-    'noodle',
-    'pasta',
-    'barley',
-    'bun',
-    'pav',
-    'tortilla',
-    'seitan',
-    'couscous',
-  ],
-  'nuts': ['nut', 'almond', 'cashew', 'pista', 'pecan', 'praline'],
-  'peanut': ['peanut', 'groundnut'],
-  'egg': ['egg', 'mayo', 'meringue'],
-  'soy': ['soy', 'tofu', 'miso', 'tempeh', 'edamame', 'tamari'],
-  'fish': ['fish', 'salmon', 'tuna', 'sardine', 'anchov', 'worcester'],
-  'shellfish': ['shrimp', 'prawn', 'crab', 'lobster', 'clam', 'mussel', 'oyster', 'squid'],
-  'sesame': ['sesame', 'tahini', 'til '],
-  'mustard': ['mustard'],
+/// Words that give away what is in a food, for names that are not exactly in
+/// the catalogue: an AI writes "cashew paste" and "egg noodles". The second
+/// pattern is taken out of the name first: coconut is no nut.
+final _words = <String, (RegExp, RegExp?)>{
+  'dairy': (
+    RegExp('milk|curd|dahi|yog|cheese|paneer|chenna|cream|malai|butter|ghee|khoya|khoa|mawa|mava|whey|rabri|rabdi|lassi|casein|mozzarella|parmesan|cheddar|ricotta|feta|mascarpone'),
+    RegExp('(coconut|almond|cashew|oat|rice|soya?|(pea)?nut|vegan|plant) (milk|cream|butter|curd|yogh?urt|cheese|paneer)|bean curd|butter ?(beans?|fruit|nut)|cocoa butter|cream of tartar|creamy'),
+  ),
+  'gluten': (
+    RegExp(r'wheat|flour|bread|noodle|pasta|barley|\bbuns?\b|\bpav\b|tortilla|seitan|couscous|maida|\batta|sooji|suji|rava|semolina|vermicelli|semiya|seviyan|sevai|dalia|macaroni|spaghetti|biscuit|rusk|cracker|\broti|chapati|paratha|\bnaan|pastry|\bfilo|\bmalt|\brye\b|soya? sauce'),
+    RegExp('(rice|jowar|sorghum|ragi|bajra|millet|corn|maize|besan|gram|chickpea|chana|amaranth|rajgira|chestnut|singhara|coconut|almond|tapioca|sago|potato|arrowroot|moong|urad|dal|lentil|soya?|banana|jackfruit|quinoa|sama|varai|kuttu|buckwheat) ?(flour|noodles?|rava|sooji|suji|vermicelli|atta|bread|pasta|sevai|roti|semolina)|buckwheat|gluten.?free [a-z]+'),
+  ),
+  'nuts': (
+    RegExp(r'nuts?\b|almond|cashew|pista|pecan|praline|badam|kaju|akhrot|walnut|hazelnut|chironji|charoli|macadamia|marzipan|dry ?fruit|dried fruit|nutella'),
+    RegExp('coconuts?|butternut|water chestnuts?|peanuts?|groundnuts?|dou?gh?nuts?'),
+  ),
+  'peanut': (RegExp('peanut|groundnut|moongphali|mungfali|singdana|shengdana'), null),
+  'egg': (RegExp(r'\beggs?\b|mayo|meringue|\banda\b'), RegExp('egg.?free|egg replacer')),
+  'soy': (RegExp(r'\bsoy|tofu|\bmiso|tempeh|edamame|tamari|meal maker|nutrela'), null),
+  'fish': (
+    RegExp(r'fish|salmon|tuna|sardine|anchov|worcester|hilsa|ilish|pomfret|\brohu|\bkatla|\bcatla|mackerel|surmai|bombil|bombay duck|\bbasa\b|tilapia|trout|\bcod\b|\bseer\b|bhetki|barramundi|\beel\b|\bhaddock|\broe\b'),
+    null,
+  ),
+  'shellfish': (
+    RegExp(r'shrimp|prawn|\bcrabs?\b|lobster|\bclams?\b|mussel|oyster|squid|calamari|scallop|cuttlefish|crayfish|octopus|shellfish'),
+    RegExp('crab ?apple|oyster mushroom'),
+  ),
+  'sesame': (RegExp(r'sesame|tahini|gingelly|\btil\b|\bellu\b|nuvvulu'), null),
+  'mustard': (RegExp(r'mustard|\brai\b|kasundi|\bsarson\b'), null),
+  'meat': (
+    RegExp(r'chicken|mutton|\blamb|\bgoat|beef|pork|bacon|\bham\b|\blard\b|\bduck|quail|turkey|rabbit|venison|sausage|salami|pepperoni|keema|\bmince\b|\bliver|\bbones?\b|gelatin|\bveal|\bmeats?\b|snail|tripe|trotter|poultry'),
+    RegExp('(soya?|veg|veggie|vegetable|mushroom|paneer|plant) (keema|mince|sausages?|meat|chicken)|coconut meat|goat.?s? (milk|cheese)|meat masala|chicken masala powder'),
+  ),
+  'honey': (RegExp(r'\bhoney\b'), null),
+  'root': (
+    RegExp(r'onion|garlic|shallot|\bleeks?\b|chives?\b|scallion|potato|carrot|radish|\bmooli|\bbeets?\b|beetroot|ginger|turnip|\byams?\b|\bsuran|colocasia|\barbi|\btaro|cassava|\bkappa\b|\broots?\b|galangal|fresh turmeric|mushroom'),
+    RegExp('dry ginger|dried ginger|arrowroot'),
+  ),
+  'pork': (RegExp(r'pork|bacon|\bham\b|\blard\b|pepperoni'), null),
+  'beef': (RegExp(r'beef|\bveal'), null),
+  'onion': (RegExp('onion|shallot|scallion'), null),
+  'garlic': (RegExp('garlic'), null),
 };
 
-/// Errs on the side of warning: "coconut" sounds like a nut and is flagged
-/// only when the catalogue doesn't know better.
-bool allergicIng(RecipeIng i, Profile p) {
-  if (i.ing != null) return allergic(i.ing, p);
-  final n = i.name.toLowerCase();
-  return p.everyAllergy.any((a) => _allergenWords[a]!.any(n.contains));
+final _given = <String, Set<String>>{};
+
+/// What is in a food: the tags of the catalogue, and for a name that somebody
+/// or an AI made up also what its words say. Errs on the side of warning.
+Set<String> tagsOf(RecipeIng i) {
+  final ing = i.ing;
+  // Only its own name is trusted: "groundnut oil" is found as oil.
+  if (ing != null && (i.name.isEmpty || i.name.toLowerCase() == ing.en.toLowerCase())) return ing.tags;
+  return _given.putIfAbsent('${i.ingId}|${i.name}', () {
+    final n = i.name.toLowerCase();
+    return {
+      ...?ing?.tags,
+      for (final e in _words.entries)
+        if (e.value.$1.hasMatch(e.value.$2 == null ? n : n.replaceAll(e.value.$2!, ' '))) e.key,
+    };
+  });
 }
 
-bool _dietForbids(Ing ing, Diet d) {
-  final t = ing.tags;
+bool allergicIng(RecipeIng i, Profile p) => tagsOf(i).any(p.everyAllergy.contains);
+
+bool _dietForbids(Set<String> t, Diet d) {
   final flesh = t.contains('meat') || t.contains('fish') || t.contains('shellfish');
   return switch (d) {
     Diet.everything => false,
@@ -64,13 +93,18 @@ bool _dietForbids(Ing ing, Diet d) {
 
 /// Food that someone at the table doesn't eat. One pot has to suit everybody,
 /// so a single "no" is enough.
-bool dietBlocks(Ing? ing, Profile p) {
-  if (ing == null) return false;
-  if (p.fasting && !ing.tags.contains('fast')) return true;
-  if (_dietForbids(ing, p.diet) || p.avoid.contains(ing.id)) return true;
+bool dietBlocks(Ing? ing, Profile p) => ing != null && _blocks(ing.id, ing.tags, p);
+
+/// The same for an ingredient of a recipe, whatever it is called there.
+bool dietForbids(RecipeIng i, Profile p) => _blocks(i.ingId, tagsOf(i), p);
+
+bool _blocks(String? id, Set<String> tags, Profile p) {
+  if (p.fasting && id != null && !tags.contains('fast')) return true;
+  bool never(Set<String> avoid) => avoid.contains(id) || tags.any(avoid.contains);
+  if (_dietForbids(tags, p.diet) || never(p.avoid)) return true;
   for (final f in p.family) {
     final d = f.diet;
-    if (f.avoid.contains(ing.id) || (d != null && _dietForbids(ing, d))) return true;
+    if (never(f.avoid) || (d != null && _dietForbids(tags, d))) return true;
   }
   return false;
 }
@@ -78,7 +112,7 @@ bool dietBlocks(Ing? ing, Profile p) {
 bool suitable(Recipe r, Profile p) {
   for (final i in r.ings) {
     if (allergicIng(i, p)) return false;
-    if (!i.optional && dietBlocks(i.ing, p)) return false;
+    if (!i.optional && dietForbids(i, p)) return false;
   }
   return true;
 }
@@ -86,12 +120,12 @@ bool suitable(Recipe r, Profile p) {
 /// Optional ingredients that don't fit the diet: shown as "leave out".
 List<RecipeIng> leaveOut(Recipe r, Profile p) => [
   for (final i in r.ings)
-    if (i.optional && dietBlocks(i.ing, p)) i,
+    if (i.optional && dietForbids(i, p)) i,
 ];
 
 List<RecipeIng> usableIngs(Recipe r, Profile p) => [
   for (final i in r.ings)
-    if (!(i.optional && dietBlocks(i.ing, p))) i,
+    if (!(i.optional && dietForbids(i, p))) i,
 ];
 
 /// Words in a step that stand for several ingredients at once.
@@ -185,8 +219,21 @@ List<List<(RecipeIng, bool)>> stepIngs(Recipe r, List<RecipeIng> ings) {
 /// Hard conflicts in a recipe that came from the AI.
 List<RecipeIng> conflicts(Recipe r, Profile p) => [
   for (final i in r.ings)
-    if (allergicIng(i, p) || (!i.optional && dietBlocks(i.ing, p))) i,
+    if (allergicIng(i, p) || (!i.optional && dietForbids(i, p))) i,
+  if (r.fromAi) ..._onlyInSteps(r, p),
 ];
+
+/// Allergens that a step uses though the list of ingredients forgot them.
+/// Not milk and wheat: "the milk" in a step can be coconut milk.
+Iterable<RecipeIng> _onlyInSteps(Recipe r, Profile p) sync* {
+  final steps = r.steps('en').map((s) => s.full).join(' ').toLowerCase();
+  for (final a in const ['nuts', 'peanut', 'egg', 'soy', 'fish', 'shellfish', 'sesame', 'mustard']) {
+    if (!p.everyAllergy.contains(a) || r.ings.any((i) => tagsOf(i).contains(a))) continue;
+    final (words, innocent) = _words[a]!;
+    final m = words.firstMatch(innocent == null ? steps : steps.replaceAll(innocent, ' '));
+    if (m != null) yield RecipeIng(null, m[0]!, 0, 'g');
+  }
+}
 
 /// How hot a dish is as written: 0 mild, 1 medium, 2 hot.
 int heat(Recipe r) {

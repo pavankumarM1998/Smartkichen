@@ -9,7 +9,6 @@ import '../services/home_screen.dart';
 import '../state.dart';
 import 'ai_setup.dart';
 import 'common.dart';
-import 'credits_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -142,16 +141,6 @@ class SettingsScreen extends StatelessWidget {
               ),
             ],
           ),
-          const SizedBox(height: 16),
-          Panel(
-            padding: EdgeInsets.zero,
-            child: ListTile(
-              leading: Icon(Icons.photo_library_outlined, color: c.leaf),
-              title: Text(context.tr('Photo credits', 'ఫోటోల వివరాలు'), style: t.titleSmall),
-              trailing: Icon(Icons.chevron_right, color: c.soft),
-              onTap: () => go(context, const CreditsScreen()),
-            ),
-          ),
         ],
       ),
     );
@@ -215,6 +204,28 @@ class SettingsScreen extends StatelessWidget {
         ],
       );
     }
+    if (!app.ai.ownKey) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            context.tr(
+              'On, and free for everyone, so each phone can use it a certain amount a day. Your question or photo, your food rules and what is in your kitchen go to our server without your name.',
+              'ఆన్‌లో ఉంది, అందరికీ ఉచితం. అందుకే ప్రతి ఫోన్‌కు రోజుకు కొంత వాడుక ఉంటుంది. మీ ప్రశ్న లేదా ఫోటో, మీ ఆహార నియమాలు, మీ వంటింట్లో ఉన్నవి మీ పేరు లేకుండా మా సర్వర్‌కు వెళ్తాయి.',
+            ),
+            style: t.bodyMedium,
+          ),
+          const SizedBox(height: 8),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: TextButton(
+              onPressed: () => sheet(context, (_) => const AiSetupSheet()),
+              child: Text(context.tr('Use my own Claude key instead', 'నా సొంత Claude కీ వాడతాను')),
+            ),
+          ),
+        ],
+      );
+    }
     return Panel(
       padding: EdgeInsets.zero,
       child: Column(
@@ -237,14 +248,12 @@ class SettingsScreen extends StatelessWidget {
               ],
             ),
           ),
-          if (!AiService.usesOwnServer) ...[
-            const Divider(),
-            ListTile(
-              title: Text(context.tr('Remove key from this device', 'ఈ పరికరం నుండి కీ తీసేయి')),
-              trailing: const Icon(Icons.logout),
-              onTap: () => context.appRead.setKey(null),
-            ),
-          ],
+          const Divider(),
+          ListTile(
+            title: Text(context.tr('Remove key from this device', 'ఈ పరికరం నుండి కీ తీసేయి')),
+            trailing: const Icon(Icons.logout),
+            onTap: () => context.appRead.setKey(null),
+          ),
         ],
       ),
     );

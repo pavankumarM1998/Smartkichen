@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../core/theme.dart';
-import '../data/dish_photos.dart';
 import '../logic/kitchen.dart';
 import '../models.dart';
 import '../state.dart';
@@ -63,7 +62,7 @@ class _GenieWheelState extends State<GenieWheel> with SingleTickerProviderStateM
     bool fits(Match m) =>
         !sideDishes.contains(m.recipe.id) &&
         !needsLeftovers(m.recipe) &&
-        dishPhotos.containsKey(m.recipe.id) &&
+        DishArt.hasPhoto(m.recipe) &&
         !keepOut.contains(m.recipe.id);
     var pool = [
       for (final m in app.ranked)

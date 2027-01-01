@@ -16,6 +16,7 @@ import 'services/account.dart';
 import 'services/ai_service.dart';
 import 'services/device.dart';
 import 'services/home_screen.dart';
+import 'services/new_dishes.dart';
 import 'services/photos.dart';
 
 /// All app data. It lives on the device. Only when someone signs in is a backup
@@ -27,14 +28,24 @@ class AppState extends ChangeNotifier {
   final Ears ears;
   final Reminders reminders;
   final AccountService cloud;
+  final NewDishes newDishes;
   final FlutterSecureStorage _secure;
 
-  AppState(this.prefs, {AiService? ai, Voice? voice, Ears? ears, Reminders? reminders, AccountService? cloud})
+  AppState(
+    this.prefs, {
+    AiService? ai,
+    Voice? voice,
+    Ears? ears,
+    Reminders? reminders,
+    AccountService? cloud,
+    NewDishes? newDishes,
+  })
     : ai = ai ?? AiService(),
       voice = voice ?? Voice(),
       ears = ears ?? Ears(),
       reminders = reminders ?? Reminders(),
       cloud = cloud ?? AccountService(),
+      newDishes = newDishes ?? NewDishes(),
       _secure = const FlutterSecureStorage() {
     _load();
   }
@@ -65,7 +76,7 @@ class AppState extends ChangeNotifier {
   Profile get today => profile.on(DateTime.now());
 
   String tr(String en, String te, [List<Object?> args = const []]) => trIn(lang, en, te, args);
-  List<Recipe> get recipes => [...myRecipes, ...builtInRecipes];
+  List<Recipe> get recipes => [...myRecipes, ...newDishes.recipes(lang), ...builtInRecipes];
   Recipe? recipe(String id) => recipes.where((r) => r.id == id).firstOrNull;
 
   // ── Storage ─────────────────────────────────────────────────────────────
@@ -178,6 +189,32 @@ class AppState extends ChangeNotifier {
     _tell?.cancel();
     _later?.cancel();
     super.dispose();
+  }
+
+  /// Dishes that came after this version: what the phone has, then what is new.
+  Future<void> loadNewDishes() async {
+    if (ai.server.isNotEmpty) {
+      ai.phone = prefs.getString('phone') ?? '';
+      if (ai.phone.isEmpty) prefs.setString('phone', ai.phone = newId());
+    }
+    await newDishes.load();
+    if (newDishes.recipes(lang).isNotEmpty) notifyListeners();
+    final last = DateTime.tryParse(prefs.getString('looked') ?? '');
+    if (last != null && DateTime.now().difference(last).inHours.abs() < 6) return;
+    final found = await newDishes.look();
+    if (found == null) return;
+    if (found) notifyListeners();
+    prefs.setString('looked', DateTime.now().toIso8601String());
+  }
+
+  /// Ids of Genie's dishes this person has offered to everyone.
+  Set<String> get offered => {...?prefs.getStringList('offered')};
+
+  Future<void> offer(Recipe r) async {
+    await newDishes.offer(r, ai.phone);
+    prefs.setStringList('offered', {...offered, r.id}.toList());
+    keepRecipe(r);
+    notifyListeners();
   }
 
   Future<void> loadKey() async {
@@ -503,6 +540,15 @@ class AppState extends ChangeNotifier {
     return name;
   }
 
+  /// The recipe with its new photo.
+  Future<Recipe> givePhoto(Recipe r, Uint8List bytes) async {
+    // It can have been deleted while the photo was being made.
+    if (recipe(r.id) == null) return r;
+    final made = r.withPhoto(await addPhoto(bytes));
+    saveOwn(made);
+    return made;
+  }
+
   Future<void> loadPhotos() async {
     for (final p in [profile.photo, for (final r in myRecipes) r.photo]) {
       if (p == null || photoCache.containsKey(p)) continue;
@@ -792,6 +838,22 @@ class AppState extends ChangeNotifier {
   void addChat(ChatMsg m) {
     chat = [...chat, m];
     if (chat.length > 100) chat = chat.sublist(chat.length - 100);
+    _save({'chat'});
+  }
+
+  /// Remembers which recipe an idea became, so that it opens again without the AI.
+  void ideaMade(Idea idea, Recipe r) {
+    chat = [
+      for (final m in chat)
+        m.ideas.contains(idea)
+            ? ChatMsg(
+                m.mine,
+                m.text,
+                free: m.free,
+                ideas: [for (final i in m.ideas) i == idea ? Idea(i.title, i.local, i.about, r.id) : i],
+              )
+            : m,
+    ];
     _save({'chat'});
   }
 

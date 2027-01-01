@@ -1,16 +1,55 @@
+import 'dart:async';
 import 'dart:math';
+import 'dart:ui' show ImmutableBuffer;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
-import '../data/dish_photos.dart';
+import '../data/recipes.dart';
 import '../models.dart';
+import '../services/new_dishes.dart';
 import '../services/photos.dart';
 
 Color _shade(Color c, double by) =>
     by >= 0 ? Color.lerp(c, Colors.white, by)! : Color.lerp(c, Colors.black, -by)!;
 
+/// Every dish of the book has its photo in assets/dishes; the tests see to it.
+final _book = {for (final r in builtInRecipes) r.id};
+
 // ── Dishes ────────────────────────────────────────────────────────────────
+
+/// The photo of a dish from the shared book. The first time it comes from the
+/// server; after that it is on the phone.
+class NewDishPhoto extends ImageProvider<NewDishPhoto> {
+  final String name;
+  const NewDishPhoto(this.name);
+
+  @override
+  Future<NewDishPhoto> obtainKey(ImageConfiguration c) => SynchronousFuture(this);
+
+  @override
+  ImageStreamCompleter loadImage(NewDishPhoto key, ImageDecoderCallback decode) =>
+      OneFrameImageStreamCompleter(_load(decode));
+
+  Future<ImageInfo> _load(ImageDecoderCallback decode) async {
+    try {
+      final bytes = await NewDishes.photo(name);
+      if (bytes == null) throw StateError('no photo yet: $name');
+      final codec = await decode(await ImmutableBuffer.fromUint8List(bytes));
+      return ImageInfo(image: (await codec.getNextFrame()).image);
+    } catch (_) {
+      // Forget this try, so that the photo can still come later.
+      scheduleMicrotask(() => PaintingBinding.instance.imageCache.evict(this));
+      rethrow;
+    }
+  }
+
+  @override
+  bool operator ==(Object other) => other is NewDishPhoto && other.name == name;
+  @override
+  int get hashCode => name.hashCode;
+}
 
 /// The finished dish: a photo that is stored in the app, the user's own photo,
 /// or a drawing for dishes that have neither, such as new ones from the Genie.
@@ -25,14 +64,17 @@ class DishArt extends StatelessWidget {
   final String? label;
   const DishArt(this.recipe, {super.key, this.size = 110, this.label});
 
-  static bool hasPhoto(Recipe r) => photoCache[r.photo] != null || dishPhotos.containsKey(r.id);
+  static bool hasPhoto(Recipe r) =>
+      r.online && r.photo != null || photoCache[r.photo] != null || _book.contains(r.id);
 
   @override
   Widget build(BuildContext context) {
     final own = photoCache[recipe.photo];
     final ImageProvider? photo = own != null
         ? MemoryImage(own)
-        : dishPhotos.containsKey(recipe.id)
+        : recipe.online && recipe.photo != null
+        ? NewDishPhoto(recipe.photo!)
+        : _book.contains(recipe.id)
         ? AssetImage('assets/dishes/${recipe.id}.webp')
         : null;
     final drawing = CustomPaint(painter: _DishPainter(recipe, context.c), child: const SizedBox.expand());

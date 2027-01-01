@@ -170,6 +170,14 @@ class ProfileTab extends StatelessWidget {
                 applicationName: 'CookGenie',
                 applicationVersion: appVersion,
                 applicationIcon: const GeniePic(width: 64),
+                children: [
+                  Text(
+                    context.tr(
+                      'The dish pictures are made with AI to show how each dish looks. Yours may look a little different.',
+                      'ప్రతి వంట ఎలా ఉంటుందో చూపే చిత్రాలు AI తో చేసినవి. మీ వంట కొంచెం వేరుగా ఉండవచ్చు.',
+                    ),
+                  ),
+                ],
               ),
             ),
           ]),

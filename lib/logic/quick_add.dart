@@ -27,6 +27,9 @@ String withoutDots(String s) => s.replaceAllMapped(
   }[m[0]] ?? '',
 );
 
+/// Small letters, no signs, single spaces: for comparing what people type.
+String plainText(String s) => _norm(s);
+
 String _norm(String s) => withoutDots(s)
     .toLowerCase()
     .replaceAll(RegExp(r'\(.*?\)'), ' ')
@@ -59,6 +62,16 @@ String? findIngredient(String text) {
 const _different = [
   'oat milk',
   'rice milk',
+  'almond milk',
+  'cashew milk',
+  'almond butter',
+  'cashew butter',
+  'cashew cream',
+  'coconut cream',
+  'cocoa butter',
+  'egg noodle',
+  'rice vermicelli',
+  'cream of tartar',
   'butter bean',
   'butter fruit',
   'water chestnut',

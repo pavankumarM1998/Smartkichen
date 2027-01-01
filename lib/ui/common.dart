@@ -526,6 +526,14 @@ String aiErrorText(BuildContext c, Object e) {
     AiError.busy => c.tr('The AI is busy. Try again in a minute.', 'AI బిజీగా ఉంది. ఒక నిమిషం తర్వాత ప్రయత్నించండి.'),
     AiError.offline => c.tr('No internet connection.', 'ఇంటర్నెట్ లేదు.'),
     AiError.refused => c.tr('The AI could not answer that. Try different words.', 'దీనికి AI సమాధానం ఇవ్వలేదు. వేరేలా అడగండి.'),
+    AiError.limit => c.tr(
+      'The free AI has done all it can for today. It starts again tomorrow morning.',
+      'ఈరోజు ఉచిత AI పని అయిపోయింది. రేపు ఉదయం మళ్ళీ మొదలవుతుంది.',
+    ),
+    AiError.yours => c.tr(
+      'You have used today\'s share of the free AI. Try again tomorrow.',
+      'ఈరోజు మీ వంతు ఉచిత AI అయిపోయింది. రేపు మళ్ళీ ప్రయత్నించండి.',
+    ),
     AiError.failed => c.tr('Something went wrong with the AI. Try again.', 'AI లో సమస్య వచ్చింది. మళ్ళీ ప్రయత్నించండి.'),
   };
 }

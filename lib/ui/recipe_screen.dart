@@ -25,7 +25,7 @@ class RecipeScreen extends StatefulWidget {
 
 class _RecipeScreenState extends State<RecipeScreen> {
   int? _servings;
-  Recipe get r => widget.recipe;
+  late Recipe r = widget.recipe;
 
   String _shareText(AppState app, int servings) {
     final k = servings / r.serves;
@@ -91,6 +91,42 @@ class _RecipeScreenState extends State<RecipeScreen> {
       () => app.ai.convertRecipe(profile: app.profile, recipe: r, style: style),
     );
     if (made != null && mounted) go(context, RecipeScreen(made));
+  }
+
+  Future<void> _picture() async {
+    final app = context.appRead;
+    final made = await withGenie(
+      context,
+      trIn(app.lang, 'Making a photo…', 'ఫోటో తయారవుతోంది…'),
+      () async => app.givePhoto(r, await app.ai.picture(app.profile, r)),
+    );
+    if (made != null && mounted) setState(() => r = made);
+  }
+
+  Future<void> _offer() async {
+    final app = context.appRead;
+    final yes = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text(c.tr('Share this dish with everyone?', 'ఈ వంటను అందరితో పంచుకోవాలా?')),
+        content: Text(
+          c.tr(
+            'We send the recipe, without your name or your kitchen. Once it has been checked, everyone who uses CookGenie can cook it.',
+            'వంట మాత్రమే పంపుతాం, మీ పేరు, మీ వంటింటి వివరాలు పంపము. సరిచూసిన తర్వాత CookGenie వాడే అందరూ దీన్ని వండవచ్చు.',
+          ),
+        ),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c), child: Text(c.tr('Not now', 'ఇప్పుడు వద్దు'))),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: Text(c.tr('Share', 'పంచుకో'))),
+        ],
+      ),
+    );
+    if (yes != true) return;
+    try {
+      await app.offer(r);
+    } catch (e) {
+      if (mounted) toast(context, aiErrorText(context, e));
+    }
   }
 
   Future<void> _planIt() async {
@@ -265,6 +301,18 @@ class _RecipeScreenState extends State<RecipeScreen> {
                             colors: [Colors.black.withValues(alpha: .5), Colors.black.withValues(alpha: 0)],
                           ),
                         ),
+                      )
+                    else if (r.own && app.ai.canPicture(r) && app.recipe(r.id) != null)
+                      Align(
+                        alignment: Alignment.bottomCenter,
+                        child: Padding(
+                          padding: const EdgeInsets.all(12),
+                          child: FilledButton.icon(
+                            icon: const Icon(Icons.auto_awesome, size: 20),
+                            label: Text(context.tr('Make a photo', 'ఫోటో తయారుచేయి')),
+                            onPressed: _picture,
+                          ),
+                        ),
                       ),
                   ],
                 ),
@@ -289,6 +337,28 @@ class _RecipeScreenState extends State<RecipeScreen> {
                       if (r.note.isNotEmpty) ...[
                         const SizedBox(height: 10),
                         Text(r.note, style: t.bodyLarge),
+                      ],
+                      if (r.fromAi || r.online) ...[
+                        const SizedBox(height: 10),
+                        Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Padding(
+                              padding: const EdgeInsets.only(top: 2),
+                              child: Icon(Icons.auto_awesome, size: 18, color: c.leaf),
+                            ),
+                            const SizedBox(width: 8),
+                            Expanded(
+                              child: Text(
+                                context.tr(
+                                  'Made by Genie. AI can get an amount or a time wrong, so taste and check as you cook.',
+                                  'జీనీ తయారు చేసింది. AI కొలతలు, సమయం తప్పు చెప్పవచ్చు. రుచి చూస్తూ, సరిచూస్తూ వండండి.',
+                                ),
+                                style: t.bodyMedium?.copyWith(color: c.soft),
+                              ),
+                            ),
+                          ],
+                        ),
                       ],
                       if (bad.isNotEmpty) ...[
                         const SizedBox(height: 14),
@@ -354,17 +424,27 @@ class _RecipeScreenState extends State<RecipeScreen> {
                       _facts(context, n),
                       Padding(
                         padding: const EdgeInsets.only(top: 26, bottom: 10),
-                        child: Row(
+                        // The amount goes below the title when both do not fit in one line.
+                        child: Wrap(
+                          alignment: WrapAlignment.spaceBetween,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          spacing: 12,
+                          runSpacing: 6,
                           children: [
-                            Expanded(
-                              child: Text(context.tr('Ingredients', 'కావలసినవి'), style: t.titleLarge),
-                            ),
-                            Text(context.tr('for', 'మందికి'), style: t.bodyMedium?.copyWith(color: c.soft)),
-                            const SizedBox(width: 8),
-                            CountStepper(
-                              value: servings,
-                              semantic: context.tr('Servings', 'ఎంతమందికి'),
-                              onChanged: (v) => setState(() => _servings = v),
+                            Text(context.tr('Ingredients', 'కావలసినవి'), style: t.titleLarge),
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Flexible(
+                                  child: Text(context.tr('for', 'మందికి'), style: t.bodyMedium?.copyWith(color: c.soft)),
+                                ),
+                                const SizedBox(width: 8),
+                                CountStepper(
+                                  value: servings,
+                                  semantic: context.tr('Servings', 'ఎంతమందికి'),
+                                  onChanged: (v) => setState(() => _servings = v),
+                                ),
+                              ],
                             ),
                           ],
                         ),
@@ -496,6 +576,17 @@ class _RecipeScreenState extends State<RecipeScreen> {
                               icon: const Icon(Icons.edit_note, size: 20),
                               label: Text(context.tr('Write my version', 'నా పద్ధతిలో రాస్తాను')),
                               onPressed: _write,
+                            ),
+                          // Only the free AI also writes in English, which the other languages are made from.
+                          if (r.fromAi && r.notesIn.isNotEmpty && app.newDishes.server.isNotEmpty)
+                            OutlinedButton.icon(
+                              icon: Icon(app.offered.contains(r.id) ? Icons.check : Icons.groups_outlined, size: 20),
+                              label: Text(
+                                app.offered.contains(r.id)
+                                    ? context.tr('Sent, thank you', 'పంపాం, ధన్యవాదాలు')
+                                    : context.tr('Share with everyone', 'అందరితో పంచుకో'),
+                              ),
+                              onPressed: app.offered.contains(r.id) ? null : _offer,
                             ),
                         ],
                       ),

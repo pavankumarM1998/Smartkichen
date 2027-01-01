@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../data/regions.dart';
+import '../logic/genie.dart';
 import '../logic/kitchen.dart';
 import '../models.dart';
 import '../state.dart';
@@ -62,7 +63,7 @@ class _CookTabState extends State<CookTab> {
     if (on.contains(_Filter.protein) && !fitsHealth(r, HealthMode.highProtein)) return false;
     if (on.contains(_Filter.saved) && !app.favourites.contains(r.id)) return false;
     if (on.contains(_Filter.mine) && !r.mine) return false;
-    if (on.contains(_Filter.genie) && !r.fromAi) return false;
+    if (on.contains(_Filter.genie) && !r.fromAi && !r.online) return false;
     if (region.isNotEmpty && r.cuisine != region) return false;
     final q = search.text.trim().toLowerCase();
     if (q.isEmpty) return true;
@@ -138,6 +139,10 @@ class _CookTabState extends State<CookTab> {
               if (!shown.contains(r.id) && r.titles.values.any((t) => t.toLowerCase().contains(asked))) r,
           ], asked, (r) => r).take(5).toList();
     final eater = person == null ? rules : app.today.only(person);
+    final fresh = [
+      for (final r in app.newDishes.recipes(app.lang))
+        if (shown.contains(r.id)) r,
+    ];
     final home = widget.onPick == null && on.isEmpty && region.isEmpty && who.isEmpty && search.text.isEmpty;
     return SafeArea(
       top: false,
@@ -183,7 +188,7 @@ class _CookTabState extends State<CookTab> {
                 ),
                 for (final f in _Filter.values)
                   if ((f != _Filter.mine || app.myRecipes.any((r) => r.mine)) &&
-                      (f != _Filter.genie || app.myRecipes.any((r) => r.fromAi)))
+                      (f != _Filter.genie || app.recipes.any((r) => r.fromAi || r.online)))
                     Padding(
                       padding: const EdgeInsets.only(right: 8),
                       child: FilterChip(
@@ -215,6 +220,19 @@ class _CookTabState extends State<CookTab> {
           ],
           // The way in by region and festival, until someone looks for something.
           if (home) ...[
+            if (fresh.isNotEmpty) ...[
+              Heading(context.tr('New dishes', 'కొత్త వంటలు')),
+              TileRail([
+                for (final r in fresh.take(10))
+                  PhotoTile(
+                    width: 138,
+                    dish: r,
+                    title: r.title(app.lang),
+                    line: cuisineName(context, r.cuisine),
+                    onTap: () => go(context, RecipeScreen(r)),
+                  ),
+              ]),
+            ],
             Heading(
               context.tr('By region', 'ప్రాంతాల వారీగా'),
               action: context.tr('See all', 'అన్నీ'),
@@ -329,19 +347,28 @@ class _CookTabState extends State<CookTab> {
 }
 
 /// Asks what they feel like, then has the AI write a recipe for this kitchen.
-Future<void> inventRecipe(BuildContext context, {String wish = '', void Function(Recipe)? onPick}) async {
-  if (!await ensureAi(context) || !context.mounted) return;
+/// Has a recipe written and opens it. It is kept with the person's own recipes.
+Future<Recipe?> inventRecipe(BuildContext context, {String wish = '', void Function(Recipe)? onPick}) async {
+  if (!await ensureAi(context) || !context.mounted) return null;
   final ask = wish.isNotEmpty ? wish : await sheet<String>(context, (_) => const _WishSheet());
-  if (ask == null || !context.mounted) return;
+  if (ask == null || !context.mounted) return null;
   final app = context.appRead;
   final r = await withGenie(
     context,
     trIn(app.lang, 'Genie is writing your recipe…', 'జీనీ వంట తయారు చేస్తోంది…'),
     () =>
-        app.ai.inventRecipe(profile: app.today, have: app.haveNames, useFirst: app.useSoonNames, wish: ask),
+        app.ai.inventRecipe(
+          profile: app.today,
+          have: app.haveNames,
+          useFirst: app.useSoonNames,
+          wish: ask,
+          known: wish.isEmpty ? knownDishes(ask, app) : const [],
+        ),
   );
-  if (r == null || !context.mounted) return;
-  onPick != null ? onPick(r) : go(context, RecipeScreen(r));
+  if (r == null) return null;
+  app.keepRecipe(r);
+  if (context.mounted) onPick != null ? onPick(r) : go(context, RecipeScreen(r));
+  return r;
 }
 
 class _WishSheet extends StatefulWidget {

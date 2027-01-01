@@ -7,7 +7,6 @@ import 'dart:ui' as ui;
 import 'package:cookgenie/main.dart';
 import 'package:cookgenie/models.dart';
 import 'package:cookgenie/state.dart';
-import 'package:cookgenie/ui/credits_screen.dart';
 import 'package:cookgenie/ui/recipe_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
@@ -75,7 +74,7 @@ void main() {
     await save(t, 'kitchen');
     await t.drag(find.byType(CustomScrollView).hitTestable().first, const Offset(0, -760));
     await save(t, 'kitchen2');
-    for (final (i, n) in ['cook', 'plan', 'shop', 'genie'].indexed) {
+    for (final (i, n) in ['cook', 'plan', 'shop', 'profile'].indexed) {
       await t.tap(find.byType(NavigationDestination).at(i + 1));
       await save(t, n);
       if (n == 'plan') {
@@ -85,8 +84,6 @@ void main() {
     }
     t.state<NavigatorState>(find.byType(Navigator).first).push(MaterialPageRoute(builder: (_) => RecipeScreen(app.recipe('idli')!)));
     await save(t, 'recipe');
-    t.state<NavigatorState>(find.byType(Navigator).first).push(MaterialPageRoute(builder: (_) => const CreditsScreen()));
-    await save(t, 'credits');
   });
   testWidgets('empty pages', (t) async {
     await start(t, full: false);
