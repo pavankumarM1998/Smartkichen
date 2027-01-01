@@ -154,19 +154,25 @@ class RecipeIng {
   final String name, unit;
   final double qty;
   final bool optional;
-  const RecipeIng(this.ingId, this.name, this.qty, this.unit, {this.optional = false});
+
+  /// What people call a food that the app does not know, by language.
+  final Map<String, String> names;
+  const RecipeIng(this.ingId, this.name, this.qty, this.unit, {this.optional = false, this.names = const {}});
+
+  static final _water = RegExp(r'^((warm|hot|boiling|cold|drinking) )?water$', caseSensitive: false);
 
   Ing? get ing => ingId == null ? null : ingredients[ingId];
-  bool get staple => ing?.staple ?? false;
-  String label(String lang) => ing?.name(lang) ?? name;
+  bool get staple => ing?.staple ?? _water.hasMatch(name);
+  String label(String lang) => ing?.name(lang) ?? names[lang] ?? (name.isEmpty ? name : name[0].toUpperCase() + name.substring(1));
 
-  Map<String, dynamic> toJson() => {'ing': ingId, 'name': name, 'qty': qty, 'unit': unit, 'opt': optional};
+  Map<String, dynamic> toJson() => {'ing': ingId, 'name': name, 'qty': qty, 'unit': unit, 'opt': optional, if (names.isNotEmpty) 'names': names};
   factory RecipeIng.fromJson(Map<String, dynamic> j) => RecipeIng(
     ingredients.containsKey(j['ing']) ? j['ing'] : null,
     j['name'],
     (j['qty'] as num).toDouble(),
     j['unit'],
     optional: j['opt'] ?? false,
+    names: {for (final e in (j['names'] as Map? ?? const {}).entries) '${e.key}': '${e.value}'},
   );
 }
 

@@ -5,6 +5,32 @@ const MEALS = ['breakfast', 'tiffin', 'lunch', 'snack', 'dinner'];
 const LOOKS = ['curry', 'dry', 'rice', 'flat', 'soup', 'glass', 'bowl'];
 const UNITS = ['g', 'ml', 'pc', 'tsp', 'tbsp'];
 
+/** What one cup holds. The AI likes cups, and without them in the list it called two cups of rice "2 tbsp". */
+const CUP = [
+  [/water|milk|stock|broth|juice|\boil\b/, 240, 'ml'],
+  [/curd|yogh?urt|cream|batter|puree|paste/, 240, 'g'],
+  [/flour|besan|maida|\batta\b/, 125, 'g'],
+  [/poha|puffed|flakes|murmura|grated|shredded|coconut|cabbage/, 85, 'g'],
+  [/nut|cashew|almond|seed/, 140, 'g'],
+  [/leaves|spinach|methi|coriander|mint|greens/, 40, 'g'],
+  [/rice|dal|lentil|millet|semolina|rava|gram|bean|pea|chana|rajma|wheat|sugar|jaggery|sabudana/, 190, 'g'],
+  [/./, 130, 'g'],
+];
+const cups = (i) => {
+  if (i?.unit !== 'cup') return i;
+  const [, one, unit] = CUP.find(([re]) => re.test(String(i.name ?? '').toLowerCase())) ?? CUP.at(-1);
+  return { ...i, quantity: Number(i.quantity) * one, unit };
+};
+
+/** Roughly how much food there is for one person, in grams, without water. */
+export const portion = (d) =>
+  d.ingredients.reduce((sum, { name, qty, unit }) => {
+    const n = name.toLowerCase();
+    if (/\bwater\b|\bsalt\b/.test(n)) return sum;
+    const small = /garlic|clove|chill|lea(f|ves)|cardamom|cinnamon|anise|pepper|ginger|saffron|nutmeg|mace/.test(n);
+    return sum + qty * { g: 1, ml: 1, tsp: 4, tbsp: 12, pc: small ? 3 : 60 }[unit];
+  }, 0) / d.serves;
+
 /** The regions the app knows, and has names for in every language. */
 const REGIONS = [
   'Indian', 'Andhra', 'Telangana', 'Tamil', 'Karnataka', 'Kerala', 'Punjabi', 'Uttar Pradesh',
@@ -46,7 +72,7 @@ export const dishSchema = obj({
   photo: { ...str, description: 'How the finished dish looks to someone who does not know it: shape, size, colours, texture, garnish, plate or bowl. Under 35 words' },
   ingredients: {
     type: 'array',
-    items: obj({ name: { ...str, description: 'Plain English name of one food, such as "jowar flour", "toor dal" or "curry leaves"' }, quantity: num, unit: { type: 'string', enum: UNITS }, optional: { type: 'boolean' } }),
+    items: obj({ name: { ...str, description: 'Plain English name of one food, such as "jowar flour", "toor dal" or "curry leaves"' }, quantity: num, unit: { type: 'string', enum: [...UNITS, 'cup'] }, optional: { type: 'boolean' } }),
   },
   steps: { type: 'array', items: obj({ text: str, timer_minutes: { ...int, description: '0 when no timer helps' } }) },
   kcal: num,
@@ -71,7 +97,7 @@ export const fromAi = (j, serves) =>
     color: COLORS[j.color],
     photo: j.photo,
     serves,
-    ingredients: list(j.ingredients, 40).map((i) => ({ name: i?.name, qty: i?.quantity, unit: i?.unit, optional: i?.optional })),
+    ingredients: list(j.ingredients, 40).map(cups).map((i) => ({ name: i?.name, qty: i?.quantity, unit: i?.unit, optional: i?.optional })),
     steps: { en: list(j.steps, 30).map((s) => ({ text: s?.text, minutes: s?.timer_minutes })) },
     kcal: j.kcal,
     protein: j.protein_g,
@@ -92,6 +118,8 @@ export function tidy(d) {
       qty: Math.round(number(i?.qty, 0, 5000, 0) * 100) / 100,
       unit: UNITS.includes(i?.unit) ? i.unit : 'g',
       optional: i?.optional === true,
+      // What the food is called in other languages, for the app to show when it does not know it.
+      names: words(i?.names, 60),
     }))
     .filter((i) => i.name !== '' && i.qty > 0);
   const steps = {};
@@ -129,6 +157,57 @@ export function tidy(d) {
   return out;
 }
 
+/** The same for the many ways to spell an Indian word in English letters: roti and rotti, kutchi and kutchhi. */
+const sound = (w) =>
+  w
+    .replace(/t?ch+/g, 'c')
+    .replace(/ph/g, 'f')
+    .replace(/([bcdgjkpst])h+/g, '$1')
+    .replace(/ee|ie$|y$/g, 'i')
+    .replace(/oo|ou/g, 'u')
+    .replace(/w/g, 'v')
+    .replace(/z/g, 'j')
+    .replace(/(.)\1+/g, '$1');
+
+/** Words in a name that don't make it another dish. */
+const LITTLE = new Set(
+  'andhra telangana hyderabad hyderabadi tamil tamilnadu chettinad karnataka kannada mangalore udupi kodagu kerala malabar punjab punjabi lucknow lucknowi awadhi rajasthan rajasthani marwari gujarat gujarati kutch kutchi kachchi kathiawadi maharashtra maharashtrian marathi kolhapuri malvani konkani goa goan bengal bengali odia odisha orissa bihar bihari kashmir kashmiri bhopali indori assam assamese manipur manipuri naga sikkim sikkimese malnad mewari rayalaseema khandeshi vidarbha kathiawari saurashtra himachali kumaoni garhwali bhojpuri mithila bundelkhandi ladakhi khasi mizo tripuri thanjavur madurai kongu indian coastal style traditional authentic special classic homemade village rustic spicy ka ki ke da di de the a'.split(' ').map(sound),
+);
+/** Other words for the same food, in the spelling of [sound]. */
+const SAME = new Map(
+  'mutton mamsam mamsa maans mangsho gosht ghosht|chicken kodi koli kozhi murgh murg|fish chepala chepa meen meenu macher machli machhi maach|prawn prawns shrimp royyala royya jhinga chingri chemmeen eral|egg eggs guddu anda muttai motte|curry koora kura sabzi sabji subzi'
+    .split('|').flatMap((all) => all.split(' ').map((w, _, [first]) => [sound(w), sound(first)])),
+);
+const core = (title) => {
+  const all = plain(title).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, '').split(/\s+/).filter(Boolean);
+  const end = all.findIndex((w) => w === 'with' || w === 'served');
+  const words = (end > 0 ? all.slice(0, end) : all).map(sound), main = words.filter((w) => !LITTLE.has(w));
+  return (main.length ? main : words).map((w) => SAME.get(w) ?? w);
+};
+
+const joined = (words) => words.join('').replace(/(.)\1+/g, '$1');
+
+/** The same word, or a long one with one letter more, less or different: bobbatlu and bobbattu. */
+export function near(a, b) {
+  if (a === b) return true;
+  if (Math.min(a.length, b.length) < 6 || Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  while (a[i] === b[i]) i++;
+  return a.slice(i + (a.length >= b.length ? 1 : 0)) === b.slice(i + (b.length >= a.length ? 1 : 0));
+}
+
+/**
+ * Whether one of [names] is this dish: "Goan Ambot Tik" is "Ambot tik (sour fish)", "Thukpa" is "Vegetable thukpa",
+ * and "Ulavacharu" is "Ulava charu".
+ */
+export function among(title, names) {
+  const a = core(title);
+  return names.some((n) => {
+    const b = core(n);
+    return a.every((w) => b.some((x) => near(w, x))) || near(joined(a), joined(b));
+  });
+}
+
 /** Two dishes with the same key are the same dish. */
 export const key = (title) =>
   title
@@ -138,5 +217,6 @@ export const key = (title) =>
     .replace(/[^a-z0-9 ]/g, '')
     .split(/\s+/)
     .filter(Boolean)
+    .map(sound)
     .sort()
     .join(' ');

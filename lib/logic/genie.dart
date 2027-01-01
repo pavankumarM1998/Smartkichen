@@ -39,12 +39,63 @@ bool wantsNew(String question) {
 /// suggests others.
 List<String> knownDishes(String question, AppState app) => _Genie(question, app).known();
 
-String _nameKey(String s) => ((plainText(s).split(' ')..removeWhere((w) => w.isEmpty))..sort()).join(' ');
+/// Words in a name that don't make it another dish.
+final _little = {
+  for (final w in regionWords.values.join('|').split('|')) ..._plain(w).split(' ').map(_sound),
+  ...'hyderabad lucknowi marwari kutch kutchi kachchi kathiawadi kodagu kolhapuri coastal konkani malvani assam manipuri naga sikkim sikkimese malnad mewari rayalaseema khandeshi vidarbha kathiawari saurashtra himachali kumaoni garhwali bhojpuri mithila bundelkhandi ladakhi khasi mizo tripuri thanjavur madurai kongu indian style traditional authentic special classic homemade village rustic spicy ka ki ke da di de the a'.split(' ').map(_sound),
+};
 
-/// Whether a dish with this name is in the app.
+/// Other words for the same food, in the spelling of [_sound].
+final _same = {
+  for (final all in 'mutton mamsam mamsa maans mangsho gosht ghosht|chicken kodi koli kozhi murgh murg|fish chepala chepa meen meenu macher machli machhi maach|prawn prawns shrimp royyala royya jhinga chingri chemmeen eral|egg eggs guddu anda muttai motte|curry koora kura sabzi sabji subzi'.split('|'))
+    for (final w in all.split(' ')) _sound(w): _sound(all.split(' ').first),
+};
+
+/// A name for comparing: without brackets, regions and "with …", and the same
+/// for the many ways to spell an Indian word in English letters (roti, rotti).
+Set<String> _nameKey(String s) {
+  final all = plainText(s.replaceAll(RegExp(r'\([^)]*\)'), ' ')).split(' ').where((w) => w.isNotEmpty).toList();
+  final end = all.indexWhere((w) => w == 'with' || w == 'served');
+  final words = (end > 0 ? all.sublist(0, end) : all).map(_sound).toSet();
+  final main = words.difference(_little);
+  return (main.isEmpty ? words : main).map((w) => _same[w] ?? w).toSet();
+}
+
+String _sound(String w) => w
+    .replaceAll(RegExp('t?ch+'), 'c')
+    .replaceAll('ph', 'f')
+    .replaceAllMapped(RegExp('([bcdgjkpst])h+'), (m) => m[1]!)
+    .replaceAll(RegExp(r'ee|ie$|y$'), 'i')
+    .replaceAll(RegExp('oo|ou'), 'u')
+    .replaceAll('w', 'v')
+    .replaceAll('z', 'j')
+    .replaceAllMapped(RegExp(r'([a-z])\1+'), (m) => m[1]!);
+
+/// The same word, or a long one with one letter more, less or different:
+/// bobbatlu and bobbattu.
+bool _near(String a, String b) {
+  if (a == b) return true;
+  if (min(a.length, b.length) < 6 || (a.length - b.length).abs() > 1 || !_latin.hasMatch(a)) return false;
+  var i = 0;
+  while (i < a.length && i < b.length && a[i] == b[i]) {
+    i++;
+  }
+  return a.substring(i + (a.length >= b.length ? 1 : 0)) == b.substring(i + (b.length >= a.length ? 1 : 0));
+}
+
+/// Whether the app has this dish: "Goan Ambot Tik" is "Ambot tik (sour and hot
+/// fish)", "Thukpa" is "Vegetable thukpa", and "Ulavacharu" is "Ulava charu". The
+/// server checks in the same way.
 bool inTheBook(String name, AppState app) {
-  final k = _nameKey(name);
-  return app.recipes.any((r) => r.titles.values.any((t) => _nameKey(t) == k));
+  String joined(Set<String> words) => words.join().replaceAllMapped(RegExp(r'(.)\1+'), (m) => m[1]!);
+  final k = _nameKey(name), one = joined(k);
+  if (one.isEmpty) return false;
+  return app.recipes.any(
+    (r) => r.titles.values.any((t) {
+      final b = _nameKey(t);
+      return k.every((w) => b.any((x) => _near(w, x))) || _near(one, joined(b));
+    }),
+  );
 }
 
 // ── Reading the question ─────────────────────────────────────────────────

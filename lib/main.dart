@@ -96,7 +96,11 @@ class _ShellState extends State<Shell> {
   void initState() {
     super.initState();
     // Leaving the app: don't wait with the backup.
-    _life = AppLifecycleListener(onHide: () => context.appRead.backUpIfNeeded());
+    // Coming back to it, perhaps days later: look for dishes that came meanwhile.
+    _life = AppLifecycleListener(
+      onHide: () => context.appRead.backUpIfNeeded(),
+      onShow: () => context.appRead.loadNewDishes(),
+    );
   }
 
   @override

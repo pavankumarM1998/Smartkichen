@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:cookgenie/core/l10n.dart';
+import 'package:cookgenie/data/ingredients.dart';
+import 'package:cookgenie/data/recipes.dart';
 import 'package:cookgenie/data/regions.dart';
 import 'package:cookgenie/data/strings.dart';
 import 'package:cookgenie/logic/genie.dart';
@@ -142,6 +144,40 @@ void main() {
     final js = File('server/src/dish.js').readAsStringSync();
     final list = js.substring(js.indexOf('const REGIONS = ['), js.indexOf('];', js.indexOf('const REGIONS = [')));
     expect([for (final m in RegExp("'([^']+)'").allMatches(list)) m[1]], cuisines);
+  });
+
+  // After a change in the book: flutter test --dart-define=WRITE=true --name "server knows" test/new_dishes_test.dart
+  test('the server knows the name of every dish in the book', () {
+    final names = [for (final r in builtInRecipes) r.en.replaceAll(RegExp(r'\s*\([^)]*\)'), '').trim()]..sort();
+    final js =
+        '// The names of the dishes in the app, so that Genie does not offer them as new ones.\n'
+        '// Written by test/new_dishes_test.dart, which says how.\n'
+        'export const BOOK = `\n${names.join('\n')}\n`.trim().split(\'\\n\');\n';
+    final file = File('server/src/book.js');
+    if (const bool.fromEnvironment('WRITE')) file.writeAsStringSync(js);
+    expect(file.readAsStringSync().replaceAll('\r\n', '\n'), js);
+  });
+
+  test('foods the app does not know have a name in every language, and water is never bought', () async {
+    final sent = dish()
+      ..['ingredients'] = [
+        ...(dish()['ingredients'] as List).take(2),
+        {'name': 'mahua flowers', 'qty': 100, 'unit': 'g', 'optional': false, 'names': {'te': 'ఇప్ప పూలు'}},
+        {'name': 'warm water', 'qty': 300, 'unit': 'ml', 'optional': false, 'names': {'te': 'వేడి నీళ్ళు'}},
+      ];
+    final made = AiService.recipeFromServer(sent, 'te');
+    // Also after it was kept on the phone, and after it was sent to the server.
+    for (final r in [
+      made,
+      Recipe.fromJson(jsonDecode(jsonEncode(made.toJson()))),
+      AiService.recipeFromServer(jsonDecode(jsonEncode({...AiService.toServer(made), 'stamp': ''})), 'te'),
+    ]) {
+      final [jowar, _, mahua, water] = r.ings;
+      expect(jowar.label('te'), ingredients[jowar.ingId]!.te);
+      expect((mahua.label('te'), mahua.label('en'), mahua.staple), ('ఇప్ప పూలు', 'Mahua flowers', false));
+      expect((water.label('te'), water.staple), ('వేడి నీళ్ళు', true));
+    }
+    expect(const RecipeIng(null, 'coconut water', 200, 'ml').staple, isFalse);
   });
 
   test('allergies still count for a dish from the AI', () {
@@ -306,7 +342,7 @@ void main() {
     expect(await none.look(), isFalse);
   });
 
-  test('new dishes take part in everything, and the phone looks again after six hours', () async {
+  test('new dishes take part in everything, and the phone looks again after an hour', () async {
     var looks = 0;
     final book = NewDishes(
       server: server,
@@ -324,7 +360,7 @@ void main() {
     expect(app.exportBackup(), isNot(contains('net_a')));
     await app.loadNewDishes();
     expect(looks, 1);
-    app.prefs.setString('looked', DateTime.now().subtract(const Duration(hours: 7)).toIso8601String());
+    app.prefs.setString('looked', DateTime.now().subtract(const Duration(minutes: 61)).toIso8601String());
     final phone = app.ai.phone;
     await app.loadNewDishes();
     expect(looks, 2);
@@ -357,6 +393,18 @@ void main() {
     expect(knownDishes('surprise me', app).length, 50);
     expect(inTheBook('PALAK PANEER!', app), isTrue);
     expect(inTheBook('Panchkuta', app), isFalse);
+    expect(inTheBook('', app), isFalse);
+    // Other spellings, brackets and side dishes don't make a dish new.
+    for (final n in [
+      'Kutchhi Dabeli', 'Akki Roti with Coconut Ghee', 'Vegetable Thukpa', 'Palakh Panir', 'Goan Ambot Tik', //
+      'Malabar Meen Moilee', 'Telangana Natu Kodi Pulusu', 'Sarson da Saag with Makki di Roti', 'Thukpa', 'Kutch Dabeli', 'Malnad Akki Rotti', 'Mewari Ker Sangri', //
+      'Rayalaseema Ragi Sangati', 'Ulavacharu', 'Gongura Mutton', 'Bobbattu', 'గోంగూర పచ్చడి', //
+    ]) {
+      expect(inTheBook(n, app), isTrue, reason: n);
+    }
+    for (final n in ['Phapri Thukpa', 'Ragi Beetroot Dosa', 'Kori Rotti', 'Manipuri Kangshoi']) {
+      expect(inTheBook(n, app), isFalse, reason: n);
+    }
   });
 
   // ── On the screen ───────────────────────────────────────────────────────
@@ -427,12 +475,14 @@ void main() {
     await show(t, app, screen: const GenieScreen());
     expect(find.text('Genie answers for free'), findsNothing);
     await tap(t, 'Show me new dishes');
-    expect(asked.single['kind'], 'ideas');
-    expect(app.chat.last.ideas.map((i) => i.title), ['Jowar Paneer Tikki', 'Idea 1'], reason: 'not the one in the book');
+    // One of the three is in the book, so Genie looks once more and says which one not to bring again.
+    expect(asked.map((j) => j['kind']), ['ideas', 'ideas']);
+    expect(asked.last['known'], contains('Palak Paneer'));
+    expect(app.chat.last.ideas.map((i) => i.title), ['Jowar Paneer Tikki', 'Idea 1', 'Idea 2'], reason: 'not the one in the book');
 
     await tap(t, 'Write the recipe');
     expect(app.chat.last.ideas.last.made, isNotEmpty);
-    expect(asked.last['text'], 'Idea 1. Another one.');
+    expect(asked.last['text'], 'Idea 2. Another one.');
     expect(find.byType(RecipeScreen), findsOneWidget);
     expect(app.myRecipes.single.en, 'Jowar Paneer Tikki');
     expect(find.textContaining('Made by Genie.'), findsOneWidget);
@@ -466,7 +516,7 @@ void main() {
     await tap(t, 'Show me others');
     expect(asked.last['text'], 'Show me new dishes');
     expect(asked.last['known'], containsAll(['Idea 1', 'Jowar Paneer Tikki']));
-    expect(app.chat.last.ideas.map((i) => i.title), ['Idea ${asked.length}']);
+    expect(app.chat.last.ideas.map((i) => i.title), ['Idea ${asked.length - 1}', 'Idea ${asked.length}']);
 
     trouble = 'yours';
     final talk = app.chat.length;
@@ -475,7 +525,7 @@ void main() {
     expect(find.textContaining('today\'s share of the free AI'), findsOneWidget);
     // The talk is there again after a restart, and the book still answers.
     final again = AppState(await SharedPreferences.getInstance());
-    expect(again.chat.last.ideas, hasLength(1));
+    expect(again.chat.last.ideas, hasLength(2));
     await finish(t);
   });
 

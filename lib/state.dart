@@ -200,7 +200,7 @@ class AppState extends ChangeNotifier {
     await newDishes.load();
     if (newDishes.recipes(lang).isNotEmpty) notifyListeners();
     final last = DateTime.tryParse(prefs.getString('looked') ?? '');
-    if (last != null && DateTime.now().difference(last).inHours.abs() < 6) return;
+    if (last != null && DateTime.now().difference(last).inMinutes.abs() < 60) return;
     final found = await newDishes.look();
     if (found == null) return;
     if (found) notifyListeners();

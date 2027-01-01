@@ -202,7 +202,7 @@ black_chana|Black chana|నల్ల శనగలు|pulse|g|300|95|364|20|60|5|
 horse_gram|Horse gram|ఉలవలు|pulse|g|240|110|321|22|57|0.5||0.85||ulavalu,kulthi,kollu,hurali
 rajma|Rajma|రాజ్మా|pulse|g|300|160|333|24|60|0.8||0.8||kidney beans,kidney bean
 soya|Soya chunks|సోయా చంక్స్|pulse|g|300|170|345|52|33|0.5||0.25|soy|meal maker,soya chunk,మీల్ మేకర్
-oil|Cooking oil|నూనె|spice|ml|240|150|884|0|0|100||0.92|staple fast|sunflower oil,groundnut oil,nune
+oil|Cooking oil|నూనె|spice|ml|240|150|884|0|0|100||0.92|staple fast|sunflower oil,groundnut oil,rice bran oil,nune
 salt|Salt|ఉప్పు|spice|g|1000|25|0|0|0|0||1.2|staple fast|uppu,rock salt,namak
 turmeric|Turmeric|పసుపు|spice|g|365|260|312|10|67|3||0.6|staple|haldi,pasupu
 chilli_powder|Chilli powder|కారం|spice|g|300|380|282|13|50|14||0.5|staple|red chilli powder,karam,mirchi powder
@@ -294,7 +294,7 @@ coriander_seed|Coriander seeds|ధనియాలు|spice|g|365|220|298|12|55|1
 nigella|Nigella seeds|కలోంజీ|spice|g|365|500|345|16|52|15||0.5||kalonji,kalo jeera,onion seeds
 panch_phoron|Panch phoron|పాంచ్ ఫొరన్|spice|g|365|350|340|16|50|14||0.5|mustard|five spice bengal,panch phutana
 dry_ginger|Dry ginger powder|శొంఠి పొడి|spice|g|365|600|335|9|72|4||0.4||sonth,sonti,sukku,saunth
-amchur|Dry mango powder|ఆమ్‌చూర్|spice|g|365|500|320|2|78|1||0.5||amchoor
+amchur|Dry mango powder|ఆమ్‌చూర్|spice|g|365|500|320|2|78|1||0.5||amchoor,mango powder,amchur powder
 saffron|Saffron|కుంకుమ పువ్వు|spice|g|700|250000|310|11|65|6||0.3||kesar,kumkuma puvvu
 nutmeg|Nutmeg|జాజికాయ|spice|g|700|900|525|6|49|36|5|0.5||jaiphal,jajikaya
 star_anise|Star anise|అనాస పువ్వు|spice|g|365|900|337|18|50|16|1|||anasa puvvu,chakra phool,black stone flower

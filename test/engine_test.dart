@@ -81,6 +81,13 @@ void main() {
     });
 
     test('similar names stay apart', () {
+      // Another part of the plant is another food.
+      for (final n in ['banana leaves', 'turmeric leaf', 'pumpkin flowers', 'pumpkin seeds', 'mango leaves', 'coconut water', 'fish sauce', 'rice noodles', 'potato chips', 'पसंद का फूल', 'corn flakes']) {
+        expect(findIngredient(n), isNull, reason: n);
+      }
+      for (final (n, id) in [('spinach leaves', 'spinach'), ('fresh mint leaves', 'mint'), ('cabbage leaves', 'cabbage'), ('pomegranate seeds', 'pomegranate'), ('cardamom seeds', 'cardamom'), ('mango powder', 'amchur'), ('rice bran oil', 'oil'), ('fresh curry leaves', 'curry_leaf'), ('roasted cumin seeds', 'cumin'), ('black sesame seeds', 'sesame'), ('small cauliflower', 'cauliflower'), ('banana flower', 'banana_flower')]) {
+        expect(findIngredient(n), id, reason: n);
+      }
       expect(findIngredient('sweet potato'), 'sweet_potato');
       expect(findIngredient('coriander powder'), 'coriander_powder');
       expect(findIngredient('dry red chilli'), 'red_chilli');

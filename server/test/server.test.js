@@ -2,7 +2,8 @@ import { after, beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import server, { forget } from '../src/index.js';
-import { key, tidy } from '../src/dish.js';
+import { among, fromAi, key, near, portion, tidy } from '../src/dish.js';
+import { BOOK } from '../src/book.js';
 
 // ── A Cloudflare of our own ────────────────────────────────────────────────
 
@@ -48,8 +49,8 @@ const made = {
 /** What the pretend AI writes in each language: a word and the number of the step. */
 const WORD = { Telugu: 'తెలుగు', Hindi: 'हिन्दी', Tamil: 'தமிழ்', Kannada: 'ಕನ್ನಡ' };
 const inOwnWords = (input) => {
-  const word = WORD[/into (\w+)/.exec(input.messages[0].content)[1]], n = JSON.parse(input.messages[1].content).steps.length;
-  return { title: word, about: `${word} 0`, steps: Array.from({ length: n }, (_, i) => `${word} ${i + 1}`) };
+  const word = WORD[/into (\w+)/.exec(input.messages[0].content)[1]], { steps, foods } = JSON.parse(input.messages[1].content), n = steps.length;
+  return { title: word, about: `${word} 0`, foods: foods.map((_, i) => `${word} ${i}`), steps: Array.from({ length: n }, (_, i) => `${word} ${i + 1}`) };
 };
 
 let env, asked, late, answers;
@@ -70,8 +71,8 @@ beforeEach(() => {
           asked.at(-1).prompt = form.get('prompt');
           return { image: 'iVBORw0KGgo=' };
         }
-        const local = input.response_format.json_schema.schema.properties.about;
-        const j = local ? (answers.local?.shift() ?? inOwnWords(input)) : answers.json.length > 1 ? answers.json.shift() : answers.json[0];
+        const { about: local, names } = input.response_format.json_schema.schema.properties;
+        const j = names ? { names: answers.names?.shift() ?? ['Kangshoi', 'Panchkuta', 'Chakhwi', 'Rugda Bhaji'] } : local ? (answers.local?.shift() ?? inOwnWords(input)) : answers.json.length > 1 ? answers.json.shift() : answers.json[0];
         return { choices: [{ message: { content: typeof j === 'string' ? j : JSON.stringify(j) } }], usage: { prompt_tokens: 1500, completion_tokens: 1200 } };
       },
     },
@@ -111,6 +112,7 @@ test('makes a dish in English and the language of the person', async () => {
   // The timer stays on its step.
   assert.deepEqual(d.steps.te[1], { text: 'తెలుగు 2', minutes: 6 });
   assert.equal(d.why.te, 'తెలుగు 0');
+  assert.deepEqual(d.ingredients.map((i) => i.names), [{ te: 'తెలుగు 0' }, { te: 'తెలుగు 1' }]);
   assert.equal(d.steps.hi, undefined);
   const said = JSON.stringify(asked[0].input.messages);
   for (const w of ['ALLERGIES: nuts.', 'Jowar, Paneer', 'Upma', 'a new snack', '3 servings']) assert.ok(said.includes(w), w);
@@ -144,15 +146,72 @@ test('a stray word of another script is put right', async () => {
   assert.equal(asked.length, 2);
 });
 
+test('cups become grams, and a meal too small is asked for again', async () => {
+  const some = (name, quantity, unit) => ({ name, quantity, unit, optional: false });
+  const d = fromAi({ ...made, ingredients: [some('rice', 2, 'cup'), some('rice flour', 1, 'cup'), some('coconut milk', 0.5, 'cup'), some('peanuts', 1, 'cup'), some('turmeric', 1, 'tsp')] }, 4);
+  assert.deepEqual(d.ingredients.map((i) => [i.qty, i.unit]), [[380, 'g'], [125, 'g'], [120, 'ml'], [140, 'g'], [1, 'tsp']]);
+  const little = { ...made, meals: ['breakfast'], ingredients: [some('rice', 2, 'tbsp'), some('urad dal', 0.5, 'tbsp'), some('water', 250, 'ml')] };
+  assert.ok(portion(fromAi(little, 4)) < 10);
+  answers.json = [little, made];
+  const r = await call('/genie', { kind: 'dish', lang: 'en', people: 4, text: 'amboli' });
+  assert.equal(r.body.dish.ingredients[0].name, 'jowar flour');
+  assert.equal(asked.length, 2);
+  assert.match(asked[1].input.messages[1].content, /too little food for 4/);
+  // Twice too little: the larger one is given, and it is not asked for ever.
+  asked.length = 0;
+  answers.json = [little];
+  await call('/genie', { kind: 'dish', lang: 'en', people: 4, text: 'amboli' });
+  assert.equal(asked.length, 2);
+});
+
 test('ideas look in different places and not into the cupboard', async () => {
   const idea = (title, title_local, about) => ({ title, title_local, about });
   answers.json = [{ ideas: [idea('A (new)', 'అ (కొత్త)', 'ఒక వంట.'), idea('B', 'బి', 'ఇది बारीक వంట.'), idea('C', 'సి', 'మూడు.'), idea('D', 'డి', 'నాలుగు.')] }];
   const q = { kind: 'ideas', lang: 'te', have: ['Jowar flour'], useFirst: ['Spinach'], known: ['Upma'] };
   assert.deepEqual((await call('/genie', q)).body.ideas.map((i) => [i.title, i.local]), [['A', 'అ'], ['C', 'సి'], ['D', 'డి']]);
   await call('/genie', q);
-  const [a, b] = asked.map((x) => x.input.messages[1].content);
+  const [a, , b] = asked.map((x) => x.input.messages[1].content);
   assert.ok(!a.includes('Jowar flour') && a.includes('Spinach') && a.includes('Upma'));
   assert.notEqual(a, b);
+});
+
+test('ideas are not in the app yet, and it looks again when few are left', async () => {
+  const about = (title) => ({ title, about: 'A dish.' });
+  answers.names = [
+    ['Goan Ambot Tik', 'Malabar Meen Moilee', 'Sarson da Saag with Makki di Roti', 'Kutchhi Dabeli', 'Thukpa', 'Mother\'s Pickle', 'Kangshoi', 'Panchkuta'],
+    ['Kangshoi', 'Chakhwi', 'Rugda Bhaji'],
+  ];
+  answers.json = [{ ideas: ['Kangshoi', 'Panchkuta', 'Chakhwi', 'Akki Roti'].map(about) }];
+  const r = await call('/genie', { kind: 'ideas', lang: 'en', known: ['Mothers pickle'] });
+  assert.deepEqual(r.body.ideas.map((i) => i.title), ['Kangshoi', 'Panchkuta', 'Chakhwi']);
+  assert.equal(asked.length, 3);
+  assert.match(asked[1].input.messages[1].content, /Not these.*Goan Ambot Tik.*Thukpa/);
+  assert.match(asked[2].input.messages[1].content, /The names: Kangshoi, Panchkuta, Chakhwi, Rugda Bhaji\./);
+});
+
+test('one letter of a long word may differ', () => {
+  for (const [a, b] of [['bobatlu', 'bobatu'], ['bobatu', 'bobatlu'], ['kujambu', 'kulambu'], ['pulusu', 'pulusu'], ['kadala', 'kadalai']]) assert.ok(near(a, b), a);
+  for (const [a, b] of [['dosa', 'vosa'], ['bobatlu', 'obatu'], ['kujambu', 'kutambi'], ['', 'a']]) assert.ok(!near(a, b), a);
+});
+
+test('a late answer is asked for again, and the first one counts', async () => {
+  const run = env.AI.run;
+  let n = 0;
+  env.LATE = 0.02;
+  // The first never comes.
+  env.AI.run = (...a) => (n++ === 0 ? new Promise(() => {}) : run(...a));
+  const r = await call('/genie', { kind: 'dish', lang: 'en' });
+  assert.equal(r.body.dish.titles.en, 'Jowar Paneer Tikki');
+  assert.equal(n, 2);
+  // When both fail, people are told why.
+  n = 0;
+  env.AI.run = async () => {
+    n++;
+    await new Promise((done) => setTimeout(done, 50));
+    throw new Error('4006: you have used up your daily free allocation of 10,000 neurons');
+  };
+  assert.equal((await call('/genie', { kind: 'dish', lang: 'en' })).status, 429);
+  assert.equal(n, 2);
 });
 
 test('asks once more when the answer is broken, then says it is busy', async () => {
@@ -308,6 +367,23 @@ test('sizes and keys', () => {
   const d = tidy({ ...shared(), titles: { en: 'x'.repeat(500) }, kcal: 1e9, level: 9, steps: { en: [{ text: 'a' }, { text: 'b' }], te: [{ text: 'only one' }] } });
   assert.deepEqual([d.titles.en.length, d.kcal, d.level, d.steps.te], [80, 3000, 3, undefined]);
   assert.equal(key('Jowar & Paneer Tikki (crisp)'), key('paneer jowar tikki'));
+});
+
+test('only food they have or asked for is named as left out', async () => {
+  answers.json = [{ ...made, not_used: ['pork', 'bananas', 'Rum'] }];
+  const r = await call('/genie', { kind: 'dish', lang: 'en', people: 4, have: ['Banana', 'Paneer'], text: 'a snack with rum' });
+  assert.deepEqual(r.body.dish.notUsed, ['bananas', 'Rum']);
+});
+
+test('other spellings are the same dish', () => {
+  assert.equal(key('Akki Roti'), key('Akki rotti (rice flatbread)'));
+  assert.equal(key('Kutchhi Dabeli'), key('Kutchi dabeli'));
+  assert.notEqual(key('Phapri Thukpa'), key('Vegetable thukpa'));
+});
+
+test('knows a dish of the app under a longer, shorter or other name', () => {
+  for (const n of ['Goan Ambot Tik', 'Thukpa', 'Kutchhi Dabeli', 'Kachchhi Dabeli', 'Akki Roti', 'Natu Kodi Pulusu with Ragi Sangati', 'Sarson ka Saag', 'Malnad Akki Rotti', 'Mewari Ker Sangri', 'Rayalaseema Ragi Sangati', 'Ulavacharu', 'Gongura Mutton', 'Gongura Chicken', 'Chepala Pulusu', 'Bobbattu', 'Ulava Chaaru']) assert.ok(among(n, BOOK), n);
+  for (const n of ['Kangshoi', 'Chakhwi', 'Rugda Bhaji', 'Panchkuta', 'Bamboo Shoot Pulusu']) assert.ok(!among(n, BOOK), n);
 });
 
 test('a region the app has no name for becomes Indian', () => {

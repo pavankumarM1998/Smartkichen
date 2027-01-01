@@ -64,7 +64,7 @@ void main() {
       'titles': {'en': 'X'}, 'ings': [ai('rice').toJson(), ai('coconut').toJson()], 'steps': [{'t': step, 'm': null}], 'mine': mine,
     });
     const p = Profile(allergies: {'nuts', 'egg', 'fish', 'mustard'});
-    expect(conflicts(r('Garnish with fried cashews and serve.'), p).single.label('en'), 'cashew');
+    expect(conflicts(r('Garnish with fried cashews and serve.'), p).single.label('en'), 'Cashew');
     expect(conflicts(r('Let the mustard seeds crackle, then add the egg.'), p), hasLength(2));
     expect(conflicts(r('Add the coconut. Cook until it smells nutty, with no lumps.'), p), isEmpty);
     expect(conflicts(r('Garnish with fried cashews.'), const Profile(allergies: {'egg'})), isEmpty);

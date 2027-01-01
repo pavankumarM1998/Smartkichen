@@ -67,7 +67,7 @@ The photos of your own recipes and the AI key are not part of that copy. Setting
 | Technical data about the scanner (phone model, app version, speed, errors), to Google | When the barcode scanner runs. It is Google's ML Kit; the camera picture and the barcode stay on the phone |
 | Your question or photo, and the kitchen details it needs (no names from your profile), to the CookGenie server and the AI models at Cloudflare | When you ask for new dishes, a photo is read, or you ask something the app cannot answer itself. With your own Claude key it goes to the Claude API instead |
 | A dish you made with Genie | Only when you tap **Share with everyone** |
-| A request for new dishes, without anything about you | About every six hours while the app is used, if the free AI is part of the app |
+| A request for new dishes, without anything about you | When the app is opened, at most once an hour, if the free AI is part of the app |
 | Your voice, to the phone's own speech service | When you speak to the app, if that service works online |
 
 | Permission | Used for |

@@ -163,6 +163,7 @@ const regionWords = {
 
 const notForBook =
     'why|safe|good for|bad for|pregnan*|medicine|doctor|disease|history|weather|who|price of|clean|wash|'
+    'freez*|frozen|ఫ్రీజర|फ्रीजर|फ़्रीज़र|ப்ரீச|ಫ್ರೀಜರ|'
     'ఎందుకు|మంచిదా|తినవచ్చా|తినొచ్చా|గర్భిణ|क्यों|अच्छा है|खा सकते|गर्भव|ஏன்|நல்லதா|சாப்பிடலாமா|கர்ப்ப|ಯಾಕೆ|ಏಕೆ|ಒಳ್ಳೆಯದ|ತಿನ್ನಬಹುದ|ಗರ್ಭಿಣಿ';
 const helloWords =
     'hi|hello|hey|namaste|namaskaram|vanakkam|namaskara|help|what can you do|thanks|thank you|'

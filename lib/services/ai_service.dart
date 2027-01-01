@@ -522,6 +522,7 @@ ${_lang(profile)} title is the name in English letters, local is the same name i
           (i['qty'] as num).toDouble(),
           i['unit'],
           optional: i['optional'] == true,
+          names: words(i['names']),
         ),
     ];
     if (ings.isEmpty || (steps['en'] ?? const []).isEmpty || (titles['en'] ?? '').isEmpty) {
@@ -570,7 +571,8 @@ ${_lang(profile)} title is the name in English letters, local is the same name i
     'color': (r.color & 0xFFFFFF).toRadixString(16).padLeft(6, '0'),
     'serves': r.serves,
     'ingredients': [
-      for (final i in r.ings) {'name': i.ing?.en ?? i.name, 'qty': i.qty, 'unit': i.unit, 'optional': i.optional},
+      for (final i in r.ings)
+        {'name': i.ing?.en ?? i.name, 'qty': i.qty, 'unit': i.unit, 'optional': i.optional, if (i.names.isNotEmpty) 'names': i.names},
     ],
     'steps': {
       for (final l in {'en', ...r.stepsIn.keys})

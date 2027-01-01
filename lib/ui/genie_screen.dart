@@ -78,17 +78,25 @@ class _GenieScreenState extends State<GenieScreen> {
       for (final m in app.chat)
         for (final i in m.ideas) i.title,
     ];
-    final all = await app.ai.ideas(
-      profile: app.today,
-      have: app.haveNames,
-      useFirst: app.useSoonNames,
-      known: [...shown.reversed.take(15), ...knownDishes(wish, app)],
-      wish: wish,
-    );
-    final fresh = [
-      for (final i in all)
-        if (!shown.contains(i.title) && !inTheBook(i.title, app)) i,
-    ];
+    final fresh = <Idea>[], old = <String>[];
+    // Many of its ideas are in the book already. With too few left, it looks once more.
+    for (var go = 0; go < 2 && fresh.length < 3; go++) {
+      try {
+        for (final i in await app.ai.ideas(
+          profile: app.today,
+          have: app.haveNames,
+          useFirst: app.useSoonNames,
+          known: [...old, ...shown.reversed.take(15), ...knownDishes(wish, app)],
+          wish: wish,
+        )) {
+          final known = shown.contains(i.title) || inTheBook(i.title, app) || inTheBook(i.local, app) || fresh.any((f) => f.title == i.title);
+          known ? old.add(i.title) : fresh.add(i);
+        }
+      } on AiException {
+        if (fresh.isEmpty) rethrow;
+        break;
+      }
+    }
     if (fresh.isEmpty) throw const AiException(AiError.failed, 'only known dishes');
     return ChatMsg(
       false,

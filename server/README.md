@@ -57,15 +57,15 @@ Open `https://<your address>/owner` and type the owner key. There you can:
 - **Make a new dish** from a few words, or leave the box empty for a surprise.
 - **Read the dishes people sent.** Check amounts, times and food safety: AI makes mistakes.
 - **Make a photo**, or choose one of your own.
-- **Put in the app.** The dish is translated, and phones get it within about six hours.
+- **Put in the app.** The dish is translated, and phones get it the next time the app is opened, at most once an hour.
 - **Take out** a dish. Phones drop it the next time they look.
 
 ## What it costs in units
 
 | | About |
 |---|---|
-| New dish ideas | 15 |
-| One full recipe in English and one more language | 45 |
+| New dish ideas | 10 to 15 |
+| One full recipe in English and one more language | 20 to 55 |
 | One answer to a question | 5 |
 | Putting a dish in the app, in all languages | 40 to 55 |
 | One photo | 105 |
@@ -90,6 +90,7 @@ Questions, photos of food and kitchen details go to the AI models at Cloudflare 
 | `src/index.js` | Ways in, fair use, the shared book, the owner's actions |
 | `src/ai.js` | What the AI models are asked, and translations |
 | `src/dish.js` | What a dish looks like, and the checks every dish goes through |
+| `src/book.js` | The names of the dishes in the app, so that Genie does not offer them as new |
 | `src/owner.js` | The owner's page |
 
 The models are open: Gemma writes and translates, FLUX.2 klein makes photos. To use another one, change its name at the
@@ -97,3 +98,9 @@ top of `src/ai.js`. Gemma sometimes slips in a word of another script, or forget
 right; the app checks every recipe against the allergies and the diet, asks once more, and warns if it is still wrong.
 
 `npm test` checks everything without using the AI.
+
+After adding dishes to the app, write their names into `src/book.js` again, in the main folder, and deploy:
+
+```
+flutter test --dart-define=WRITE=true --name "server knows" test/new_dishes_test.dart
+```

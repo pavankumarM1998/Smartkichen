@@ -1,6 +1,7 @@
 // Everything that is asked of the AI. To change the AI, change this file only: the app does not know which one it is.
 import { LANGS, Stop, list, text } from './kit.js';
-import { dishSchema, fromAi, obj, plain } from './dish.js';
+import { BOOK } from './book.js';
+import { among, dishSchema, fromAi, obj, plain, portion } from './dish.js';
 
 const TEXT = '@cf/google/gemma-4-26b-a4b-it';
 const PICTURE = '@cf/black-forest-labs/flux-2-klein-4b';
@@ -54,45 +55,75 @@ async function run(env, model, input) {
   }
 }
 
-async function ask(env, bill, { system, messages, schema, most, heat }) {
+/**
+ * The same question takes three seconds on one of Cloudflare's computers and twenty-five on another. When there is
+ * no answer after [late] seconds, it is asked again, and the first answer counts. Both are paid for.
+ */
+async function soonest(start, late, again) {
+  const first = start();
+  let timer;
+  const waited = new Promise((done) => (timer = setTimeout(done, late * 1000, 'late')));
+  try {
+    const r = await Promise.race([first, waited]);
+    if (r !== 'late') return r;
+  } finally {
+    clearTimeout(timer);
+  }
+  again();
+  return Promise.any([first, start()]).catch((e) => {
+    throw e.errors[0];
+  });
+}
+
+async function ask(env, bill, { system, messages, schema, most, heat, late = 20 }) {
   for (let go = 0; go < 2; go++) {
-    const r = await run(env, TEXT, {
-      messages: [{ role: 'system', content: system }, ...messages],
+    let times = 1;
+    const input = {
+      messages: [{ role: 'system', content: `${system}\n\nAnswer with compact JSON on a single line, without line breaks or spaces between its parts.` }, ...messages],
+      // Now and then the model writes empty lines without end. This stops it at the first ones, so that the second try comes soon.
+      stop: ['\n\n', '\n \n', '\n  \n', '\n    \n'],
       response_format: { type: 'json_schema', json_schema: { name: 'answer', schema, strict: true } },
       chat_template_kwargs: { enable_thinking: false },
       max_completion_tokens: most,
       temperature: heat,
-    });
-    bill.units += (r?.usage?.prompt_tokens ?? 1500) * COST.textIn + (r?.usage?.completion_tokens ?? most) * COST.textOut;
+    };
+    const r = await soonest(() => run(env, TEXT, input), env.LATE ?? late, () => times++);
+    bill.units += times * ((r?.usage?.prompt_tokens ?? 1500) * COST.textIn + (r?.usage?.completion_tokens ?? most) * COST.textOut);
     const said = r?.choices?.[0]?.message?.content ?? r?.response;
     try {
       const j = typeof said === 'string' ? JSON.parse(said.replace(/^[^{]*|[^}]*$/g, '')) : said;
       if (j && typeof j === 'object') return j;
     } catch {
-      // Once more, then give up.
+      // Once more, then give up. Only the size and the last letters are written down, for finding the fault.
+      console.error('broken answer', r?.choices?.[0]?.finish_reason, r?.usage?.completion_tokens, JSON.stringify(String(said).slice(-80)));
     }
   }
   throw new Stop('busy', 503);
 }
 
-/** Adds a language to a dish: its name, what it is, and every step. */
+/** Adds a language to a dish: its name, what it is, its foods and every step. */
 export async function addLanguage(env, bill, dish, lang) {
   if (dish.steps[lang] && dish.why[lang]) return dish;
   const name = LANGUAGE[lang], en = dish.steps.en.map((s) => s.text);
   const from = [dish.titles.en, dish.why.en ?? dish.titles.en, ...en];
   const best = from.map(() => '');
+  let foods = [];
   for (let go = 0; go < 2 && (go === 0 || best.some((s) => s === '' || strange(s, lang))); go++) {
     const j = await ask(env, bill, {
       system: `You translate recipes into ${name} for a kitchen app. Write the way a good ${name} cookbook or a grandmother would say it: simple, natural and polite, in short sentences that sound right when read aloud. Say what the English means, not word for word. Use standard ${name} spelling, not dialect or slang, and real ${name} words for foods and kitchen work. Write English words only when people have no other word for it, and then in ${name} script. Only ${name} letters, and no brackets.
 
 Use these words: ${KITCHEN[lang]}.
 
-Keep every amount, time and flame level. Give exactly one step for each step, in the same order. "title" is the name of the dish the way ${name} people say it; keep the sound of a dish name that has no ${name} name.`,
-      schema: obj({ title: { type: 'string' }, about: { type: 'string' }, steps: { type: 'array', items: { type: 'string' } } }),
+Keep every amount, time and flame level. Give exactly one step for each step, in the same order. "title" is the name of the dish the way ${name} people say it; keep the sound of a dish name that has no ${name} name. "foods" are the names of the foods, one for each, in the same order.`,
+      schema: obj({ title: { type: 'string' }, about: { type: 'string' }, foods: { type: 'array', items: { type: 'string' } }, steps: { type: 'array', items: { type: 'string' } } }),
       most: 3500,
+      late: 12,
       heat: 0.2 + go * 0.2,
-      messages: [{ role: 'user', content: JSON.stringify({ title: from[0], about: from[1], steps: en }) }],
+      messages: [{ role: 'user', content: JSON.stringify({ title: from[0], about: from[1], foods: dish.ingredients.map((i) => i.name), steps: en }) }],
     });
+    const said = list(j.foods, 40).map((s) => even(text(s, 60), lang));
+    // Only a help: without them the app shows the English names of the foods that it does not know.
+    if (said.length === dish.ingredients.length) foods = said.map((s) => (strange(s, lang) ? '' : s));
     const steps = list(j.steps, 40);
     // A step too many or too few would put the timers in the wrong place.
     if (steps.length !== en.length) continue;
@@ -107,6 +138,7 @@ Keep every amount, time and flame level. Give exactly one step for each step, in
     ...dish,
     titles: { ...dish.titles, [lang]: dish.titles[lang] || title || dish.titles.en },
     why: { ...dish.why, [lang]: why },
+    ingredients: dish.ingredients.map((i, n) => (foods[n] ? { ...i, names: { ...i.names, [lang]: foods[n] } } : i)),
     steps: { ...dish.steps, [lang]: steps.map((s, i) => ({ text: s, minutes: dish.steps.en[i].minutes })) },
   };
 }
@@ -119,11 +151,11 @@ A good recipe here:
 - is a real regional dish, or a new one that an experienced cook would call sensible. Never force foods together that do not belong together: leave them out and list them in not_used.
 - is cooked the way it is cooked in the region it comes from, with what an Indian kitchen has: a kadai, a tawa, a pressure cooker, a mixer, a damp cloth. No oven, parchment or food processor unless the dish needs it.
 - uses mostly what they have. Salt, oil, turmeric, chilli powder, cumin, mustard seeds and pepper are always at home.
-- lists every food that the steps use, salt, oil and water included, each once, by its plain English name: "jowar flour", never "jonna pindi". Flour, dal, rice, vegetables and meat in g, liquids in ml, spices in tsp or tbsp, and only things that are counted, such as eggs or green chillies, in pc.
+- lists every food that the steps use, salt, oil and water included, each once, by its plain English name: "jowar flour", never "jonna pindi". Flour, dal, rice, nuts, vegetables and meat in g, liquids in ml, and only things that are counted, such as eggs or green chillies, in pc. tsp and tbsp are only for spices, salt, oil and other small amounts.
 - has 5 to 9 steps of one to three short sentences, with the flame level and what to look, smell or listen for. A step has timer_minutes only when a timer helps, otherwise 0.
 - is safe: chicken, egg, fish, rajma and similar foods are fully cooked, and a step says how to tell.
 - never has a food that someone at home is allergic to or does not eat, not even as optional.
-Quantities are for ${people} servings; check that they are enough for that many people. Nutrition and cost are per serving, with cost in Indian rupees at normal shop prices. meals has tiffin only when it still tastes good four hours after packing.
+Quantities are for ${people} servings. One person eats about 60 to 80 g of dry rice, flour or millet, 30 to 40 g of dry dal, and 100 to 150 g of vegetables, paneer or meat; multiply by ${people} and check that nobody stays hungry. Nutrition and cost are per serving, with cost in Indian rupees at normal shop prices. meals has tiffin only when it still tastes good four hours after packing.
 
 "title" is the name of the dish alone, without brackets. "why" says in one or two sentences what it is and why it is good.
 "cuisine" is the region: a state when it belongs to one (a dish of Telugu homes is Andhra or Telangana); South Indian, North Indian or Indian only when it belongs to none; Global for other countries.
@@ -144,21 +176,37 @@ const notThese = (q) => (q.known.length ? `They already have recipes for these, 
 /** One new dish, in English and in [q.lang]. */
 export async function makeDish(env, bill, q) {
   const wish = text(q.text, 600);
-  const j = await ask(env, bill, {
-    system: COOK(q.people),
-    schema: dishSchema,
-    most: 3500,
-    heat: 0.6,
-    messages: [
-      {
-        role: 'user',
-        content: [home(q), notThese(q), wish ? `What they asked for: ${wish}` : 'Surprise them with one dish they will not know yet.', 'Create the recipe.']
-          .filter(Boolean)
-          .join('\n\n'),
-      },
-    ],
-  });
-  return spoken(env, bill, fromAi(j, q.people), q.lang);
+  let best;
+  for (let go = 0; go < 2; go++) {
+    const j = await ask(env, bill, {
+      system: COOK(q.people),
+      schema: dishSchema,
+      most: 3500,
+      heat: 0.6,
+      messages: [
+        {
+          role: 'user',
+          content: [
+            home(q),
+            notThese(q),
+            wish ? `What they asked for: ${wish}` : 'Surprise them with one dish they will not know yet.',
+            go > 0 ? `Your last recipe had far too little food for ${q.people} people. Give every amount in the right unit.` : '',
+            'Create the recipe.',
+          ]
+            .filter(Boolean)
+            .join('\n\n'),
+        },
+      ],
+    });
+    const dish = fromAi(j, q.people);
+    if (!best || portion(dish) > portion(best)) best = dish;
+    // A chutney or a sweet can be small, a meal can't. Drinks are mostly water.
+    if (best.looks === 'glass' || portion(best) >= (best.meals.every((m) => m === 'snack') ? 25 : 50)) break;
+  }
+  // Only food they have or asked for is worth a word. What nobody here eats is not "left out".
+  const theirs = `${q.have.join(' ')} ${q.useFirst.join(' ')} ${wish}`.toLowerCase();
+  best.notUsed = best.notUsed.filter((n) => theirs.includes(n.toLowerCase().replace(/s$/, '')));
+  return spoken(env, bill, best, q.lang);
 }
 
 /** The same dish, changed in a way the person chose. */
@@ -171,7 +219,7 @@ export async function rework(env, bill, q) {
     messages: [
       {
         role: 'user',
-        content: `${home(q)}\n\nRework this dish: ${text(q.text, 300)}\nKeep what makes it recognisable, and say in "why" what the main changes are.\n\n${text(JSON.stringify(q.dish ?? {}), 7000)}`,
+        content: `${home(q)}\n\nRework this dish: ${text(q.text, 300)}\nKeep what makes it recognisable, and say in "why" what the main changes are.\n\n${text(JSON.stringify(q.dish ?? {}, (k, v) => (k === 'names' ? undefined : v)), 7000)}`,
       },
     ],
   });
@@ -197,38 +245,55 @@ const CORNERS = [
 ];
 const some = (l, n) => l.map((v) => [Math.random(), v]).sort((a, b) => a[0] - b[0]).slice(0, n).map(([, v]) => v);
 
-/** Names of dishes to choose from: quick and cheap, the recipe comes later. */
+/** New dishes to choose from. First only names, which is quick, without those the app has; then a line about each. */
 export async function ideas(env, bill, q) {
   const local = q.lang !== 'en', name = LANGUAGE[q.lang], wish = text(q.text, 400);
+  const fresh = [], no = [...q.known];
+  for (let go = 0; go < 2 && fresh.length < 4; go++) {
+    const j = await ask(env, bill, {
+      system: `You know the food of every corner of India. CookGenie, a kitchen app, already has more than 550 recipes, among them the well known dishes of every state. Name sixteen dishes that are not among them: real village, community, temple, tribal, coastal or seasonal dishes that even a good home cook from another state has probably never heard of. Nothing that restaurants or cookbooks usually have. Only names that people really use for a dish, never a description such as "spiced millet porridge", and only when you are sure what the dish is. They must suit everyone in the household.
+"names" are full names in English letters, without brackets, explanations or words such as tribal, temple and village. Each has two to four words that tell one dish from all others, the way "Natu kodi pulusu" and "Kutchi dabeli" do.`,
+      schema: obj({ names: { type: 'array', items: { type: 'string' } } }),
+      most: 500,
+      late: 7,
+      heat: 0.9,
+      messages: [
+        {
+          role: 'user',
+          // What is in the kitchen is left out: with it, every idea is made of the same few foods.
+          content: [
+            home({ ...q, have: [] }),
+            no.length ? `Not these, nor anything like them: ${no.slice(-90).join(', ')}.` : '',
+            wish ? `They asked for this, and every name must fit it: ${wish}` : `Look this time in ${some(CORNERS, 6).join(', ')}.`,
+          ]
+            .filter(Boolean)
+            .join('\n\n'),
+        },
+      ],
+    });
+    for (const n of list(j.names, 20).map((s) => plain(text(s, 80))).filter(Boolean)) {
+      if (among(n, BOOK) || among(n, q.known) || among(n, fresh)) no.push(n);
+      else fresh.push(n);
+    }
+  }
+  if (fresh.length === 0) throw new Stop('busy', 503);
   const j = await ask(env, bill, {
-    system: `You suggest dishes in CookGenie, a kitchen app used mostly by Indian families that already has more than 550 well known recipes. Suggest six different dishes that even a good home cook from another state has probably never heard of: real village, community, temple, tribal, coastal or seasonal dishes of India, or a new dish that an experienced cook would call sensible. Nothing that every restaurant or cookbook has. Only name a real dish when you are sure what it is and where it comes from; otherwise describe a new one. They must suit everyone in the household. Never force foods together that do not belong together.
-"title" is the name in English letters, without brackets. ${local ? `"title_local" is the same name the way people say it in ${name}, in its own script. ` : ''}"about" is one short sentence in simple, natural ${name}: the main foods in it, how it is made and where it is from. ${local ? `Only ${name} letters in "title_local" and "about".` : ''}`,
+    system: `You suggest dishes in CookGenie, a kitchen app used mostly by Indian families. You get names of dishes. Choose the six best for this household and for what they asked, and leave out any that doesn't fit what they asked for, that you can't describe with certainty, that doesn't suit someone at home, or that is only another name for an everyday dish.
+"title" is the name as given. ${local ? `"title_local" is the same name the way people say it in ${name}, in its own script. ` : ''}"about" is one short sentence in simple, natural ${name}: the main foods in it, how it is made and where it is from. ${local ? `Only ${name} letters in "title_local" and "about".` : ''}`,
     schema: obj({
       ideas: {
         type: 'array',
         items: obj({ title: { type: 'string' }, ...(local ? { title_local: { type: 'string' } } : {}), about: { type: 'string' } }),
       },
     }),
-    most: 1200,
-    heat: 0.8,
-    messages: [
-      {
-        role: 'user',
-        // What is in the kitchen is left out: with it, every idea is made of the same few foods.
-        content: [
-          home({ ...q, have: [] }),
-          notThese(q),
-          wish ? `What they asked for: ${wish}` : '',
-          `If they named no region, food or kind of dish, look this time in ${some(CORNERS, 5).join(', ')}, and add one new dish of your own.`,
-        ]
-          .filter(Boolean)
-          .join('\n\n'),
-      },
-    ],
+    most: 1400,
+    late: 8,
+    heat: 0.4,
+    messages: [{ role: 'user', content: [home({ ...q, have: [] }), wish ? `What they asked for: ${wish}` : '', `The names: ${fresh.slice(0, 12).join(', ')}.`].filter(Boolean).join('\n\n') }],
   });
   const found = list(j.ideas, 8)
     .map((i) => ({ title: plain(text(i?.title, 80)), local: plain(even(text(i?.title_local, 80), q.lang)), about: even(text(i?.about, 300), q.lang) }))
-    .filter((i) => i.title !== '' && i.about !== '')
+    .filter((i) => i.title !== '' && i.about !== '' && !among(i.title, BOOK))
     .map((i) => ({ ...i, local: i.local || i.title, odd: local && (strange(i.about, q.lang) || strange(i.local, q.lang)) }));
   if (found.length === 0) throw new Stop('busy', 503);
   // Ideas with a stray word in them only when there is nothing better.

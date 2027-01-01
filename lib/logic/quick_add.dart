@@ -48,18 +48,39 @@ String? findIngredient(String text) {
   if (_different.any(n.contains)) return null;
   // Longest known name that appears as whole words: "fresh red tomatoes".
   String? best;
-  var len = 0;
+  var found = '', len = 0;
   final padded = ' $n ';
   for (final e in _names.entries) {
     if (e.key.length > len && e.key.length > 2 && padded.contains(' ${e.key} ')) {
       best = e.value;
+      found = e.key;
       len = e.key.length;
     }
+  }
+  // A banana leaf is not a banana, and fish sauce is not fish.
+  final known = found.split(' ');
+  for (final w in n.split(' ')) {
+    if (known.contains(w)) continue;
+    if (_leaf.contains(w) ? !_leafy.contains(best) : _otherPart.contains(w) && !_seedy.contains(best)) return null;
   }
   return best;
 }
 
+const _leaf = {'leaf', 'leaves', 'ఆకు', 'ఆకులు', 'पत्ता', 'पत्ते', 'पत्तियां', 'இலை', 'இலைகள்', 'ಎಲೆ', 'ಎಲೆಗಳು'};
+const _otherPart = {
+  'flower', 'flowers', 'blossom', 'blossoms', 'stem', 'stems', 'seed', 'seeds', 'shell', 'chips', 'noodles', 'paper', //
+  'starch', 'wine', 'sauce', 'ketchup', 'water', 'పువ్వు', 'పూలు', 'గింజలు', 'फूल', 'बीज', 'பூ', 'விதை', 'ಹೂವು', 'ಬೀಜ',
+};
+
+/// Here the leaves, or the seeds, are what people buy.
+const _leafy = {
+  'spinach', 'cabbage', 'coriander', 'mint', 'methi', 'gongura', 'curry_leaf', 'bay_leaf', 'kasuri_methi', 'tea', //
+  'taro_leaf', 'amaranth', 'mustard_greens', 'dill', 'lettuce', 'spring_onion',
+};
+const _seedy = {'cardamom', 'black_cardamom', 'pomegranate', 'cumin', 'mustard', 'fennel', 'sesame', 'nigella', 'ajwain', 'poppy'};
+
 const _different = [
+  'corn flakes',
   'oat milk',
   'rice milk',
   'almond milk',

@@ -42,6 +42,7 @@ Recipe rec(String id) => builtInRecipes.firstWhere((r) => r.id == id);
 /// What the answer must contain. "@" stands for dishes, "-" for no answer.
 const questions = <String, List<(String, String)>>{
   'en': [
+    ('Can I freeze cooked rajma?', '-'),
     ('What can I cook now?', '@You have everything'),
     ('what can I make with tomato and potato', '@'),
     ('What can I do with spinach?', '@'),
@@ -90,6 +91,7 @@ const questions = <String, List<(String, String)>>{
     ('tell me a joke', '-'),
   ],
   'te': [
+    ('వండిన పప్పు ఫ్రీజర్లో పెట్టవచ్చా?', '-'),
     ('ఇప్పుడు ఏం వండాలి?', '@అన్నీ ఉన్నాయి'),
     ('టమాటాతో ఏం చేయవచ్చు?', '@'),
     ('పాలకూర తో ఏం చేయవచ్చు?', '@'),
@@ -111,6 +113,7 @@ const questions = <String, List<(String, String)>>{
     ('em vandali ippudu', '@'),
   ],
   'hi': [
+    ('पकी दाल फ्रीजर में रख सकते हैं?', '-'),
     ('अभी क्या बनाऊँ?', '@'),
     ('टमाटर और आलू से क्या बना सकते हैं', '@'),
     ('नाश्ते में क्या बनाएँ', '@'),
@@ -125,6 +128,7 @@ const questions = <String, List<(String, String)>>{
     ('अगला त्योहार कौन सा है', '@'),
   ],
   'ta': [
+    ('சமைத்த பருப்பை ஃப்ரீசரில் வைக்கலாமா?', '-'),
     ('இப்போ என்ன சமைக்கலாம்?', '@'),
     ('தக்காளியில் என்ன செய்யலாம்', '@'),
     ('காலை உணவுக்கு என்ன செய்யலாம்', '@'),
@@ -137,6 +141,7 @@ const questions = <String, List<(String, String)>>{
     ('முட்டை இருக்கா', '8'),
   ],
   'kn': [
+    ('ಬೇಯಿಸಿದ ಬೇಳೆ ಫ್ರೀಜರ್ನಲ್ಲಿ ಇಡಬಹುದೇ?', '-'),
     ('ಈಗ ಏನು ಮಾಡಲಿ?', '@'),
     ('ಟೊಮೆಟೊದಿಂದ ಏನು ಮಾಡಬಹುದು', '@'),
     ('ಬೆಳಗ್ಗೆ ತಿಂಡಿಗೆ ಏನು ಮಾಡಲಿ', '@'),
