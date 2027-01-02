@@ -1,14 +1,19 @@
 # CookGenie
 
+## ▶ Open the app: [cookgenie.pages.dev](https://cookgenie.pages.dev)
+
+It runs in the browser on a phone, tablet or computer, with nothing to install. The Android app is not in the Play Store
+yet; [For developers](#for-developers) says how to build it.
+
 **Cook with what you have.** CookGenie is a kitchen app for Indian homes, in English, Telugu, Hindi, Tamil and
 Kannada. It knows what is in your kitchen, suggests what to cook before food goes bad, plans the week, and lists
 only what you need to buy.
 
 No ads, and no account needed: signing in with a mail address only adds a backup. Everything works offline except
 Genie, sign-in and backup, barcode lookup and, on some phones, speech. Version 1.3.0, for Android 7.0 and newer, and
-for browsers on a phone, tablet or computer: **[cookgenie.pages.dev](https://cookgenie.pages.dev)**
+for browsers.
 
-![Kitchen, Cook, regions and a recipe](docs/screens.jpg)
+[![Kitchen, Cook, regions and a recipe](docs/screens.jpg)](https://cookgenie.pages.dev)
 
 ## What it does
 
