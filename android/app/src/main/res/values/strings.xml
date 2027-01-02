@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_about">Today\'s meals and what to use first</string>
+    <string name="widget_sample_title">Today</string>
+    <string name="widget_sample_meals">Breakfast: Pesarattu\nLunch: Tomato dal\nDinner: Chapati, okra fry</string>
+    <string name="widget_sample_soon">Use first: Spinach, curd</string>
+</resources>

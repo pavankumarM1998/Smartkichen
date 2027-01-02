@@ -1,0 +1,42 @@
+{
+  "name": "CookGenie",
+  "short_name": "CookGenie",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7B02E",
+  "theme_color": "#0A7D55",
+  "description": "Cook what you have, waste less, plan the week. In English, Telugu, Hindi, Tamil and Kannada.",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/Icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/",
+  "scope": "/",
+  "lang": "en",
+  "categories": [
+    "food",
+    "lifestyle"
+  ]
+}

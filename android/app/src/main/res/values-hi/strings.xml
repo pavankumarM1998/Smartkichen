@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_about">आज का खाना और पहले क्या इस्तेमाल करें</string>
+    <string name="widget_sample_title">आज</string>
+    <string name="widget_sample_meals">नाश्ता: पोहा\nदोपहर: दाल तड़का\nरात: रोटी, भिंडी मसाला</string>
+    <string name="widget_sample_soon">पहले इस्तेमाल करें: पालक, दही</string>
+</resources>

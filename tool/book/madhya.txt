@@ -1,0 +1,215 @@
+# bhutte_kees | Madhya Pradesh | bs | 1 15 20 4 | bowl | F0C044
+T Bhutte ka kees | భుట్టే కా కీస్ (మొక్కజొన్న) | भुट्टे का कीस | புட்டே கா கீஸ் (மக்காச்சோளம்) | ಭುಟ್ಟೆ ಕಾ ಕೀಸ್ (ಮೆಕ್ಕೆಜೋಳ)
+= corn 5 pc; milk 250 ml; green_chilli 4 pc; ginger 10 g; mustard 1 tsp; cumin 1 tsp; hing 0.1 tsp; turmeric 0.25 tsp; sugar 1 tsp; coconut 0.1 pc; lemon 1 pc; coriander 15 g; ghee 4 tbsp; salt 1.25 tsp
+! Grate the corn off the cobs, or grind the kernels coarsely. | మొక్కజొన్న కండెలు తురమండి, లేదా గింజలు కచ్చాపచ్చాగా రుబ్బండి. | भुट्टे कद्दूकस करें, या दाने दरदरे पीसें। | சோளக் கதிரைத் துருவவும், அல்லது முத்துகளைக் கொரகொரப்பாக அரைக்கவும். | ಜೋಳದ ತೆನೆ ತುರಿಯಿರಿ, ಅಥವಾ ಕಾಳು ತರಿತರಿಯಾಗಿ ರುಬ್ಬಿ.
+temper ghee > mustard,cumin,hing,green_chilli
+! Add the corn, ginger and turmeric and fry until the raw smell goes and the ghee comes out. @8l | మొక్కజొన్న, అల్లం, పసుపు వేసి పచ్చివాసన పోయి నెయ్యి తేలే వరకు వేయించండి. | भुट्टा, अदरक और हल्दी डालकर कच्ची महक जाने और घी छूटने तक भूनें। | சோளம், இஞ்சி, மஞ்சள் சேர்த்து, பச்சை வாசனை போய் நெய் பிரியும் வரை வதக்கவும். | ಜೋಳ, ಶುಂಠಿ, ಅರಿಶಿನ ಹಾಕಿ ಹಸಿ ವಾಸನೆ ಹೋಗಿ ತುಪ್ಪ ಬಿಡುವವರೆಗೆ ಹುರಿಯಿರಿ.
+! Pour in the milk with the sugar and salt and stir until it is soft and thick. @9l | పాలు, పంచదార, ఉప్పు వేసి మెత్తగా చిక్కబడే వరకు కలపండి. | दूध, चीनी और नमक डालकर नरम और गाढ़ा होने तक चलाएँ। | பால், சர்க்கரை, உப்பு சேர்த்து மென்மையாகக் கெட்டியாகும் வரை கிளறவும். | ಹಾಲು, ಸಕ್ಕರೆ, ಉಪ್ಪು ಹಾಕಿ ಮೃದುವಾಗಿ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಕಲಕಿ.
+top coconut,coriander,lemon
+* Indore's Sarafa bazaar sells jewels by day and this by night. | ఇండోర్ సరాఫా బజార్ పగలు నగలు, రాత్రి ఇది అమ్ముతుంది. | इंदौर का सराफ़ा दिन में गहने बेचता है और रात में यह। | இந்தூரின் சராஃபா பஜாரில் பகலில் நகை, இரவில் இது. | ಇಂದೋರ್‌ನ ಸರಾಫಾ ಬಜಾರ್ ಹಗಲು ಒಡವೆ, ರಾತ್ರಿ ಇದನ್ನು ಮಾರುತ್ತದೆ.
+# indori_poha | Madhya Pradesh | bs | 1 10 15 4 | bowl | EDCB4E
+T Indori poha | ఇండోరీ పోహా | इंदौरी पोहा | இந்தோரி போஹா | ಇಂದೋರಿ ಪೋಹಾ
+= poha 300 g; onion 2 pc; green_chilli 3 pc; peas 60 g; mustard 1 tsp; fennel 1.5 tsp; coriander_seed 1 tsp; turmeric 0.5 tsp; curry_leaf 8 pc; sugar 2 tsp; lemon 1 pc; sev 80 g; pomegranate 50 g ?; coriander 15 g; oil 3 tbsp; salt 1.25 tsp
+! Rinse the poha in a sieve and toss it with the turmeric, sugar and salt. ~10 | అటుకులు జల్లెడలో కడిగి, పసుపు, పంచదార, ఉప్పు కలపండి. | पोहा छलनी में धोकर हल्दी, चीनी और नमक मिलाएँ। | அவலைச் சல்லடையில் கழுவி, மஞ்சள், சர்க்கரை, உப்பு கலக்கவும். | ಅವಲಕ್ಕಿಯನ್ನು ಜರಡಿಯಲ್ಲಿ ತೊಳೆದು, ಅರಿಶಿನ, ಸಕ್ಕರೆ, ಉಪ್ಪು ಬೆರೆಸಿ.
+temper oil > mustard,fennel,coriander_seed,curry_leaf
+soft onion,green_chilli,peas @4m
+toss poha
+! Now steam it: cover and set the pan over a pot of boiling water, so that the poha stays soft for an hour. @7l | ఇప్పుడు ఆవిరి పట్టండి: మూతపెట్టి మరిగే నీళ్ళ గిన్నెపై పెట్టండి, గంటసేపు మెత్తగా ఉంటుంది. | अब भाप दें: ढककर उबलते पानी के बर्तन पर रखें, पोहा घंटे भर नरम रहेगा। | இப்போது ஆவியில் வைக்கவும்: மூடி, கொதிக்கும் நீர்ப் பாத்திரத்தின் மேல் வைத்தால் ஒரு மணி நேரம் மென்மையாக இருக்கும். | ಈಗ ಆವಿ ಕೊಡಿ: ಮುಚ್ಚಿ ಕುದಿಯುವ ನೀರಿನ ಪಾತ್ರೆಯ ಮೇಲೆ ಇಡಿ, ಒಂದು ಗಂಟೆ ಮೃದುವಾಗಿರುತ್ತದೆ.
+top sev,coriander,lemon
+serve jalebi,tea
+* Poha with a hot jalebi, in the same mouthful. Indore is right about this. | పోహాతో వేడి జిలేబీ, ఒకే ముద్దలో. ఇండోర్ వాళ్ళు చెప్పింది నిజమే. | पोहे के साथ गरम जलेबी, एक ही कौर में। इंदौर सही कहता है। | போஹாவுடன் சூடான ஜிலேபி, ஒரே வாயில். இந்தூர் சொல்வது சரிதான். | ಪೋಹಾ ಜೊತೆ ಬಿಸಿ ಜಿಲೇಬಿ, ಒಂದೇ ತುತ್ತಿನಲ್ಲಿ. ಇಂದೋರ್ ಹೇಳುವುದು ಸರಿ.
+# dal_bafla | Madhya Pradesh | ld | 2 25 50 5 | curry | C98A34
+T Dal bafla | దాల్ బాఫ్లా | दाल बाफला | தால் பாஃப்லா | ದಾಲ್ ಬಾಫ್ಲಾ
+= atta 350 g; maize_flour 100 g; curd 60 g; ajwain 1 tsp; turmeric 0.75 tsp; ghee 8 tbsp; toor 220 g; tomato 2 pc; ginger 10 g; green_chilli 3 pc; mustard 0.5 tsp; cumin 1 tsp; red_chilli 3 pc; hing 0.1 tsp; chilli_powder 1 tsp; coriander 15 g; salt 2.5 tsp
+! Mix the atta, maize flour, curd, ajwain, half the turmeric, a teaspoon of salt and three spoons of ghee and knead a firm dough. ~20 | గోధుమ పిండి, మొక్కజొన్న పిండి, పెరుగు, వాము, సగం పసుపు, చెంచాడు ఉప్పు, మూడు చెంచాల నెయ్యి కలిపి గట్టి పిండి చేయండి. | गेहूँ का आटा, मक्के का आटा, दही, अजवाइन, आधी हल्दी, एक छोटा चम्मच नमक और तीन चम्मच घी मिलाकर कड़ा आटा गूँधें। | கோதுமை மாவு, சோள மாவு, தயிர், ஓமம், பாதி மஞ்சள், ஒரு டீஸ்பூன் உப்பு, மூன்று ஸ்பூன் நெய் சேர்த்துக் கெட்டியாகப் பிசையவும். | ಗೋಧಿ ಹಿಟ್ಟು, ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು, ಮೊಸರು, ಓಮ, ಅರ್ಧ ಅರಿಶಿನ, ಒಂದು ಟೀ ಚಮಚ ಉಪ್ಪು, ಮೂರು ಚಮಚ ತುಪ್ಪ ಹಾಕಿ ಗಟ್ಟಿಯಾಗಿ ನಾದಿ.
+! Shape balls and boil them in water until they float, then drain. @14m | ఉండలు చేసి నీళ్ళలో తేలే వరకు ఉడికించి తీయండి. | गोले बनाकर पानी में तैरने तक उबालें, फिर निथारें। | உருண்டை பிடித்து, நீரில் மிதக்கும் வரை வேக வைத்து வடிக்கவும். | ಉಂಡೆ ಮಾಡಿ, ನೀರಿನಲ್ಲಿ ತೇಲುವವರೆಗೆ ಬೇಯಿಸಿ ಬಸಿಯಿರಿ.
+! Bake them at 200 °C or in a covered pan, turning, until brown and cracked. @25m | 200 °C లో లేదా మూత పెనంలో తిప్పుతూ ఎర్రగా పగిలే వరకు కాల్చండి. | 200 °C पर या ढके बर्तन में घुमाते हुए भूरा और फटने तक सेंकें। | 200 °C-இல் அல்லது மூடிய சட்டியில் திருப்பி, பழுப்பாகி வெடிக்கும் வரை சுடவும். | 200 °C ನಲ್ಲಿ ಅಥವಾ ಮುಚ್ಚಿದ ಬಾಣಲೆಯಲ್ಲಿ ತಿರುಗಿಸುತ್ತಾ, ಕಂದಾಗಿ ಬಿರಿಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+pressure toor,tomato,ginger,green_chilli,turmeric,salt ^4/3 @11m
+pour ghee > mustard,cumin,red_chilli,hing,chilli_powder
+finish coriander
+! Break the baflas, drown them in the rest of the ghee and pour the dal over. | బాఫ్లాలు చిదిమి, మిగతా నెయ్యి పోసి, పైన పప్పు పోయండి. | बाफले तोड़ें, बचे घी में डुबोएँ और ऊपर दाल डालें। | பாஃப்லாக்களை உடைத்து, மீதி நெய் ஊற்றி, மேலே பருப்பு ஊற்றவும். | ಬಾಫ್ಲಾ ಮುರಿದು, ಉಳಿದ ತುಪ್ಪ ಹಾಕಿ, ಮೇಲೆ ಬೇಳೆ ಸುರಿಯಿರಿ.
+serve gchutney,laddus
+* Bati's softer cousin: boiled first, baked after. | బాటీకి మెత్తటి తమ్ముడు: ముందు ఉడికించి, తర్వాత కాలుస్తారు. | बाटी का नरम भाई: पहले उबला, फिर सिका। | பாட்டியின் மென்மையான தம்பி: முதலில் வேக வைத்து, பிறகு சுடுவது. | ಬಾಟಿಯ ಮೃದು ತಮ್ಮ: ಮೊದಲು ಬೇಯಿಸಿ, ನಂತರ ಸುಡುವುದು.
+# khopra_patties | Madhya Pradesh | s | 2 25 20 5 | dry | C6863A
+T Indori khopra patties | ఇండోరీ కొబ్బరి ప్యాటీస్ | इंदौरी खोपरा पैटीज़ | இந்தோரி தேங்காய் பேட்டீஸ் | ಇಂದೋರಿ ಕೊಬ್ಬರಿ ಪ್ಯಾಟೀಸ್
+= potato 6 pc; coconut 0.6 pc; cashew 20 g; raisin 20 g; green_chilli 3 pc; ginger 10 g; coriander 15 g; lemon 1 pc; sugar 1 tsp; maize_flour 3 tbsp; oil 300 ml; salt 1.5 tsp
+boil potato @14m
+! Mash the potatoes smooth with the maize flour and salt. | ఆలూ, మొక్కజొన్న పిండి, ఉప్పు నున్నగా మెదపండి. | आलू को मक्के के आटे और नमक के साथ चिकना मसलें। | உருளையைச் சோள மாவு, உப்புடன் மிருதுவாக மசிக்கவும். | ಆಲೂವನ್ನು ಮೆಕ್ಕೆಜೋಳದ ಹಿಟ್ಟು, ಉಪ್ಪಿನೊಂದಿಗೆ ನುಣುಪಾಗಿ ಹಿಸುಕಿ.
+stuffing coconut,cashew,raisin,green_chilli,ginger,coriander,lemon,sugar
+! Wrap a spoon of filling in potato and roll into a smooth ball. | చెంచా పూర్ణాన్ని ఆలూలో చుట్టి నున్నటి ఉండ చేయండి. | एक चम्मच भरावन आलू में लपेटकर चिकना गोला बनाएँ। | ஒரு ஸ்பூன் பூரணத்தை உருளையில் பொதிந்து மிருதுவான உருண்டையாக்கவும். | ಒಂದು ಚಮಚ ಹೂರಣವನ್ನು ಆಲೂನಲ್ಲಿ ಸುತ್ತಿ ನುಣುಪಾದ ಉಂಡೆ ಮಾಡಿ.
+deepfry oil @10h
+serve gchutney,ichutney
+* A crack in the ball lets the oil in. Seal it like a letter. | ఉండలో పగులు ఉంటే నూనె లోపలికి వెళ్తుంది. బాగా మూయండి. | गोले में दरार हो तो तेल अंदर जाता है। अच्छी तरह बंद करें। | உருண்டையில் விரிசல் இருந்தால் எண்ணெய் உள்ளே போகும். நன்றாக மூடவும். | ಉಂಡೆಯಲ್ಲಿ ಬಿರುಕಿದ್ದರೆ ಎಣ್ಣೆ ಒಳಗೆ ಹೋಗುತ್ತದೆ. ಚೆನ್ನಾಗಿ ಮುಚ್ಚಿ.
+# garadu | Madhya Pradesh | s | 1 15 25 4 | dry | B9793A
+T Garadu (crisp yam chaat) | గరాడూ (కంద చాట్) | गराडू | கராடு (சேனை சாட்) | ಗರಾಡು (ಗೆಣಸು ಚಾಟ್)
+= yam 600 g; amchur 1.5 tsp; chilli_powder 1 tsp; cumin 1.5 tsp; pepper 0.5 tsp; lemon 1 pc; oil 300 ml; salt 1.25 tsp
+roastpowder cumin,pepper @2l
+cube yam
+! Fry the yam on a low flame until soft and take it out. @11l | కంద ముక్కలు సన్నని మంటపై మెత్తబడే వరకు వేయించి తీయండి. | गराडू को धीमी आँच पर नरम होने तक तलकर निकालें। | சேனையைச் சிறு தீயில் மென்மையாகும் வரை வறுத்து எடுக்கவும். | ಗೆಣಸನ್ನು ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಮೃದುವಾಗುವವರೆಗೆ ಹುರಿದು ತೆಗೆಯಿರಿ.
+! Fry a second time in very hot oil until crisp all over. @4h | బాగా వేడి నూనెలో రెండోసారి కరకరలాడే వరకు వేయించండి. | बहुत गरम तेल में दोबारा चारों ओर कुरकुरा तलें। | மிகச் சூடான எண்ணெயில் இரண்டாம் முறை மொறுமொறுப்பாக வறுக்கவும். | ತುಂಬಾ ಬಿಸಿ ಎಣ್ಣೆಯಲ್ಲಿ ಎರಡನೇ ಸಲ ಗರಿಗರಿಯಾಗಿ ಹುರಿಯಿರಿ.
+! Toss at once with the ground spices, amchur, chilli powder, salt and lemon juice. | వెంటనే మసాలా పొడి, ఆమ్‌చూర్, కారం, ఉప్పు, నిమ్మరసం కలపండి. | तुरंत पिसा मसाला, अमचूर, लाल मिर्च, नमक और नींबू रस मिलाएँ। | உடனே அரைத்த மசாலா, ஆம்சூர், மிளகாய்த்தூள், உப்பு, எலுமிச்சைச் சாறு கலக்கவும். | ತಕ್ಷಣ ಪುಡಿ ಮಸಾಲೆ, ಆಮ್‌ಚೂರ್, ಖಾರ, ಉಪ್ಪು, ನಿಂಬೆರಸ ಬೆರೆಸಿ.
+* itchy
+# indori_sabudana | Madhya Pradesh | bs | 1 15 15 4 | bowl | F3EBDA
+T Indori sabudana khichdi | ఇండోరీ సగ్గుబియ్యం ఖిచ్డీ | इंदौरी साबूदाना खिचड़ी | இந்தோரி ஜவ்வரிசி கிச்சடி | ಇಂದೋರಿ ಸಾಬಕ್ಕಿ ಖಿಚಡಿ
+= sabudana 250 g; peanut 80 g; potato 2 pc; green_chilli 4 pc; cumin 1 tsp; sugar 2 tsp; lemon 1 pc; coriander 15 g; pomegranate 40 g ?; ghee 3 tbsp; salt 1.25 tsp
+! Wash the sabudana, cover with just enough water and leave it until each pearl crushes easily. ~5h | సగ్గుబియ్యం కడిగి, మునిగేంత నీళ్ళు మాత్రమే పోసి, నొక్కితే చితికే వరకు నానబెట్టండి. | साबूदाना धोकर बस डूबने जितना पानी डालें और हर दाना आसानी से दबने तक भिगोएँ। | ஜவ்வரிசியைக் கழுவி, மூழ்கும் அளவு மட்டும் நீர் விட்டு, அழுத்தினால் நசுங்கும் வரை ஊற வைக்கவும். | ಸಾಬಕ್ಕಿ ತೊಳೆದು, ಮುಳುಗುವಷ್ಟೇ ನೀರು ಹಾಕಿ, ಒತ್ತಿದರೆ ಜಜ್ಜುವವರೆಗೆ ನೆನೆಸಿ.
+roast peanut @5l
+coarse peanut
+! Mix the sabudana with the peanuts, sugar, salt, cumin and green chillies. | సగ్గుబియ్యంలో వేరుశనగ పొడి, పంచదార, ఉప్పు, జీలకర్ర, పచ్చిమిర్చి కలపండి. | साबूदाने में मूंगफली, चीनी, नमक, जीरा और हरी मिर्च मिलाएँ। | ஜவ்வரிசியில் வேர்க்கடலை, சர்க்கரை, உப்பு, சீரகம், பச்சை மிளகாய் கலக்கவும். | ಸಾಬಕ್ಕಿಗೆ ಶೇಂಗಾ, ಸಕ್ಕರೆ, ಉಪ್ಪು, ಜೀರಿಗೆ, ಹಸಿಮೆಣಸು ಬೆರೆಸಿ.
+! Steam it over boiling water with the ghee, tossing now and then, until the pearls turn clear. @9m | నెయ్యితో మరిగే నీళ్ళపై ఆవిరిలో, అప్పుడప్పుడు కలుపుతూ, గింజలు పారదర్శకంగా అయ్యే వరకు ఉంచండి. | घी के साथ उबलते पानी की भाप पर, बीच-बीच में चलाते हुए, दाने पारदर्शी होने तक पकाएँ। | நெய்யுடன் கொதிநீரின் ஆவியில், அவ்வப்போது கிளறி, முத்துகள் பளிங்காகும் வரை வைக்கவும். | ತುಪ್ಪದೊಂದಿಗೆ ಕುದಿಯುವ ನೀರಿನ ಆವಿಯಲ್ಲಿ, ಆಗಾಗ ಕಲಕುತ್ತಾ, ಮಣಿಗಳು ಪಾರದರ್ಶಕವಾಗುವವರೆಗೆ ಇಡಿ.
+! Top with crisp fried potato sticks, coriander leaves and lemon juice. | పైన కరకరలాడే ఆలూ పుల్లలు, కొత్తిమీర, నిమ్మరసం వేయండి. | ऊपर कुरकुरे आलू के लच्छे, हरा धनिया और नींबू रस डालें। | மேலே மொறுமொறு உருளைக் குச்சி, கொத்தமல்லி, எலுமிச்சைச் சாறு சேர்க்கவும். | ಮೇಲೆ ಗರಿಗರಿ ಆಲೂ ಕಡ್ಡಿ, ಕೊತ್ತಂಬರಿ, ನಿಂಬೆರಸ ಹಾಕಿ.
+* Steamed, not fried: that is why Indore's never sticks together. | వేయించరు, ఆవిరి పడతారు: అందుకే ఇండోర్‌లో ముద్ద కట్టదు. | तली नहीं, भाप में बनती है: इसीलिए इंदौर वाली कभी नहीं चिपकती। | வறுப்பதில்லை, ஆவியில் வேக வைப்பது: அதனால் ஒட்டாது. | ಹುರಿಯುವುದಿಲ್ಲ, ಆವಿಯಲ್ಲಿ ಬೇಯಿಸುವುದು: ಅದಕ್ಕೇ ಅಂಟುವುದಿಲ್ಲ.
+# indori_shikanji | Madhya Pradesh | s | 1 15 35 5 | glass | F1DDA8
+T Indori shikanji | ఇండోరీ షికంజీ | इंदौरी शिकंजी | இந்தோரி ஷிகஞ்சி | ಇಂದೋರಿ ಶಿಕಂಜಿ
+= milk 1.2 l; curd 250 g; sugar 120 g; saffron 0.1 g; cardamom 5 pc; nutmeg 0.1 pc; almond 20 g; cashew 20 g; raisin 20 g
+! Boil the milk down to a third, scraping the cream back in. @32l | పాలు మీగడ గీకి కలుపుతూ మూడో వంతుకు మరిగించండి. | दूध को मलाई खुरचते हुए एक तिहाई होने तक उबालें। | பாலை ஏட்டை வழித்துக் கலந்தபடி மூன்றில் ஒரு பங்காகக் காய்ச்சவும். | ಹಾಲನ್ನು ಕೆನೆ ಕೆರೆದು ಬೆರೆಸುತ್ತಾ ಮೂರನೇ ಒಂದು ಭಾಗವಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+sweeten sugar,saffron,cardamom,nutmeg
+cool
+! Whisk the curd smooth and beat it into the cold milk with the almonds, cashews and raisins. | పెరుగు నున్నగా గిలకొట్టి, చల్లటి పాలలో బాదం, జీడిపప్పు, ఎండుద్రాక్షతో కలపండి. | दही चिकना फेंटकर ठंडे दूध में बादाम, काजू और किशमिश के साथ मिलाएँ। | தயிரை மிருதுவாக அடித்து, குளிர்ந்த பாலில் பாதாம், முந்திரி, திராட்சையுடன் கலக்கவும். | ಮೊಸರನ್ನು ನುಣುಪಾಗಿ ಕಲಕಿ, ತಣ್ಣನೆಯ ಹಾಲಿಗೆ ಬಾದಾಮಿ, ಗೋಡಂಬಿ, ಒಣದ್ರಾಕ್ಷಿಯೊಂದಿಗೆ ಬೆರೆಸಿ.
+chill ~3h
+* Elsewhere shikanji is lemonade. In Indore it needs a spoon. | వేరేచోట షికంజీ అంటే నిమ్మరసం. ఇండోర్‌లో చెంచా కావాలి. | कहीं और शिकंजी नींबू पानी है। इंदौर में इसके लिए चम्मच चाहिए। | மற்ற இடங்களில் ஷிகஞ்சி எலுமிச்சைச் சாறு. இந்தூரில் கரண்டி வேண்டும். | ಬೇರೆಡೆ ಶಿಕಂಜಿ ಅಂದರೆ ನಿಂಬೆ ಪಾನಕ. ಇಂದೋರ್‌ನಲ್ಲಿ ಚಮಚ ಬೇಕು.
+# indori_kachori | Madhya Pradesh | bs | 2 25 25 5 | dry | C7822E
+T Indori aloo kachori | ఇండోరీ ఆలూ కచోరీ | इंदौरी आलू कचौरी | இந்தோரி ஆலு கச்சோரி | ಇಂದೋರಿ ಆಲೂ ಕಚೋರಿ
+= maida 300 g; ghee 4 tbsp; potato 4 pc; green_chilli 4 pc; ginger 10 g; fennel 1.5 tsp; coriander_seed 1.5 tsp; cumin 1 tsp; amchur 1 tsp; chilli_powder 1 tsp; hing 0.1 tsp; coriander 10 g; oil 350 ml; salt 1.75 tsp
+rub maida > ghee
+stiff maida,salt ~30
+boil potato @13m
+! Crush the fennel, coriander seeds and cumin and mix with the mashed potatoes, green chillies, ginger, amchur, chilli powder, hing and coriander leaves. | సోంపు, ధనియాలు, జీలకర్ర దంచి, చిదిమిన ఆలూ, పచ్చిమిర్చి, అల్లం, ఆమ్‌చూర్, కారం, ఇంగువ, కొత్తిమీరతో కలపండి. | सौंफ, साबुत धनिया और जीरा कूटें और मसले आलू, हरी मिर्च, अदरक, अमचूर, लाल मिर्च, हींग और हरे धनिये के साथ मिलाएँ। | சோம்பு, மல்லி விதை, சீரகம் இடித்து, மசித்த உருளை, பச்சை மிளகாய், இஞ்சி, ஆம்சூர், மிளகாய்த்தூள், பெருங்காயம், கொத்தமல்லியுடன் கலக்கவும். | ಸೋಂಪು, ಧನಿಯಾ, ಜೀರಿಗೆ ಜಜ್ಜಿ, ಹಿಸುಕಿದ ಆಲೂ, ಹಸಿಮೆಣಸು, ಶುಂಠಿ, ಆಮ್‌ಚೂರ್, ಖಾರ, ಇಂಗು, ಕೊತ್ತಂಬರಿಯೊಂದಿಗೆ ಬೆರೆಸಿ.
+fill
+! Press gently into thick rounds with your palm, not a rolling pin. | అప్పడాల కర్రతో కాదు, అరచేతితో మందంగా నొక్కండి. | बेलन से नहीं, हथेली से हल्का दबाकर मोटा गोल करें। | உருளைக் கட்டையால் அல்ல, உள்ளங்கையால் தடிமனாக அழுத்தவும். | ಲಟ್ಟಣಿಗೆಯಿಂದಲ್ಲ, ಅಂಗೈಯಿಂದ ದಪ್ಪಗೆ ಒತ್ತಿ.
+deepsoft oil @20l
+serve ichutney,gchutney
+* Patience makes it puff: cold oil first, high flame never. | ఓపికే దాన్ని పొంగిస్తుంది: తక్కువ వేడి నూనె, పెద్ద మంట వద్దు. | धीरज ही इसे फुलाता है: कम गरम तेल, तेज़ आँच कभी नहीं। | பொறுமைதான் உப்ப வைக்கும்: மிதமான எண்ணெய், பெரிய தீ வேண்டாம். | ತಾಳ್ಮೆಯೇ ಉಬ್ಬಿಸುತ್ತದೆ: ಕಡಿಮೆ ಬಿಸಿ ಎಣ್ಣೆ, ದೊಡ್ಡ ಉರಿ ಬೇಡ.
+# chakki_shaak | Madhya Pradesh | ld | 2 25 30 4 | curry | A8551E
+T Chakki ki shaak (wheat dough curry) | చక్కీ కీ షాక్ | चक्की की शाक | சக்கி கி ஷாக் | ಚಕ್ಕಿ ಕಿ ಶಾಕ್
+= atta 400 g; curd 200 g; onion 2 pc; ginger 10 g; garlic 6 pc; chilli_powder 1.5 tsp; turmeric 0.5 tsp; coriander_powder 2 tsp; cumin 1 tsp; garam_masala 0.5 tsp; coriander 10 g; oil 7 tbsp; salt 2 tsp
+! Knead a stiff atta dough, rest it, then wash it in bowls of water until only the stretchy gluten is left. ~20 | గట్టి గోధుమ పిండి ముద్ద కలిపి ఉంచి, సాగే భాగం మాత్రమే మిగిలే వరకు నీళ్ళలో కడగండి. | कड़ा आटा गूँधकर रखें, फिर पानी में धोएँ जब तक सिर्फ़ लचीला हिस्सा बचे। | கெட்டி மாவு பிசைந்து வைத்து, இழுபடும் பகுதி மட்டும் மிஞ்சும் வரை நீரில் கழுவவும். | ಗಟ್ಟಿ ಹಿಟ್ಟು ನಾದಿ ಇಟ್ಟು, ಎಳೆಯುವ ಭಾಗ ಮಾತ್ರ ಉಳಿಯುವವರೆಗೆ ನೀರಿನಲ್ಲಿ ತೊಳೆಯಿರಿ.
+steam @12h -
+cube dumplings
+! Fry the pieces golden in the oil and take them out. @5m | ముక్కలను నూనెలో ఎర్రగా వేయించి తీయండి. | टुकड़ों को तेल में सुनहरा तलकर निकालें। | துண்டுகளை எண்ணெயில் பொன்னிறமாக வறுத்து எடுக்கவும். | ತುಂಡುಗಳನ್ನು ಎಣ್ಣೆಯಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು ತೆಗೆಯಿರಿ.
+temper oil > cumin -
+onion onion @6m
+raw ggpaste
+spice chilli_powder,turmeric,coriander_powder
+curdcook curd @4l
+boilin hotwater,dumplings,salt ^1.5 @7m
+finish garam_masala,coriander
+serve roti,rice
+* The meat of Malwa's vegetarians, long before anyone said soya. | సోయా రాకముందే మాల్వా శాకాహారుల మాంసం ఇదే. | सोया आने से बहुत पहले मालवा के शाकाहारियों का गोश्त। | சோயா வருவதற்கு முன்பே மால்வா சைவர்களின் இறைச்சி. | ಸೋಯಾ ಬರುವ ಮೊದಲೇ ಮಾಲ್ವಾ ಸಸ್ಯಾಹಾರಿಗಳ ಮಾಂಸ.
+# bhopali_rezala | Madhya Pradesh | ld | 2 20 35 5 | curry | A7B27A
+T Bhopali chicken rezala | భోపాలీ చికెన్ రెజాలా | भोपाली चिकन रिज़ाला | போபாலி சிக்கன் ரெஸாலா | ಭೋಪಾಲಿ ಚಿಕನ್ ರೆಜಾಲಾ
+= chicken 800 g; curd 250 g; coriander 80 g; green_chilli 6 pc; onion 3 pc; ginger 20 g; garlic 10 pc; cashew 30 g; cream 60 ml; clove 4 pc; cardamom 4 pc; cinnamon 1 pc; pepper 0.75 tsp; coriander_powder 2 tsp; lemon 0.5 pc; ghee 5 tbsp; salt 2 tsp
+marinate chicken > curd,ggpaste,salt ~30
+brown ghee > onion @9m
+! Grind the browned onions with the cashews, green chillies and coriander leaves. | వేయించిన ఉల్లి, జీడిపప్పు, పచ్చిమిర్చి, కొత్తిమీర రుబ్బండి. | भूरे प्याज़ को काजू, हरी मिर्च और हरे धनिये के साथ पीसें। | வறுத்த வெங்காயம், முந்திரி, பச்சை மிளகாய், கொத்தமல்லியை அரைக்கவும். | ಹುರಿದ ಈರುಳ್ಳಿ, ಗೋಡಂಬಿ, ಹಸಿಮೆಣಸು, ಕೊತ್ತಂಬರಿ ರುಬ್ಬಿ.
+temper ghee > clove,cardamom,cinnamon,pepper -
+sear chicken @7m
+spice coriander_powder
+pastein ^1
+meat @19l
+finish cream,lemon
+serve roti,rice
+* The Begums of Bhopal ruled for a century, and this green gravy ruled their table. | భోపాల్ బేగంలు వందేళ్ళు పాలించారు, వారి భోజనాన్ని ఈ పచ్చటి గ్రేవీ పాలించింది. | भोपाल की बेगमों ने सौ साल राज किया, और उनके दस्तरख़ान पर इस हरी ग्रेवी ने। | போபால் பேகம்கள் நூறாண்டு ஆண்டார்கள், அவர்கள் மேசையை இந்தப் பச்சைக் குழம்பு ஆண்டது. | ಭೋಪಾಲ್ ಬೇಗಂಗಳು ನೂರು ವರ್ಷ ಆಳಿದರು, ಅವರ ಊಟವನ್ನು ಈ ಹಸಿರು ರಸ ಆಳಿತು.
+# bhopali_korma | Madhya Pradesh | ld | 2 20 55 5 | curry | A8703A
+T Bhopali gosht korma | భోపాలీ గోష్త్ కోర్మా | भोपाली गोश्त कोरमा | போபாலி கோஷ்த் குருமா | ಭೋಪಾಲಿ ಗೋಷ್ತ್ ಕೋರ್ಮಾ
+= mutton 800 g; curd 200 g; onion 5 pc; ginger 20 g; garlic 12 pc; coriander_powder 2 tbsp; chilli_powder 1.5 tsp; clove 6 pc; cardamom 6 pc; cinnamon 1 pc; bay_leaf 1 pc; nutmeg 0.15 pc; almond 25 g; ghee 6 tbsp; salt 2 tsp
+brown ghee > onion @11m
+! Crush the brown onions by hand and grind the almonds with the nutmeg. | వేయించిన ఉల్లి చేత్తో నలిపి, బాదం, జాజికాయ రుబ్బండి. | भूरे प्याज़ हाथ से मसलें, बादाम को जायफल के साथ पीसें। | வறுத்த வெங்காயத்தைக் கையால் நொறுக்கி, பாதாமை ஜாதிக்காயுடன் அரைக்கவும். | ಹುರಿದ ಈರುಳ್ಳಿಯನ್ನು ಕೈಯಿಂದ ಪುಡಿ ಮಾಡಿ, ಬಾದಾಮಿ, ಜಾಯಿಕಾಯಿ ರುಬ್ಬಿ.
+temper ghee > clove,cardamom,cinnamon,bay_leaf -
+sear mutton,ggpaste @9h
+spice coriander_powder,chilli_powder
+curdcook curd @6l
+boilin hotwater,salt ^2.5
+meat @34l
+! Stir in the crushed onions and almond paste and leave on the lowest flame. @8l | నలిపిన ఉల్లి, బాదం ముద్ద కలిపి అతి సన్నని మంటపై ఉంచండి. | मसला प्याज़ और बादाम का पेस्ट मिलाकर सबसे धीमी आँच पर रखें। | நொறுக்கிய வெங்காயம், பாதாம் விழுது கலந்து மிகச் சிறு தீயில் வைக்கவும். | ಪುಡಿ ಈರುಳ್ಳಿ, ಬಾದಾಮಿ ಮಸಾಲೆ ಬೆರೆಸಿ ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಇಡಿ.
+serve roti
+* nextday
+# kadaknath_curry | Madhya Pradesh | ld | 2 20 60 5 | curry | 3E1E12
+T Kadaknath-style country chicken | కడక్‌నాథ్ నాటు కోడి కూర | कड़कनाथ देसी मुर्गा | கடக்நாத் நாட்டுக்கோழிக் குழம்பு | ಕಡಕ್‌ನಾಥ್ ನಾಟಿ ಕೋಳಿ ಸಾರು
+= chicken 900 g; onion 4 pc; garlic 16 pc; ginger 25 g; red_chilli 8 pc; coriander_seed 2 tbsp; pepper 1.5 tsp; cumin 1 tsp; clove 5 pc; cinnamon 1 pc; bay_leaf 2 pc; turmeric 0.75 tsp; tomato 1 pc; coriander 10 g; mustard_oil 6 tbsp; salt 2 tsp
+roastpowder red_chilli,coriander_seed,pepper,cumin,clove,cinnamon @4l
+temper mustard_oil > bay_leaf -
+onion onion @10m
+raw ggpaste
+! Add the chicken with the turmeric and salt and fry until the oil is clear. Black Kadaknath meat, if you find it, stays dark. @11h | చికెన్, పసుపు, ఉప్పు వేసి నూనె తేలే వరకు వేయించండి. నల్లటి కడక్‌నాథ్ దొరికితే ముక్క నల్లగానే ఉంటుంది. | चिकन, हल्दी और नमक डालकर तेल छूटने तक भूनें। काला कड़कनाथ मिले तो गोश्त काला ही रहता है। | சிக்கன், மஞ்சள், உப்பு சேர்த்து எண்ணெய் பிரியும் வரை வதக்கவும். கருப்புக் கடக்நாத் கிடைத்தால் இறைச்சி கருப்பாகவே இருக்கும். | ಚಿಕನ್, ಅರಿಶಿನ, ಉಪ್ಪು ಹಾಕಿ ಎಣ್ಣೆ ಬಿಡುವವರೆಗೆ ಹುರಿಯಿರಿ. ಕಪ್ಪು ಕಡಕ್‌ನಾಥ್ ಸಿಕ್ಕರೆ ಮಾಂಸ ಕಪ್ಪಾಗಿಯೇ ಇರುತ್ತದೆ.
+tomato tomato,gpowder @5m
+boilin hotwater ^3
+meat @30l
+finish coriander
+serve makki,rice
+* The black hen of Jhabua, cooked by the Bhil people in a clay pot over a wood fire. | ఝాబువా నల్ల కోడి, భిల్ ప్రజలు మట్టి కుండలో కట్టెల పొయ్యిపై వండుతారు. | झाबुआ का काला मुर्गा, जिसे भील लोग मिट्टी की हांडी में लकड़ी पर पकाते हैं। | ஜாபுவாவின் கருங்கோழி, பில் மக்கள் மண் பானையில் விறகு அடுப்பில் சமைப்பது. | ಝಾಬುವಾದ ಕಪ್ಪು ಕೋಳಿ, ಭಿಲ್ ಜನರು ಮಣ್ಣಿನ ಮಡಕೆಯಲ್ಲಿ ಸೌದೆ ಒಲೆಯಲ್ಲಿ ಮಾಡುತ್ತಾರೆ.
+# bhopali_seekh | Madhya Pradesh | sd | 2 25 15 4 | dry | 8A4420
+T Bhopali seekh kebab | భోపాలీ సీఖ్ కబాబ్ | भोपाली सीख कबाब | போபாலி சீக் கபாப் | ಭೋಪಾಲಿ ಸೀಖ್ ಕಬಾಬ್
+= mutton 600 g; onion 2 pc; ginger 15 g; garlic 8 pc; green_chilli 4 pc; mint 10 g; coriander 20 g; roasted_chana 40 g; garam_masala 1.5 tsp; cumin 1 tsp; chilli_powder 1 tsp; egg 1 pc; lemon 1 pc; ghee 3 tbsp; salt 1.5 tsp
+! Mince the mutton twice. Squeeze the grated onions dry and powder the roasted chana. | మటన్ రెండుసార్లు కీమా చేయండి. తురిమిన ఉల్లి నీరు పిండి, వేయించిన శనగపప్పు పొడి చేయండి. | मटन का दो बार कीमा करें। कद्दूकस प्याज़ निचोड़ें और भुना चना पीसें। | மட்டனை இரண்டு முறை கொத்தவும். துருவிய வெங்காயத்தைப் பிழிந்து, பொட்டுக்கடலையைப் பொடிக்கவும். | ಮಟನ್ ಅನ್ನು ಎರಡು ಬಾರಿ ಕೀಮಾ ಮಾಡಿ. ತುರಿದ ಈರುಳ್ಳಿ ಹಿಂಡಿ, ಹುರಿಗಡಲೆ ಪುಡಿ ಮಾಡಿ.
+! Knead everything with the ginger, garlic, green chillies, mint, coriander leaves, garam masala, cumin, chilli powder, egg and salt for five minutes. ~1h | అల్లం, వెల్లుల్లి, పచ్చిమిర్చి, పుదీనా, కొత్తిమీర, గరం మసాలా, జీలకర్ర, కారం, గుడ్డు, ఉప్పుతో ఐదు నిమిషాలు పిసకండి. | अदरक, लहसुन, हरी मिर्च, पुदीना, हरा धनिया, गरम मसाला, जीरा, लाल मिर्च, अंडा और नमक के साथ पाँच मिनट गूँधें। | இஞ்சி, பூண்டு, பச்சை மிளகாய், புதினா, கொத்தமல்லி, கரம் மசாலா, சீரகம், மிளகாய்த்தூள், முட்டை, உப்புடன் ஐந்து நிமிடம் பிசையவும். | ಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಪುದೀನ, ಕೊತ್ತಂಬರಿ, ಗರಂ ಮಸಾಲೆ, ಜೀರಿಗೆ, ಖಾರ, ಮೊಟ್ಟೆ, ಉಪ್ಪಿನೊಂದಿಗೆ ಐದು ನಿಮಿಷ ನಾದಿ.
+! Press around skewers with wet hands and grill, or fry in a grill pan, brushing with ghee. @12h | తడి చేతులతో ఊచలకు పట్టించి, నెయ్యి రాస్తూ కాల్చండి. | गीले हाथों से सीखों पर चढ़ाएँ और घी लगाते हुए सेंकें। | ஈரக் கையால் கம்பியில் ஒட்டி, நெய் தடவிச் சுடவும். | ಒದ್ದೆ ಕೈಯಿಂದ ಕಂಬಿಗೆ ಹಚ್ಚಿ, ತುಪ್ಪ ಸವರುತ್ತಾ ಸುಡಿ.
+top lemon
+serve gchutney,onion,roti
+* If the mince slides off the skewer, it is too wet or too warm. Chill it again. | కీమా జారితే తడి ఎక్కువ లేదా వెచ్చగా ఉంది. మళ్ళీ ఫ్రిజ్‌లో పెట్టండి. | कीमा सीख से फिसले तो वह गीला या गरम है। फिर ठंडा करें। | கீமா நழுவினால் ஈரம் அல்லது சூடு அதிகம். மீண்டும் குளிர வைக்கவும். | ಕೀಮಾ ಜಾರಿದರೆ ಒದ್ದೆ ಅಥವಾ ಬೆಚ್ಚಗಿದೆ. ಮತ್ತೆ ತಣ್ಣಗೆ ಮಾಡಿ.
+# maheri | Madhya Pradesh | bd | 1 5 30 4 | bowl | F0E7D2
+T Maheri (sorghum in buttermilk) | మహేరీ (జొన్న మజ్జిగ జావ) | महेरी | மஹேரி (சோள மோர்க் கஞ்சி) | ಮಹೇರಿ (ಜೋಳದ ಮಜ್ಜಿಗೆ ಗಂಜಿ)
+= jowar 200 g; curd 300 g; cumin 1 tsp; green_chilli 2 pc; ginger 5 g; ghee 1 tbsp; coriander 10 g; salt 1.25 tsp
+! Whisk the curd with four cups of water and the salt to thin buttermilk. | పెరుగు, నాలుగు కప్పుల నీళ్ళు, ఉప్పు గిలకొట్టి పల్చటి మజ్జిగ చేయండి. | दही को चार कप पानी और नमक के साथ फेंटकर पतली छाछ बनाएँ। | தயிரை நான்கு கப் நீர், உப்புடன் அடித்து நீர் மோராக்கவும். | ಮೊಸರನ್ನು ನಾಲ್ಕು ಕಪ್ ನೀರು, ಉಪ್ಪಿನೊಂದಿಗೆ ಕಲಕಿ ತೆಳು ಮಜ್ಜಿಗೆ ಮಾಡಿ.
+! Stir in broken or coarsely ground jowar and bring to a boil without stopping the spoon. @6m | జొన్న రవ్వ వేసి, గరిటె ఆపకుండా కలుపుతూ మరిగించండి. | दरदरी ज्वार मिलाएँ और चम्मच रोके बिना उबाल लाएँ। | உடைத்த சோளத்தைச் சேர்த்து, கரண்டியை நிறுத்தாமல் கிளறிக் கொதிக்க விடவும். | ಜೋಳದ ರವೆ ಹಾಕಿ, ಸೌಟು ನಿಲ್ಲಿಸದೆ ಕಲಕುತ್ತಾ ಕುದಿಸಿ.
+simmer @22l
+pour ghee > cumin,green_chilli,ginger
+finish coriander
+serve jag
+* The supper of Bundelkhand farmers. What is left tastes better cold in the morning. | బుందేల్‌ఖండ్ రైతుల రాత్రి భోజనం. మిగిలింది ఉదయం చల్లగా ఇంకా రుచి. | बुंदेलखंड के किसानों का रात का खाना। बचा हुआ सुबह ठंडा और अच्छा लगता है। | புந்தேல்கண்ட் விவசாயிகளின் இரவு உணவு. மீந்தது காலையில் குளிர்ந்து இன்னும் சுவை. | ಬುಂದೇಲ್‌ಖಂಡ್ ರೈತರ ರಾತ್ರಿ ಊಟ. ಉಳಿದದ್ದು ಬೆಳಿಗ್ಗೆ ತಣ್ಣಗೆ ಇನ್ನೂ ರುಚಿ.
+# gakkar_bharta | Madhya Pradesh | ld | 1 20 35 4 | flat | A67C4E
+T Gakkar bharta | గక్కర్ భర్తా | गक्कड़ भर्ता | கக்கர் பர்த்தா | ಗಕ್ಕರ್ ಭರ್ತಾ
+= atta 350 g; ajwain 0.5 tsp; ghee 6 tbsp; brinjal 400 g; tomato 3 pc; garlic 8 pc; green_chilli 4 pc; onion 1 pc; coriander 15 g; mustard_oil 1 tbsp; salt 2 tsp
+! Knead the atta with the ajwain, two spoons of the ghee, half the salt and water to a stiff dough. ~20 | గోధుమ పిండి, వాము, రెండు చెంచాల నెయ్యి, సగం ఉప్పు, నీళ్ళతో గట్టి పిండి చేయండి. | आटे को अजवाइन, दो चम्मच घी, आधे नमक और पानी के साथ कड़ा गूँधें। | கோதுமை மாவை ஓமம், இரண்டு ஸ்பூன் நெய், பாதி உப்பு, நீருடன் கெட்டியாகப் பிசையவும். | ಗೋಧಿ ಹಿಟ್ಟನ್ನು ಓಮ, ಎರಡು ಚಮಚ ತುಪ್ಪ, ಅರ್ಧ ಉಪ್ಪು, ನೀರಿನೊಂದಿಗೆ ಗಟ್ಟಿಯಾಗಿ ನಾದಿ.
+! Pat thick flat rounds and roast them on a low flame or over embers until cooked through. @22l | మందపాటి రొట్టెలు తట్టి, సన్నని మంటపై లేదా నిప్పులపై లోపలి వరకు కాల్చండి. | मोटी चपटी टिकिया थापें और धीमी आँच या अंगारों पर अंदर तक सेंकें। | தடிமனான வட்டங்களாகத் தட்டி, சிறு தீயில் அல்லது நெருப்பில் உள்ளே வரை சுடவும். | ದಪ್ಪ ರೊಟ್ಟಿ ತಟ್ಟಿ, ಸಣ್ಣ ಉರಿ ಅಥವಾ ಕೆಂಡದ ಮೇಲೆ ಒಳಗಿನವರೆಗೆ ಸುಡಿ.
+char brinjal,tomato,garlic
+! Mash with the green chillies, onion, coriander leaves, mustard oil and the rest of the salt. | పచ్చిమిర్చి, ఉల్లి, కొత్తిమీర, ఆవనూనె, మిగతా ఉప్పుతో మెదపండి. | हरी मिर्च, प्याज़, हरा धनिया, सरसों तेल और बचे नमक के साथ मसलें। | பச்சை மிளகாய், வெங்காயம், கொத்தமல்லி, கடுகு எண்ணெய், மீதி உப்புடன் மசிக்கவும். | ಹಸಿಮೆಣಸು, ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿ, ಸಾಸಿವೆ ಎಣ್ಣೆ, ಉಳಿದ ಉಪ್ಪಿನೊಂದಿಗೆ ಹಿಸುಕಿ.
+! Dip the hot gakkars in the ghee and eat with the bharta. | వేడి గక్కర్లు నెయ్యిలో ముంచి భర్తాతో తినండి. | गरम गक्कड़ घी में डुबोकर भरते के साथ खाएँ। | சூடான கக்கரை நெய்யில் முக்கி, பர்த்தாவுடன் சாப்பிடவும். | ಬಿಸಿ ಗಕ್ಕರ್ ಅನ್ನು ತುಪ್ಪದಲ್ಲಿ ಅದ್ದಿ ಭರ್ತಾ ಜೊತೆ ತಿನ್ನಿ.
+* Picnic food along the Narmada: flour, a brinjal and a fire is all you carry. | నర్మదా తీర పిక్నిక్ తిండి: పిండి, వంకాయ, నిప్పు చాలు. | नर्मदा किनारे की पिकनिक: आटा, बैंगन और आग, बस इतना ही ले जाना है। | நர்மதைக் கரைப் பிக்னிக் உணவு: மாவு, கத்திரிக்காய், நெருப்பு போதும். | ನರ್ಮದಾ ತೀರದ ಪಿಕ್ನಿಕ್ ಊಟ: ಹಿಟ್ಟು, ಬದನೆ, ಬೆಂಕಿ ಸಾಕು.
+# mangode | Madhya Pradesh | s | 1 15 15 4 | dry | C99A3A
+T Mangode (moong dal fritters) | మంగోడే (పెసర పకోడీ) | मंगोड़े | மங்கோடே (பாசிப்பருப்புப் பக்கோடா) | ಮಂಗೋಡೆ (ಹೆಸರುಬೇಳೆ ಪಕೋಡ)
+= moong 300 g; green_chilli 5 pc; ginger 15 g; coriander_seed 1.5 tsp; pepper 0.5 tsp; hing 0.1 tsp; coriander 20 g; onion 1 pc; oil 300 ml; salt 1.5 tsp
+soak moong ~3h -
+coarse moong,green_chilli,ginger
+! Beat in the crushed coriander seeds and pepper, hing, onion, coriander leaves and salt for two minutes, until light. | దంచిన ధనియాలు, మిరియాలు, ఇంగువ, ఉల్లి, కొత్తిమీర, ఉప్పు వేసి రెండు నిమిషాలు గిలకొట్టండి. | कुटा साबुत धनिया, काली मिर्च, हींग, प्याज़, हरा धनिया और नमक डालकर दो मिनट हल्का होने तक फेंटें। | இடித்த மல்லி விதை, மிளகு, பெருங்காயம், வெங்காயம், கொத்தமல்லி, உப்பு சேர்த்து இரண்டு நிமிடம் அடிக்கவும். | ಜಜ್ಜಿದ ಧನಿಯಾ, ಮೆಣಸು, ಇಂಗು, ಈರುಳ್ಳಿ, ಕೊತ್ತಂಬರಿ, ಉಪ್ಪು ಹಾಕಿ ಎರಡು ನಿಮಿಷ ಕಲಕಿ.
+drop oil @11m
+serve gchutney,tea
+* season
+# mawa_bati | Madhya Pradesh | s | 2 25 25 6 | bowl | 7B3A1A
+T Mawa bati | మావా బాటీ | मावा बाटी | மாவா பாட்டி | ಮಾವಾ ಬಾಟಿ
+= khoya 300 g; maida 60 g; milk 2 tbsp; baking_soda 0.1 tsp; cashew 25 g; almond 20 g; cardamom 6 pc; saffron 0.1 g; sugar 350 g; ghee 300 ml
+! Knead the khoya smooth with the maida, baking soda and milk. Set two spoons aside for the filling. | కోవా, మైదా, సోడా, పాలు నున్నగా పిసకండి. రెండు చెంచాలు పూర్ణానికి ఉంచండి. | मावा को मैदा, सोडा और दूध के साथ चिकना गूँधें। दो चम्मच भरावन के लिए रखें। | கோவாவை மைதா, சோடா, பாலுடன் மிருதுவாகப் பிசையவும். இரண்டு ஸ்பூன் பூரணத்துக்கு வைக்கவும். | ಖೋವಾವನ್ನು ಮೈದಾ, ಸೋಡಾ, ಹಾಲಿನೊಂದಿಗೆ ನುಣುಪಾಗಿ ನಾದಿ. ಎರಡು ಚಮಚ ಹೂರಣಕ್ಕೆ ಇಡಿ.
+stuffing cashew,almond,cardamom
+fill
+deepsoft ghee @14l
+syrup sugar,saffron ^1.5 @6m
+insyrup ~2h
+* A gulab jamun that grew up and moved to Bhopal. | పెరిగి భోపాల్ వెళ్ళిన గులాబ్ జామూన్. | गुलाब जामुन जो बड़ा होकर भोपाल चला गया। | வளர்ந்து போபால் சென்ற குலாப் ஜாமூன். | ಬೆಳೆದು ಭೋಪಾಲ್‌ಗೆ ಹೋದ ಗುಲಾಬ್ ಜಾಮೂನ್.
+# jalebi | Madhya Pradesh | bs | 2 10 25 5 | dry | E8861A
+T Jalebi | జిలేబీ | जलेबी | ஜிலேபி | ಜಿಲೇಬಿ
+= maida 200 g; besan 2 tbsp; curd 100 g; sugar 300 g; saffron 0.1 g; cardamom 3 pc; lemon 0.25 pc; ghee 300 ml
+! Mix the maida, besan and curd with water to a thick flowing batter and leave it in a warm place to sour. ~10h | మైదా, శనగపిండి, పెరుగు, నీళ్ళతో చిక్కటి జారే పిండి కలిపి, వెచ్చటి చోట పులియనివ్వండి. | मैदा, बेसन और दही को पानी के साथ गाढ़ा बहता घोल बनाकर गरम जगह खमीर उठने दें। | மைதா, கடலை மாவு, தயிரை நீருடன் கெட்டியாக ஊற்றும் பதத்தில் கலந்து, வெதுவெதுப்பான இடத்தில் புளிக்க விடவும். | ಮೈದಾ, ಕಡಲೆಹಿಟ್ಟು, ಮೊಸರನ್ನು ನೀರಿನೊಂದಿಗೆ ಗಟ್ಟಿಯಾಗಿ ಸುರಿಯುವ ಹದಕ್ಕೆ ಕಲಸಿ, ಬೆಚ್ಚಗಿನ ಜಾಗದಲ್ಲಿ ಹುಳಿ ಬರಿಸಿ.
+syrup sugar,saffron,cardamom,lemon ^1 @7m
+! Fill a cloth or squeeze bottle and draw spirals into the hot ghee, from the middle out. Fry until crisp on both sides. @13m | గుడ్డ లేదా సీసాలో నింపి, వేడి నెయ్యిలో మధ్య నుండి బయటికి చుట్టలుగా పోయండి. రెండు వైపులా కరకరలాడే వరకు వేయించండి. | कपड़े या बोतल में भरकर गरम घी में बीच से बाहर की ओर घुमाएँ। दोनों ओर कुरकुरी तलें। | துணி அல்லது பாட்டிலில் நிரப்பி, சூடான நெய்யில் நடுவிலிருந்து வெளியே சுழலாகப் பிழியவும். இருபுறமும் மொறுமொறுப்பாகப் பொரிக்கவும். | ಬಟ್ಟೆ ಅಥವಾ ಬಾಟಲಿಗೆ ತುಂಬಿ, ಬಿಸಿ ತುಪ್ಪಕ್ಕೆ ನಡುವಿನಿಂದ ಹೊರಗೆ ಸುರುಳಿ ಹಾಕಿ. ಎರಡೂ ಕಡೆ ಗರಿಗರಿಯಾಗಿ ಕರಿಯಿರಿ.
+insyrup ~1
+serve poha,milk
+* Warm syrup, hot jalebi. If the syrup is cold it stays outside. | వెచ్చటి పాకం, వేడి జిలేబీ. పాకం చల్లగా ఉంటే లోపలికి వెళ్ళదు. | गुनगुनी चाशनी, गरम जलेबी। ठंडी चाशनी बाहर ही रह जाती है। | வெதுவெதுப்பான பாகு, சூடான ஜிலேபி. குளிர்ந்த பாகு உள்ளே போகாது. | ಬೆಚ್ಚಗಿನ ಪಾಕ, ಬಿಸಿ ಜಿಲೇಬಿ. ತಣ್ಣನೆಯ ಪಾಕ ಒಳಗೆ ಹೋಗುವುದಿಲ್ಲ.
+# imarti | Madhya Pradesh | s | 3 20 25 6 | dry | E0681A
+T Imarti | ఇమర్తి (జాంగ్రీ) | इमरती | இமர்த்தி (ஜாங்கிரி) | ಇಮರ್ತಿ (ಜಹಾಂಗೀರ್)
+= urad 200 g; rice_flour 2 tbsp; saffron 0.1 g; sugar 350 g; cardamom 4 pc; lemon 0.25 pc; ghee 350 ml
+soak urad ~5h -
+! Grind the urad dal with the least possible water to a fluffy paste. Beat in the rice flour and half the saffron with your hand for five minutes. | మినపపప్పును చాలా తక్కువ నీళ్ళతో పొంగేలా రుబ్బండి. బియ్యప్పిండి, సగం కుంకుమపువ్వు వేసి ఐదు నిమిషాలు చేత్తో గిలకొట్టండి. | उड़द दाल को कम से कम पानी में फूला हुआ पीसें। चावल का आटा और आधा केसर मिलाकर पाँच मिनट हाथ से फेंटें। | உளுந்தை மிகக் குறைந்த நீரில் பொங்க அரைக்கவும். அரிசி மாவு, பாதி குங்குமப்பூ சேர்த்து ஐந்து நிமிடம் கையால் அடிக்கவும். | ಉದ್ದಿನಬೇಳೆಯನ್ನು ಅತಿ ಕಡಿಮೆ ನೀರಿನಲ್ಲಿ ಹಗುರವಾಗಿ ರುಬ್ಬಿ. ಅಕ್ಕಿ ಹಿಟ್ಟು, ಅರ್ಧ ಕೇಸರಿ ಹಾಕಿ ಐದು ನಿಮಿಷ ಕೈಯಿಂದ ಕಲಕಿ.
+syrup sugar,saffron,cardamom,lemon ^1.25 @7m
+! Pipe a ring into medium-hot ghee, then small loops all around it like petals. Fry slowly until crisp. @15m | మధ్యస్థ వేడి నెయ్యిలో ఒక చుట్టు వేసి, చుట్టూ పూరేకుల్లా చిన్న చుట్టలు వేయండి. నెమ్మదిగా కరకరలాడే వరకు వేయించండి. | मध्यम गरम घी में एक गोला बनाएँ, फिर चारों ओर पंखुड़ियों जैसे छोटे छल्ले। धीरे-धीरे कुरकुरा तलें। | மிதமான சூட்டு நெய்யில் ஒரு வட்டம், சுற்றி இதழ் போல் சிறு வளையங்கள் பிழியவும். மெதுவாக மொறுமொறுப்பாகப் பொரிக்கவும். | ಮಧ್ಯಮ ಬಿಸಿ ತುಪ್ಪದಲ್ಲಿ ಒಂದು ಬಳೆ, ಸುತ್ತ ದಳದಂತೆ ಸಣ್ಣ ಬಳೆ ಹಾಕಿ. ನಿಧಾನವಾಗಿ ಗರಿಗರಿಯಾಗಿ ಕರಿಯಿರಿ.
+insyrup ~3
+* The first ten will look like clouds. The eleventh will be a flower. | మొదటి పది మేఘాల్లా ఉంటాయి. పదకొండోది పువ్వు. | पहली दस बादल जैसी बनेंगी। ग्यारहवीं फूल होगी। | முதல் பத்து மேகம் போல இருக்கும். பதினொன்றாவது பூ. | ಮೊದಲ ಹತ್ತು ಮೋಡದಂತಿರುತ್ತವೆ. ಹನ್ನೊಂದನೆಯದು ಹೂವು.
+# lapsi_malwa | Madhya Pradesh | s | 1 5 25 5 | bowl | B9813E
+T Malwa lapsi (broken wheat sweet) | మాల్వా లాప్సీ (గోధుమ రవ్వ హల్వా) | मालवा लापसी | மால்வா லாப்சி (கோதுமை ரவை இனிப்பு) | ಮಾಲ್ವಾ ಲಾಪ್ಸಿ (ಗೋಧಿ ರವೆ ಸಿಹಿ)
+= broken_wheat 200 g; jaggery 180 g; ghee 5 tbsp; coconut 0.1 pc; cardamom 4 pc; almond 15 g; raisin 15 g; fennel 0.5 tsp
+gheeroast ghee > broken_wheat @8l
+boilin hotwater ^3
+! Cover and cook until every grain is soft and the water is gone. @11l | మూతపెట్టి ప్రతి గింజ మెత్తబడి నీరు ఇగిరే వరకు ఉడికించండి. | ढककर हर दाना नरम और पानी सूखने तक पकाएँ। | மூடி, ஒவ்வொரு மணியும் மென்மையாகி நீர் வற்றும் வரை வேக வைக்கவும். | ಮುಚ್ಚಿ, ಪ್ರತಿ ಕಾಳು ಮೃದುವಾಗಿ ನೀರು ಆರುವವರೆಗೆ ಬೇಯಿಸಿ.
+sweeten jaggery,cardamom,fennel
+top coconut,almond,raisin
+serve dal
+* Jaggery stops wheat from softening, so it goes in only at the end. | బెల్లం వేస్తే గోధుమ మెత్తబడదు, అందుకే చివర్లో వేయాలి. | गुड़ गेहूँ को नरम होने से रोकता है, इसलिए अंत में ही डालें। | வெல்லம் கோதுமையை மென்மையாக விடாது, அதனால் கடைசியில் சேர்க்கவும். | ಬೆಲ್ಲ ಗೋಧಿಯನ್ನು ಮೃದುವಾಗಲು ಬಿಡುವುದಿಲ್ಲ, ಅದಕ್ಕೇ ಕೊನೆಗೆ ಹಾಕಿ.

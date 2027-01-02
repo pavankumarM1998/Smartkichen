@@ -1,0 +1,150 @@
+# rajasthan
+bajra_khichdi: bajra khichdi, thick soft greyish pearl millet and moong porridge with a pool of ghee, @c
+lehsun_chutney: Rajasthani garlic chutney, thick coarse bright red garlic and chilli paste shiny with oil, garlic cloves beside, @c
+moong_dal_halwa: moong dal halwa, grainy glossy golden brown thick sweet pudding shining with ghee, almonds and pistachios on top, @b
+gatte_sabzi: gatte ki sabzi, many small round coin shaped beige dumpling slices covered in smooth yellow orange yogurt gravy, red chilli oil, coriander, @c
+laal_maas: laal maas, mutton pieces in fiery bright red chilli gravy with oil on top, @c
+safed_maas: safed maas, mutton pieces in creamy white cashew and yogurt gravy with whole cardamom, @c
+jodhpuri_kadhi: Rajasthani kadhi, thin smooth bright yellow yogurt gravy with cumin, cloves, curry leaves and dried red chilli, @c
+papad_sabzi: papad ki sabzi, pieces of roasted lentil papad in orange yogurt gravy with coriander, @c
+mangodi_aloo: aloo mangodi, small round brown dried dumplings and potato cubes in thin reddish brown gravy, @c
+dal_baati: dal baati churma, round hard baked golden brown wheat balls with cracks soaked in ghee, bowl of smooth yellow dal soup and a small heap of sweet crumbled churma, @t
+churma_laddu: churma laddus, round coarse golden brown wheat and jaggery balls with poppy seeds on top, @t
+ker_sangri_sabzi: ker sangri, dry curry of thin dark brown desert beans and small green berries with dried red chilli, @c
+mirchi_vada: Jodhpuri mirchi vada, whole large green chillies coated in smooth thick puffed golden brown deep fried batter, one cut open showing potato filling, @pl
+pyaaz_kachori: pyaaz kachori, large round puffed flaky golden brown pastry, one broken showing spiced onion filling, brown tamarind chutney, @pl
+ghevar: ghevar, round disc shaped honeycomb textured golden sweet topped with white thick milk, saffron, pistachios and silver leaf, @t
+bajra_roti: bajra roti, thick round greyish brown pearl millet flatbreads with white butter and a piece of jaggery, @sp
+khoba_roti: khoba roti, very thick round wheat bread with a pattern of pinched dimples all over, golden brown, ghee in the dimples, @sp
+bajra_raab: bajra raab, thin light brown millet and buttermilk drink with roasted cumin, @c3
+gatta_pulao: gatta pulao, basmati rice with slices of yellow gram flour dumplings, fried onions, whole spices and coriander, @k2
+kabuli_jodhpuri: Jodhpuri kabuli pulao, layered rice with chickpeas, fried bread cubes, paneer, potato, cashews and raisins, @hd
+# gujarat
+ringan_olo: ringan no olo, mashed smoky roasted aubergine with green garlic, spring onion and tomato, @c, millet flatbread beside
+khichu: khichu, a mound of smooth soft sticky white steamed dough like mashed potato, oil and red chilli powder on top, cumin seeds, @w
+doodhpak: doodhpak, thin creamy saffron milk with few rice grains, almonds and charoli nuts, @gb
+dal_dhokli: dal dhokli, soupy golden yellow lentil stew with soft flat diamond shaped wheat noodles floating in it, peanuts, curry leaves, coriander, @w
+gujarati_kadhi: Gujarati kadhi, thin smooth almost white yogurt soup with curry leaves, mustard, cumin and ginger, @s
+gujarati_dal: Gujarati dal, thin smooth orange yellow sweet and sour dal soup with peanuts, mustard seeds and coriander, @s
+sev_tameta: sev tameta, red tomato curry topped with a heap of crunchy yellow gram flour noodles, coriander, @c
+undhiyu: undhiyu, mixed purple yam, small brinjals, green beans, potato, banana and green fenugreek dumplings coated in green coconut coriander masala, @c
+khandvi: khandvi, neat small tight rolls of thin smooth yellow gram flour sheets with mustard seeds, coconut and coriander, @pl
+patra: patra, round slices of rolled green colocasia leaves with spiral layers of brown gram flour paste, sesame and mustard seeds, coconut, @pl
+lasaniya_batata: lasaniya batata, small whole baby potatoes coated in thick bright red garlic masala, @k
+khaman: khaman, very spongy bright yellow cubes with mustard seeds, green chilli, sev and coriander, @bd
+methi_muthiya: methi muthiya, small sliced steamed and browned green fenugreek dumplings with sesame and mustard seeds, @pl
+methi_gota: methi gota, irregular round golden brown fritters flecked with green fenugreek, fried green chillies, @pl
+mohanthal: mohanthal, square pieces of grainy golden brown gram flour fudge with almonds and pistachios, @t
+sukhdi: sukhdi, flat diamond pieces of brown wheat flour and jaggery sweet, @t
+handvo: handvo, a thick wedge of savoury baked cake with crisp sesame crust and soft yellow vegetable inside, @pl
+vedmi: vedmi, three thin flat round soft golden flatbreads like chapati with brown spots, stacked, shining with melted ghee, @sp
+dabeli: dabeli, small soft toasted bun sandwich filled with reddish brown spicy mashed potato, with red pomegranate seeds and roasted peanuts on the filling, coriander, @bd
+# maharashtra
+pithla: pithla, smooth thick yellow gram flour curry with mustard seeds, green chilli, garlic and coriander, @c, millet flatbread and onion beside
+shrikhand: shrikhand, thick smooth pale yellow saffron yogurt dessert with pistachios and saffron strands, @gb
+misal_pav: misal pav, sprouted moth beans in fiery red gravy topped with crunchy sev, chopped onion and coriander, lemon, two bread rolls, @s
+varan_bhaat: varan bhaat, mound of white rice with smooth plain yellow dal soup poured over, a spoon of ghee and lemon wedge, @sp
+bharli_vangi: bharli vangi, whole small round cooked eggplants with shiny dark purple skin and green stems, slit and stuffed with brown peanut masala, in thick brown gravy, coriander, @c
+tambda_rassa: Kolhapuri tambda rassa, thin bright red spicy mutton broth with mutton pieces, oil on top, @s
+malvani_chicken: Malvani chicken curry, chicken pieces in dark reddish brown roasted coconut gravy, coriander, @c
+malvani_fish: Malvani fish curry, pomfret slices in bright red orange coconut gravy with kokum, @c
+matki_usal: matki usal, sprouted moth beans in light brown gravy with coconut and coriander, @s
+kombdi_vade: kombdi vade, puffed round golden fried breads with a bowl of dark brown spicy chicken curry, onion and lemon, @sp
+bombil_fry: Bombay duck fry, long soft fish fillets in crisp golden semolina crust, lemon, green chutney, @pl
+ukadiche_modak: ukadiche modak, three white steamed rice flour dumplings with neat vertical pleats gathered to a small pointed tip, one broken open showing golden amber shredded coconut filling, long coconut shreds visible, @lf
+kothimbir_vadi: kothimbir vadi, square golden brown fried slices full of green coriander with sesame seeds, @pl
+vada_pav: vada pav, soft white bread roll with a round golden fried potato fritter inside, red garlic powder, fried green chilli, @bd
+puran_poli: puran poli, two thin flat round soft golden flatbreads like chapati with brown spots, shining with melted ghee, one folded in half, small bowl of milk, @sp
+thalipeeth: thalipeeth, round thick brown multigrain flatbread with small holes, onion and coriander, white butter on top, @sp
+sol_kadhi: sol kadhi, smooth pastel pink coconut milk and kokum drink with coriander, @g
+masale_bhaat: masale bhaat, brown spiced rice with ivy gourd, brinjal, peas and cashews, grated coconut and coriander on top, @s
+katachi_amti: katachi amti, thin smooth dark brown spiced sweet sour soup with curry leaves and coconut, @s
+pandhra_rassa: pandhra rassa, thin creamy white mutton broth with coconut milk, whole cardamom and pepper, @s
+# bengal
+rosogolla: rosogolla, round white spongy cheese balls in clear sugar syrup, @w
+mishti_doi: mishti doi, thick set caramel coloured pale brown sweet yogurt in a small unglazed clay pot
+khejur_chutney: tomato date chutney, thick glossy smooth dark red sweet tomato chutney with a few soft pieces of date and raisins, @w
+cholar_dal: cholar dal, thick yellow split chickpea dal with coconut slivers, raisins, bay leaf and dried red chilli, @w, puffed white luchi beside
+shukto: shukto, mixed pale vegetables, bitter gourd, green moringa pods, plantain and eggplant in light creamy milky gravy, @w
+kosha_mangsho: kosha mangsho, mutton pieces in very thick glossy dark brown gravy, @k2
+chingri_malai: chingri malai curry, large prawns with heads in creamy pale orange coconut milk gravy, @c
+shorshe_maach: shorshe maach, fish steaks in thick bright yellow mustard paste gravy with slit green chillies, @s
+doi_maach: doi maach, fish steaks in smooth pale creamy yogurt gravy with raisins and green chillies, @w
+aloor_dom: Bengali aloor dom, small whole potatoes in thick reddish brown gravy with coriander, @k2
+ghugni: ghugni, dried yellow peas in thick brown gravy with chopped onion, coconut bits, green chilli and coriander, @w
+dhokar_dalna: dhokar dalna, diamond shaped fried brown lentil cakes with potato in thin reddish gravy, @k2
+aloo_posto: aloo posto, dry Bengali potato curry, small golden potato cubes thickly coated in grainy beige poppy seed paste, slit green chillies on top, @s
+begun_bhaja: begun bhaja, thick round slices of aubergine fried dark brown with purple skin edge, @pl
+labra: labra, mushy Bengali pumpkin curry, soft cooked orange pumpkin, eggplant, potato and spinach falling apart together into a thick glossy orange brown mash, @s
+mochar_ghonto: mochar ghonto, dark brown dry curry of chopped banana flower with potato cubes, coconut and small lentil nuggets, @w
+sandesh: sandesh, small pressed pale cream coloured milk cheese sweets with leaf patterns, pistachio on each, @pl
+luchi: luchi, a stack of round pale cream white fried flatbreads, slightly puffed, blistered smooth closed skin, small bowl of potato curry beside, @sp
+kathi_roll: Kolkata kathi roll, flaky paratha with egg rolled around chicken pieces, onion and green chilli, wrapped in white paper, @bd
+patishapta: patishapta, three thin soft pale golden crepes rolled into neat flat cylinders side by side, golden amber shredded coconut filling showing at the ends, @pl
+bhoger_khichuri: bhoger khichuri, thick wet soft golden yellow porridge of rice and lentils with green peas, potato and cauliflower pieces, ghee on top, @c
+kolkata_biryani: Kolkata biryani, fragrant light yellow long rice with a large whole golden potato, boiled egg and mutton piece, @hd
+# odisha
+pakhala: pakhala bhata, white rice soaked in watery thin yogurt with curry leaves and green chilli, @b, fried fish and mashed potato beside
+dahi_baigana: dahi baigana, fried aubergine slices in white yogurt with mustard seeds, curry leaves and dried red chilli, @w
+khajuri_khata: Odia tomato date khata, thick smooth shiny dark red tomato chutney like jam with soft whole brown dates in it, @s
+rasabali: rasabali, flat round reddish brown fried cheese patties soaked in thick creamy sweet milk, @w
+gaintha: gaintha pitha, small white rice flour balls in thick creamy milk with coconut, @w
+dalma: dalma, thick creamy yellow Indian dal tadka with chunks of plantain, pumpkin, brinjal and papaya, grated coconut on top, @b
+santula: santula, light mixed vegetable curry of papaya, brinjal, pumpkin and beans in thin pale milky broth, @s
+ghanta_tarkari: ghanta tarkari, thick mixed vegetable and sprouted bean curry with coconut, brown orange, @b
+machha_besara: machha besara, fish pieces in thick yellow mustard paste gravy with tomato, @c
+odia_mansa: Odia mutton curry, mutton pieces and big potato halves in thin reddish brown gravy, @c
+chingudi_tarkari: Odia prawn curry, prawns and potato in reddish orange gravy with coriander, @c
+bara_ghuguni: bara ghuguni, two ring shaped golden fritters with a hole covered with yellow pea curry, onion and coriander, @lb
+saga_bhaja: saga bhaja, stir fried dark green leaves with garlic, dried red chilli and crushed lentil nuggets, @s
+enduri_pitha: enduri pitha, flat steamed white rice cakes folded in long green turmeric leaves, one open showing golden amber shredded coconut filling, long coconut shreds visible
+manda_pitha: manda pitha, smooth white round steamed rice dumplings, one cut open showing golden amber shredded coconut filling, long coconut shreds visible, @t
+kakara_pitha: kakara pitha, flat round deep brown fried semolina cakes with coconut filling, one broken open, @t
+poda_pitha: poda pitha, a thick wedge of slow baked rice cake with dark brown burnt crust and soft light brown inside with coconut bits, @lf
+chhena_poda: chhena poda, a thick wedge of Indian baked cottage cheese cake, thin dark brown burnt caramel skin all around, grainy moist light brown inside, @pl
+chakuli_pitha: chakuli pitha, soft round thick white rice pancakes with light golden spots, folded, @sp
+kanika: kanika, sweet golden yellow ghee rice with cashews, raisins, cloves and cinnamon, @b
+# bihar
+ol_chokha: ol ka chokha, coarse mashed yellow yam with mustard oil, green chilli, onion and coriander, @c
+dahi_chura: dahi chura, flattened rice flakes with thick white yogurt and pieces of brown jaggery, banana slices, @b
+rasiya: rasiya, creamy light caramel brown rice pudding with soft whole rice grains clearly visible, cashews and raisins on top, @c
+champaran_mutton: Champaran mutton, tender dark brown slow cooked mutton pieces on the bone in thick oily reddish brown gravy, one whole roasted brown garlic bulb on top, @c
+bihari_machli: Bihari fish curry, fish steaks in thick yellow brown mustard gravy with coriander, @c
+kadhi_bari: kadhi bari, soft round yellow gram flour dumplings in thick yellow yogurt gravy with cumin, @s
+parwal_aloo: parwal aloo, small oval green gourds cut in half lengthwise, fried soft and browned, with potato wedges in thick brown masala, @k
+bihari_ghugni: Bihari ghugni, black chickpeas stir fried with onion and spices, coriander, flattened rice beside, @s
+dal_pitha: dal pitha, white half moon rice flour dumplings steamed, one open showing a coarse yellow paste filling, @sp
+aloo_chokha: aloo chokha, coarse mashed potato with mustard oil, onion, green chilli and coriander, @c
+nenua_chana: nenua chana, soft cooked pale green gourd pieces and small dark brown chickpeas in thin light brown home style curry, coriander, @s
+tarua: tarua, thin slices of potato, brinjal and pointed gourd fried crisp in golden rice flour batter, @pl
+thekua: thekua, thick oval dark golden brown fried wheat cookies pressed with a leaf pattern, @lb
+khaja: khaja, golden layered crisp fried pastry strips glazed with sugar syrup, @t
+tilkut: tilkut, thick round discs of pounded white sesame and sugar, crumbly, @t
+bihari_kebab: Bihari kebab, thin strips of charred spiced meat on metal skewers, onion rings and lemon, @pl
+litti_chokha: litti chokha, round roasted dark brown wheat balls with char spots dipped in ghee, one open showing sattu filling, bowl of mashed smoky aubergine, @lb
+sattu_paratha: sattu paratha, two round golden brown pan fried flatbreads, one cut open showing a dry crumbly pale yellow roasted gram flour filling, green chutney and curd beside, @sp
+malpua: malpua, round golden brown soft pancakes with crisp lacy edges in sugar syrup, thickened milk and pistachios, @pl
+sattu_sharbat: sattu sharbat, light brown roasted gram flour drink with chopped onion, mint, lemon and cumin, @g
+bihari_khichdi: Bihari khichdi, soft mushy yellow rice with peas and cauliflower, small bowls of mashed potato, curd, papad and pickle, @sp
+# kashmir
+muj_chetin: muj chetin, grated white radish in thick yogurt with walnuts and green chilli, @w
+shufta: shufta, glossy mixed nuts, almonds, cashews, raisins, dates and paneer cubes in sugar and saffron syrup, @b
+phirni: phirni, smooth thick pale saffron ground rice pudding with almonds, pistachios and silver leaf, in a shallow clay bowl
+rogan_josh: Kashmiri rogan josh, lamb pieces in thin deep red glossy gravy, @cu
+yakhni: Kashmiri yakhni, lamb pieces in smooth white yogurt gravy with dried mint and whole cardamom, @cu
+gushtaba: gushtaba, large smooth round pale meatballs in creamy white yogurt gravy with dried mint, @cu
+rista: rista, smooth round meatballs in bright red thin saffron gravy, @cu
+aab_gosht: aab gosht, lamb ribs in smooth pale cream milk gravy with green cardamom, @cu
+dum_olav: Kashmiri dum aloo, small whole fried potatoes with pricks in thick deep red gravy, @cu
+lyodur_tschaman: lyodur tschaman, large square paneer pieces in smooth bright yellow turmeric milk gravy, @cu
+ruwangan_tschaman: ruwangan tschaman, fried paneer slabs in bright red tomato gravy, @cu
+nadru_yakhni: nadru yakhni, round slices of lotus stem with holes in smooth white yogurt gravy with dried mint, @cu
+gogji_razma: gogji razma, red kidney beans with turnip pieces in thin red gravy, @cu
+tabak_maaz: tabak maaz, fried lamb rib pieces, golden brown and crisp, @cu2
+nadru_monj: nadru monj, crisp lotus stem sticks fried in reddish rice flour batter, white radish chutney, @pl
+kahwa: Kashmiri kahwa, clear golden green saffron tea with almond slivers, in a small glass cup, copper samovar behind
+noon_chai: noon chai, pink milky Kashmiri salt tea in a white porcelain cup, a round sesame bread beside
+modur_pulav: modur pulav, bright saffron yellow sweet rice with cashews, almonds, raisins and coconut slices, @cu
+yakhni_pulav: yakhni pulav, long white rice cooked in broth with lamb pieces, whole spices and fried onions, @cu
+haak: haak, soft cooked wilted dark green collard leaves in thin clear oily broth with two whole dried red chillies, @s
+monj_haak: monj haak, kohlrabi slices with their green leaves in thin clear broth with green chilli, @s

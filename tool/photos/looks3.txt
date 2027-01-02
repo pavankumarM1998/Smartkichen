@@ -1,0 +1,119 @@
+# telangana
+makka_guggillu: corn guggillu, boiled yellow corn kernels with onion, green chilli, coconut, lemon and coriander, @lc
+kaddu_ki_kheer: Hyderabadi kaddu ki kheer, thick pale green creamy bottle gourd and sago milk pudding with almonds and pistachios, @w
+beerakaya_thokku_pachadi: ridge gourd peel chutney, coarse dark green chutney with mustard seeds, dried red chilli and garlic, @c
+nuvvula_pachadi: sesame chutney, thick light brown sesame paste chutney with mustard seeds and curry leaves, @c
+palli_podi: peanut chutney powder, dry coarse reddish orange powder with garlic, @s, a spoon of ghee and idli beside
+seviyan_muzaffar: seviyan muzaffar, fine saffron orange dry sweet vermicelli with fried cashews, almonds, raisins and silver leaf, @pl
+til_ka_khatta: til ka khatta, smooth thin beige sesame and tamarind sauce with chopped onion, coriander and dried red chilli, @s
+natu_kodi_pulusu: Telangana country chicken curry, bone-in chicken pieces in thin fiery red brown gravy with coriander, @c, sorghum flatbread beside
+ankapur_chicken: Ankapur country chicken, dark small bone-in chicken pieces in oily red brown spicy gravy with dry coconut, @c
+mirchi_ka_salan: mirchi ka salan, whole long green chillies in a smooth creamy light brown gravy with oil on top, coriander, @k2
+bagara_baingan: bagara baingan, small whole purple brinjals with stems in thick brown peanut and sesame gravy, @k2
+dalcha: dalcha, thick smooth yellow orange dal stew with mutton pieces and bottle gourd chunks, curry leaves, @k2
+dum_ka_murgh: dum ka murgh, chicken pieces in thick creamy light brown cashew and yogurt gravy with fried onions, @k2
+chamagadda_pulusu: colocasia pulusu, peeled round taro pieces in brown tamarind gravy with curry leaves, @c
+korrameenu_pulusu: fish pulusu, round fish steaks with bones and grey skin in dark red tamarind gravy, coriander, @c
+endu_chepala_vankaya: dry fish and brinjal curry, small dried fish and soft cooked eggplant pieces with dark purple skin in thick reddish brown gravy, @c
+guddu_pulusu: egg pulusu, whole boiled eggs in thin reddish brown tamarind gravy with onion slices and curry leaves, @c
+menthikura_pappu: methi dal, thick creamy yellow Indian dal tadka full of chopped cooked dark green fenugreek leaves, garlic and dried red chilli, @b
+vankaya_tomato: brinjal tomato curry, soft cooked eggplant pieces with dark purple skin in thick red tomato gravy with coriander, @k
+anapakaya_kura: bottle gourd curry, pale green gourd cubes with yellow split chickpeas in light orange gravy, @s
+tamatar_ka_kut: tamatar ka kut, smooth thick red tomato gravy with halved boiled eggs, curry leaves and cumin tempering, @k2
+bendakaya_pulusu: okra pulusu, green okra pieces in brown tamarind and jaggery gravy with sesame, @c
+golichina_mamsam: golichina mamsam, dry fried dark reddish brown goat meat pieces with curry leaves and green chillies, @k
+pathar_ka_gosht: pathar ka gosht, flat thin slices of grilled dark brown meat lying on a black stone slab, lemon wedges and onion rings
+sakinalu: sakinalu, thin concentric rings of white rice flour with sesame seeds, fried pale and crisp, @t
+garijelu: garijelu, half moon shaped golden fried pastries with crimped edges, filling of semolina, coconut and sugar, @t
+malida_laddu: malida laddus, round coarse brown balls of crushed wheat bread and jaggery with bits of coconut and nuts, @lf
+nuvvula_saddi: sesame rice, white rice coated in light brown sesame powder with peanuts, dried red chilli and curry leaves, @lf
+makka_garelu: corn garelu, flat round golden yellow fritters with visible corn kernels, @lf
+thotakura_vepudu: amaranth stir fry, soft dark green cooked leaves with garlic, dried red chilli and a little coconut, @k
+kheema_methi: kheema methi, brown minced meat with chopped green fenugreek leaves, @k2
+tala_hua_gosht: tala hua gosht, fried small mutton pieces in dark dry spice coat with curry leaves and lemon, @d
+lukhmi: lukhmi, flat square golden flaky fried pastries, one cut open showing minced meat filling, @pl
+osmania_biscuit: Osmania biscuits, round pale golden butter biscuits, stacked, @pl, a glass of milky tea behind
+pesara_garelu: moong garelu, golden brown ring shaped deep fried savoury fritters made of smooth ground batter, flecks of green, curry leaves, @lf
+kodi_vepudu: Telangana chicken fry, dry dark red brown chicken pieces with curry leaves, green chilli and cashews, @k
+bobbarla_garelu: black eyed pea garelu, flat round rough golden brown fritters with onion bits, red chutney, @lf
+goruchikkudu_vepudu: cluster beans fry, thin green cluster beans cut small with dry coconut, garlic and red chilli powder, @k
+shikampuri_kebab: shikampuri kebabs, round flat smooth brown minced meat patties, one broken showing white yogurt and mint filling, onion rings, @pl
+sorakaya_garelu: bottle gourd garelu, flat round golden brown rice flour fritters flecked with green, @sp
+sajja_rotte: bajra roti, thick round greyish brown pearl millet flatbreads with dark spots, onion, green chilli and red chutney beside, @sp
+irani_chai: Irani chai, thick creamy light brown milky tea in a small white cup and saucer, two round biscuits beside
+bagara_annam: bagara rice, long white basmati rice lightly browned with fried onions, mint, whole cardamom and bay leaf, @hd
+hyderabadi_khichdi: Hyderabadi khichdi, loose yellow rice and red lentils with fried onions, half a boiled egg and minced meat curry beside, @pl
+mutton_biryani: Hyderabadi mutton biryani, layers of saffron and white basmati rice with large mutton pieces, fried onions and mint, @hd
+pachi_pulusu: pachi pulusu, thin clear light brown raw tamarind soup with chopped raw onion, coriander, sesame and dried red chilli, @s
+khatti_dal: khatti dal, smooth sour yellow orange dal soup with curry leaves, garlic and dried red chilli tempering, @s
+marag: Hyderabadi marag, thin creamy white mutton soup with tender bone-in pieces, mint and fried onion, @w
+# kerala
+beetroot_pachadi: beetroot pachadi, bright pink yogurt and coconut curry with grated beetroot, mustard seeds and curry leaves, @s
+inji_curry: inji curry, very dark brown glossy ginger tamarind relish, thick, @s
+vendakka_kichadi: okra raita, thin small round cross-section slices of fried okra with seeds, in white yogurt, mustard seeds and curry leaves, @s
+ada_pradhaman: ada pradhaman, smooth thick pourable caramel brown coconut milk pudding with small flat white rice flakes, fried cashews and coconut bits, @b
+palada_payasam: palada payasam, thin runny pale pink milk with many small flat white rice flakes floating in it, @b
+kerala_sambar: Kerala sambar, smooth orange brown dal stew with large pieces of ash gourd, green moringa pods, okra, carrot and roasted coconut, @s
+kerala_stew: Kerala vegetable stew, creamy white thin coconut milk stew with potato, carrot, beans, green chilli and curry leaves, @w, a lacy white appam beside
+chicken_stew: Kerala chicken stew, chicken pieces, potato and carrot in thin creamy white coconut milk with whole pepper and curry leaves, @w
+olan: olan, pale ash gourd slices and red cowpeas in thin white coconut milk with curry leaves, @s
+kalan: kalan, thick pale yellow yogurt and coconut gravy with plantain and yam pieces, mustard and dried red chilli, @s
+erissery: pumpkin erissery, mashed orange pumpkin with red cowpeas and toasted brown grated coconut, curry leaves, @s
+parippu_curry: Kerala parippu curry, thin smooth yellow dal and coconut curry with ghee, red chilli and small onion tempering, @s
+moru_curry: moru curry, thin smooth bright yellow buttermilk curry with mustard seeds, fenugreek, curry leaves and dried red chilli, @c
+meen_moilee: meen moilee, white fish fillets in pale yellow creamy coconut milk gravy with tomato slices, green chillies and curry leaves, @c
+kerala_fish_curry: Kerala fish curry, chunky pieces of white fish fillet in thick dark red chilli gravy, curry leaves, shallots, thin coconut oil on top, @c
+chemmeen_curry: Kerala prawn curry, prawns with raw mango pieces in orange coconut gravy, curry leaves, @c
+nadan_kozhi: nadan kozhi curry, chicken pieces in dark brown thin gravy with coconut slivers and curry leaves, @c
+varutharacha_kozhi: varutharacha chicken curry, chicken pieces in thick dark brown roasted coconut gravy, curry leaves, @c
+ulli_theeyal: ulli theeyal, small whole peeled pink shallots in smooth dark brown roasted coconut and tamarind gravy, curry leaves, @c
+pavakka_theeyal: bitter gourd theeyal, many thin cooked bitter gourd rings with bumpy dark green edge in smooth dark brown roasted coconut gravy, curry leaves, @c
+mutton_stew_kerala: Kerala mutton stew, mutton pieces and potato in creamy pale coconut milk gravy with whole spices and curry leaves, @w
+njandu_roast: crab roast, crab halves with claws coated in thick dark red onion masala, curry leaves, @k
+kerala_egg_roast: Kerala egg roast, halved boiled eggs in thick dark brown caramelised onion masala, @c, a lacy white appam beside
+cabbage_thoran: cabbage thoran, finely shredded cabbage and carrot with grated coconut, turmeric, mustard seeds and curry leaves, @lf
+meen_pollichathu: meen pollichathu, whole fish covered in thick red onion masala inside an opened grilled banana leaf parcel, lemon slices
+chemmeen_roast: prawn roast, prawns in dry dark reddish brown onion masala with coconut slivers and curry leaves, @k
+chicken_ularthiyathu: Kerala chicken dry roast, dark brown dry chicken pieces with fried coconut slivers and curry leaves, @k
+kappa_meen: kappa and meen curry, mashed pale yellow tapioca with coconut and curry leaves, @lf, a clay bowl of fiery red fish curry beside
+chakka_puzhukku: jackfruit puzhukku, mashed pale yellow raw jackfruit with green chilli, coconut and curry leaves, @lf
+koottu_curry: koottu curry, dark brown dry curry of black chickpeas, yam and small plantain cubes topped with toasted coconut, @s
+mezhukkupuratti: beans and plantain mezhukkupuratti, long green beans and small plantain sticks stir fried golden with crushed chilli, shallots and coconut oil, @s
+ulli_vada: ulli vada, irregular crisp golden brown onion fritters with visible fried onion strands, @sp
+pazham_pori: pazham pori, long banana halves completely coated in smooth puffed golden brown deep fried batter, one cut to show soft yellow banana inside, @pl, a glass of tea behind
+unniyappam: unniyappam, small round dark brown soft fritters with coconut bits, @lc
+neyyappam: neyyappam, small round deep fried Indian sweet breads, reddish golden brown, puffed in the centre with thin crisp edges, @t
+kozhukkattai_kerala: Kerala kozhukkatta, white round steamed rice balls, one broken open showing golden amber shredded coconut filling, long coconut shreds visible, @lf
+karimeen_fry: karimeen fry, whole flat round pearl spot fish with diagonal cuts and crisp dark red spice coat, onion rings, lemon, @lf
+koonthal_roast: squid roast, squid rings in thick dark reddish brown masala with curry leaves and coconut slivers, @k
+kakka_roast: Kerala clam roast, a heap of many tiny shelled brown clams like small cooked mussels, dry fried with thin white coconut slivers, sliced shallots and curry leaves, @k
+appam: three appams, thin white rice pancakes with lacy golden edges and thick soft centre, @pl, bowl of white vegetable stew
+malabar_parotta: Malabar parotta, two soft round pan fried flatbreads with many thin flaky stretchy layers in a loose spiral, pale golden with brown spots, crumpled edges, @lf
+ela_ada: ela ada, thin flat white steamed rice pancake folded in half on an opened green banana leaf, filled with golden amber shredded coconut, long coconut shreds visible
+chakka_ada: chakka ada, flat smooth golden brown steamed jackfruit cake lying on an opened green leaf wrapper, small white coconut bits in it
+nei_pathiri: nei pathiri, three flat round puffed deep fried rice breads like thick puris, even golden brown, small bowl of curry beside, @pl
+pathiri: pathiri, thin soft round pure white rice flatbreads, folded and stacked, brushed with coconut milk, @pl
+puttu: puttu, a thick white steamed cylinder of moist crumbly rice flour with bands of grated coconut, broken in two, small bowl of black chickpea curry and a small ripe banana, @lf
+idiyappam: idiyappam, white nests of thin steamed rice noodles with grated coconut, bowl of egg curry beside, @lf
+thalassery_biryani: Thalassery biryani, short thin grain white and yellow rice with chicken masala, fried onions, cashews and raisins, @hd
+# goa
+ros_omelette: ros omelette, folded omelette under orange brown coconut chicken gravy with chopped onion, lemon and a crusty bread roll, @pl
+goan_fish_curry: Goan fish curry, thick pieces of white fish in smooth bright orange coconut gravy with slit green chillies, @c @r
+chicken_xacuti: chicken xacuti, bone-in chicken curry pieces covered in thick brown roasted coconut and spice gravy, coriander, @c
+pork_vindaloo: pork vindaloo, cubes of pork in glossy fiery dark red vinegar gravy, @c
+prawn_caldine: prawn caldine, prawns in thin smooth pale yellow coconut gravy with green chilli slits, @w
+khatkhate: khatkhate, thick yellow brown mixed vegetable stew with green moringa pods, pumpkin, corn on the cob, carrot and coconut, @c
+mushroom_tonak: mushroom tonak, small mushrooms in thick dark brown roasted coconut gravy, @c
+ambot_tik: ambot tik, fish pieces in thin hot and sour bright red gravy, @c
+crab_xec_xec: crab xec xec, crab pieces with claws in thick reddish brown roasted coconut gravy, @k
+goan_patal_bhaji: Goan patal bhaji, dried white peas in orange brown coconut gravy with coriander, two crusty bread rolls beside, @s
+chicken_cafreal: chicken cafreal, whole chicken legs fully covered in thick bright green coriander and chilli paste with browned patches, potato wedges and lemon, @pl
+prawn_balchao: prawn balchao, curled orange pink peeled prawns with tails in thick glossy dark red vinegar chilli masala, @c
+recheado_fish: recheado mackerel, whole fried mackerels slit and stuffed with bright red spice paste, onion rings and lemon, @lf
+sannas: sannas, round soft fluffy white steamed rice cakes, slightly domed, @pl
+tisreo_sukkem: clams sukkem, open clam shells with dry grated coconut and spices, coriander, @k
+patoleo: patoleo, thin flat white steamed rice pancakes folded in half inside long green leaves, one opened showing golden amber shredded coconut filling, long coconut shreds visible
+bebinca: bebinca, a slice of layered cake with many thin alternating golden and dark brown layers, @pl
+alle_belle: alle belle, three thin pale yellow crepes rolled into neat cylinders, filled with golden amber shredded coconut, long coconut shreds visible at the cut ends, @pl
+goan_prawn_pulao: Goan prawn pulao, yellow orange rice with prawns, peas and whole spices, @k2
+dalitoy: dalitoy, smooth thin plain yellow dal soup with mustard seeds, curry leaves and dried red chilli, @s

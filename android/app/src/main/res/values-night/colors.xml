@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_background">#0C1613</color>
+    <!-- The opening starts from this colour: lib/ui/opening.dart -->
+    <color name="splash_background">#06261B</color>
+    <color name="widget_surface">#14211D</color>
+    <color name="widget_ink">#EAF1EE</color>
+    <color name="widget_leaf">#66C9A3</color>
+    <color name="widget_chilli">#FF8A73</color>
+</resources>

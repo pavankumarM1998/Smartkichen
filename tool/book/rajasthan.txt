@@ -1,0 +1,223 @@
+# dal_baati | Rajasthani | ld | 3 25 60 5 | dry | B5762F
+T Dal baati | దాల్ బాటీ | दाल बाटी | தால் பாட்டி | ದಾಲ್ ಬಾಟಿ
+= atta 400 g; rava 80 g; ghee 150 g; ajwain 0.5 tsp; toor 80 g; moong 60 g; chana_dal 60 g; masoor 40 g; tomato 2 pc; ginger 10 g; garlic 6 pc; green_chilli 2 pc; cumin 1 tsp; hing 0.25 tsp; turmeric 0.5 tsp; chilli_powder 1.5 tsp; coriander_powder 2 tsp; coriander 15 g; salt 2 tsp
+! For the baati, mix the atta, rava, ajwain, salt and half the ghee and knead to a stiff dough. | బాటీకి గోధుమ పిండి, రవ్వ, వాము, ఉప్పు, సగం నెయ్యి కలిపి గట్టిగా పిసకండి. | बाटी के लिए आटा, रवा, अजवाइन, नमक और आधा घी मिलाकर कड़ा गूँधें। | பாட்டிக்குக் கோதுமை மாவு, ரவை, ஓமம், உப்பு, பாதி நெய் சேர்த்துக் கெட்டியாகப் பிசையவும். | ಬಾಟಿಗೆ ಗೋಧಿ ಹಿಟ್ಟು, ರವೆ, ಓಮ, ಉಪ್ಪು, ಅರ್ಧ ತುಪ್ಪ ಸೇರಿಸಿ ಗಟ್ಟಿಯಾಗಿ ನಾದಿ.
+! Shape into balls, press a cross on top and boil them for ten minutes until they float. @10m | ఉండలు చేసి, పైన గాటు పెట్టి, తేలే వరకు పది నిమిషాలు నీళ్ళలో ఉడికించండి. | गोले बनाकर ऊपर क्रॉस दबाएँ और तैरने तक दस मिनट उबालें। | உருண்டைகளாக்கி, மேலே கீறி, மிதக்கும் வரை பத்து நிமிடம் வேக வைக்கவும். | ಉಂಡೆ ಮಾಡಿ, ಮೇಲೆ ಗೆರೆ ಒತ್ತಿ, ತೇಲುವವರೆಗೆ ಹತ್ತು ನಿಮಿಷ ಬೇಯಿಸಿ.
+bake @28m
+pressure toor,moong,chana_dal,masoor,turmeric ^4/4 @13m
+temper ghee > cumin,hing
+raw ggpaste,green_chilli @1m
+tomato tomato,chilli_powder,coriander_powder @5m
+add cdal
+simmer @6l
+finish coriander
+! Crack each hot baati open and drown it in ghee, then pour the dal over. | వేడి బాటీలను పగలగొట్టి నెయ్యిలో ముంచి, పైన పప్పు పోయండి. | गरम बाटी फोड़कर घी में डुबोएँ, फिर ऊपर दाल डालें। | சூடான பாட்டியை உடைத்து நெய்யில் மூழ்கடித்து, மேலே பருப்பை ஊற்றவும். | ಬಿಸಿ ಬಾಟಿಯನ್ನು ಒಡೆದು ತುಪ್ಪದಲ್ಲಿ ಮುಳುಗಿಸಿ, ಮೇಲೆ ದಾಲ್ ಹಾಕಿ.
+* Rajput soldiers buried the dough in hot sand in the morning and found bread in the evening. | రాజపుత్ర సైనికులు పొద్దున వేడి ఇసుకలో పిండి ముద్దలు పాతి, సాయంత్రం రొట్టెలు తీసేవారట. | कहते हैं राजपूत सैनिक सुबह गरम रेत में लोइयाँ दबाते और शाम को बाटी निकालते थे। | ராஜபுத்திர வீரர்கள் காலையில் சுடு மணலில் புதைத்து, மாலையில் எடுத்து உண்பார்களாம். | ರಜಪೂತ ಸೈನಿಕರು ಬೆಳಗ್ಗೆ ಬಿಸಿ ಮರಳಿನಲ್ಲಿ ಹೂತು, ಸಂಜೆ ತೆಗೆದು ತಿನ್ನುತ್ತಿದ್ದರಂತೆ.
+# churma_laddu | Rajasthani | s | 2 15 25 8 | dry | C28A44
+T Churma laddu | చూర్మా లడ్డూ | चूरमा लड्डू | சூர்மா லட்டு | ಚೂರ್ಮಾ ಲಡ್ಡು
+= atta 300 g; rava 50 g; ghee 200 g; jaggery 200 g; cardamom 4 pc; almond 25 g; poppy 1 tbsp ?; milk 60 ml
+! Rub four spoons of the ghee into the atta and rava and bind to a stiff dough with the milk. | గోధుమ పిండి, రవ్వలో నాలుగు చెంచాల నెయ్యి కలిపి, పాలతో గట్టిగా పిసకండి. | आटे और रवे में चार चम्मच घी मसलें और दूध से कड़ा गूँधें। | மாவு, ரவையில் நான்கு ஸ்பூன் நெய் பிசிறி, பாலில் கெட்டியாகப் பிசையவும். | ಹಿಟ್ಟು, ರವೆಗೆ ನಾಲ್ಕು ಚಮಚ ತುಪ್ಪ ಉಜ್ಜಿ, ಹಾಲಿನಿಂದ ಗಟ್ಟಿಯಾಗಿ ನಾದಿ.
+! Make fist-sized pieces and fry in the ghee on a low flame until brown all through. @14l | పిడికెడు ముద్దలు చేసి, సన్నని మంటపై నెయ్యిలో లోపలి వరకు ఎర్రగా వేయించండి. | मुट्ठी से दबाकर मुठिया बनाएँ और धीमी आँच पर घी में अंदर तक भूरा तलें। | கைப்பிடித் துண்டுகளாக்கி, சிறு தீயில் நெய்யில் உள்வரை சிவக்கப் பொரிக்கவும். | ಮುಷ್ಟಿಯ ತುಂಡು ಮಾಡಿ, ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ತುಪ್ಪದಲ್ಲಿ ಒಳಗಿನವರೆಗೆ ಕೆಂಪಗೆ ಕರಿಯಿರಿ.
+! Cool, break and grind to a coarse powder. | చల్లార్చి, విరిచి బరకగా పొడి చేయండి. | ठंडा करके तोड़ें और दरदरा पीसें। | ஆற வைத்து உடைத்துக் கொரகொரப்பாக அரைக்கவும். | ಆರಿಸಿ, ಮುರಿದು ತರಿಯಾಗಿ ಪುಡಿ ಮಾಡಿ.
+! Melt the jaggery in the warm ghee, pour it over the churma with the cardamom and almonds and mix. | వెచ్చటి నెయ్యిలో బెల్లం కరిగించి, యాలకులు, బాదంతో పొడిలో కలపండి. | गरम घी में गुड़ पिघलाकर इलायची और बादाम के साथ चूरमे में मिलाएँ। | வெதுவெதுப்பான நெய்யில் வெல்லம் உருக்கி, ஏலக்காய், பாதாமுடன் பொடியில் கலக்கவும். | ಬೆಚ್ಚಗಿನ ತುಪ್ಪದಲ್ಲಿ ಬೆಲ್ಲ ಕರಗಿಸಿ, ಏಲಕ್ಕಿ, ಬಾದಾಮಿಯೊಂದಿಗೆ ಪುಡಿಗೆ ಬೆರೆಸಿ.
+laddu
+* week
+# gatte_sabzi | Rajasthani | ld | 2 20 35 4 | curry | D08A2C
+T Gatte ki sabzi | గట్టే కీ సబ్జీ | गट्टे की सब्ज़ी | கட்டே சப்ஜி | ಗಟ್ಟೆ ಸಬ್ಜಿ
+= besan 200 g; curd 250 g; ghee 3 tbsp; ajwain 0.5 tsp; cumin 1 tsp; hing 0.25 tsp; ginger 10 g; chilli_powder 2 tsp; coriander_powder 1.5 tbsp; turmeric 0.5 tsp; garam_masala 0.5 tsp; coriander 10 g; salt 1.5 tsp
+! Knead the besan with ajwain, half the chilli powder, salt, a spoon of ghee and two spoons of curd, then roll into finger-thick ropes. | శనగపిండిలో వాము, సగం కారం, ఉప్పు, చెంచా నెయ్యి, రెండు చెంచాల పెరుగు కలిపి పిసికి, వేలంత లావు కడ్డీలు చేయండి. | बेसन में अजवाइन, आधी लाल मिर्च, नमक, एक चम्मच घी और दो चम्मच दही मिलाकर गूँधें और उँगली जितनी बत्तियाँ बेलें। | கடலை மாவில் ஓமம், பாதி மிளகாய்த்தூள், உப்பு, ஒரு ஸ்பூன் நெய், இரண்டு ஸ்பூன் தயிர் சேர்த்துப் பிசைந்து, விரல் தடிமன் குச்சிகளாக உருட்டவும். | ಕಡಲೆಹಿಟ್ಟಿಗೆ ಓಮ, ಅರ್ಧ ಖಾರದ ಪುಡಿ, ಉಪ್ಪು, ಒಂದು ಚಮಚ ತುಪ್ಪ, ಎರಡು ಚಮಚ ಮೊಸರು ಸೇರಿಸಿ ನಾದಿ, ಬೆರಳು ದಪ್ಪದ ಕಡ್ಡಿ ಮಾಡಿ.
+! Boil the ropes in water until bubbles show on their skin, then cut into coins. Keep the water. @11m | నీళ్ళలో పైన బుడగలు కనిపించే వరకు ఉడికించి, బిళ్ళలుగా కోయండి. ఆ నీళ్ళు ఉంచండి. | पानी में सतह पर बुलबुले दिखने तक उबालें, फिर गोल काटें। पानी रखें। | நீரில் மேலே குமிழ் தெரியும் வரை வேக வைத்து, வில்லைகளாக நறுக்கவும். அந்த நீரை வைக்கவும். | ನೀರಿನಲ್ಲಿ ಮೇಲೆ ಗುಳ್ಳೆ ಕಾಣುವವರೆಗೆ ಬೇಯಿಸಿ, ಬಿಲ್ಲೆ ಮಾಡಿ. ಆ ನೀರು ಇಡಿ.
+temper ghee > cumin,hing
+! Whisk the curd with the ginger, chilli powder, coriander powder and turmeric and stir it into the ghee until it boils. @5l | పెరుగులో అల్లం, కారం, ధనియాల పొడి, పసుపు చిలికి, నెయ్యిలో వేసి మరిగే వరకు కలపండి. | दही में अदरक, लाल मिर्च, धनिया पाउडर और हल्दी फेंटकर घी में डालें और उबलने तक चलाएँ। | தயிரில் இஞ்சி, மிளகாய்த்தூள், மல்லித்தூள், மஞ்சள் கலந்து, நெய்யில் ஊற்றிக் கொதிக்கும் வரை கிளறவும். | ಮೊಸರಿಗೆ ಶುಂಠಿ, ಖಾರ, ಧನಿಯಾ ಪುಡಿ, ಅರಿಶಿನ ಕಡೆದು, ತುಪ್ಪಕ್ಕೆ ಹಾಕಿ ಕುದಿಯುವವರೆಗೆ ಕಲಕಿ.
+! Add the gatte with two cups of their own water and simmer. @10l | గట్టేలు, వాటి నీళ్ళు రెండు కప్పులు వేసి ఉడికించండి. | गट्टे और उन्हीं का दो कप पानी डालकर पकाएँ। | கட்டேயையும் அதன் இரண்டு கப் நீரையும் சேர்த்துக் கொதிக்க விடவும். | ಗಟ್ಟೆ, ಅದರದೇ ಎರಡು ಕಪ್ ನೀರು ಹಾಕಿ ಕುದಿಸಿ.
+finish garam_masala,coriander
+serve bajra,roti
+* The desert has few vegetables. Besan stands in for all of them. | ఎడారిలో కూరగాయలు తక్కువ. వాటన్నిటి బదులు శనగపిండే. | रेगिस्तान में सब्ज़ियाँ कम हैं। सबकी जगह बेसन ले लेता है। | பாலைவனத்தில் காய்கள் குறைவு. அவை எல்லாவற்றுக்கும் பதில் கடலை மாவு. | ಮರುಭೂಮಿಯಲ್ಲಿ ತರಕಾರಿ ಕಡಿಮೆ. ಅವೆಲ್ಲದರ ಬದಲು ಕಡಲೆಹಿಟ್ಟು.
+# gatta_pulao | Rajasthani | ld | 2 25 30 4 | rice | D9A648
+T Gatte ka pulao | గట్టే పులావ్ | गट्टे का पुलाव | கட்டே புலாவ் | ಗಟ್ಟೆ ಪುಲಾವ್
+= rice 300 g; besan 150 g; curd 60 g; onion 1 pc; ghee 4 tbsp; cumin 1 tsp; clove 4 pc; cinnamon 1 pc; bay_leaf 1 pc; green_chilli 2 pc; ginger 10 g; chilli_powder 1 tsp; turmeric 0.25 tsp; coriander 10 g; salt 2 tsp
+soak rice ~20
+! Knead the besan with curd, chilli powder, turmeric, salt and a spoon of ghee. Roll into ropes, boil and cut into coins. @10m | శనగపిండిని పెరుగు, కారం, పసుపు, ఉప్పు, చెంచా నెయ్యితో పిసికి, కడ్డీలు చేసి ఉడికించి బిళ్ళలు కోయండి. | बेसन को दही, लाल मिर्च, हल्दी, नमक और एक चम्मच घी से गूँधें। बत्तियाँ बनाकर उबालें और गोल काटें। | கடலை மாவைத் தயிர், மிளகாய்த்தூள், மஞ்சள், உப்பு, ஒரு ஸ்பூன் நெய்யுடன் பிசைந்து, குச்சிகளாக்கி வேக வைத்து வில்லைகளாக்கவும். | ಕಡಲೆಹಿಟ್ಟನ್ನು ಮೊಸರು, ಖಾರ, ಅರಿಶಿನ, ಉಪ್ಪು, ಒಂದು ಚಮಚ ತುಪ್ಪದಿಂದ ನಾದಿ, ಕಡ್ಡಿ ಮಾಡಿ ಬೇಯಿಸಿ ಬಿಲ್ಲೆ ಮಾಡಿ.
+! Fry the gatte in the ghee until golden and take them out. @4m | గట్టేలను నెయ్యిలో ఎర్రగా వేయించి తీయండి. | गट्टों को घी में सुनहरा तलकर निकाल लें। | கட்டேயை நெய்யில் பொன்னிறமாக வறுத்து எடுக்கவும். | ಗಟ್ಟೆಯನ್ನು ತುಪ್ಪದಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು ತೆಗೆಯಿರಿ.
+temper ghee > cumin,clove,cinnamon,bay_leaf -
+onion onion,ginger,green_chilli @5m
+absorb rice,salt ^3 @12l
+! Fold in the gatte, cover and rest five minutes off the flame. | గట్టేలు కలిపి, మంట ఆపి అయిదు నిమిషాలు మూతపెట్టండి. | गट्टे मिलाकर, आँच बंद करके पाँच मिनट ढक दें। | கட்டேயைச் சேர்த்து, அடுப்பை அணைத்து ஐந்து நிமிடம் மூடவும். | ಗಟ್ಟೆ ಬೆರೆಸಿ, ಉರಿ ಆರಿಸಿ ಐದು ನಿಮಿಷ ಮುಚ್ಚಿ.
+finish coriander
+serve dahi,papad
+* box
+# ker_sangri_sabzi | Rajasthani | ld | 2 15 25 4 | dry | 6B4A1E
+T Ker sangri | కేర్ సాంగ్రీ | केर सांगरी | கேர் சாங்ரி | ಕೇರ್ ಸಾಂಗ್ರಿ
+= ker_sangri 100 g; curd 100 g; oil 6 tbsp; cumin 1 tsp; hing 0.25 tsp; red_chilli 4 pc; chilli_powder 1.5 tsp; coriander_powder 1.5 tbsp; turmeric 0.5 tsp; amchur 1.5 tsp; raisin 20 g; salt 1.25 tsp
+! Wash the dry ker sangri five times to take out the sand, then soak overnight. ~8h | ఎండు కేర్ సాంగ్రీని ఇసుక పోయేలా అయిదుసార్లు కడిగి, రాత్రంతా నానబెట్టండి. | सूखी केर सांगरी को रेत निकलने तक पाँच बार धोएँ, फिर रात भर भिगोएँ। | காய்ந்த கேர் சாங்ரியை மணல் போக ஐந்து முறை கழுவி, இரவு முழுவதும் ஊற வைக்கவும். | ಒಣ ಕೇರ್ ಸಾಂಗ್ರಿಯನ್ನು ಮರಳು ಹೋಗುವಂತೆ ಐದು ಸಲ ತೊಳೆದು, ರಾತ್ರಿಯಿಡೀ ನೆನೆಸಿ.
+boil ker_sangri @12m
+temper oil > cumin,hing,red_chilli
+! Lower the flame and stir in the curd mixed with the chilli powder, coriander powder and turmeric until oil shows. @4l | మంట తగ్గించి, కారం, ధనియాల పొడి, పసుపు కలిపిన పెరుగు వేసి నూనె తేలే వరకు కలపండి. | आँच धीमी करके लाल मिर्च, धनिया पाउडर और हल्दी मिला दही डालें और तेल छूटने तक चलाएँ। | தீயைக் குறைத்து, மிளகாய்த்தூள், மல்லித்தூள், மஞ்சள் கலந்த தயிரைச் சேர்த்து எண்ணெய் பிரியும் வரை கிளறவும். | ಉರಿ ಕಡಿಮೆ ಮಾಡಿ, ಖಾರ, ಧನಿಯಾ ಪುಡಿ, ಅರಿಶಿನ ಬೆರೆಸಿದ ಮೊಸರು ಹಾಕಿ ಎಣ್ಣೆ ಬಿಡುವವರೆಗೆ ಕಲಕಿ.
+add ker_sangri,raisin,amchur,salt
+dry @8l
+serve bajra,poori
+* week
+* Berries and beans of desert trees. In famine years they fed whole villages. | ఎడారి చెట్ల కాయలు, గింజలు. కరువులో ఊళ్ళకు ఊళ్ళనే కాపాడాయి. | रेगिस्तानी पेड़ों की फलियाँ और बेरियाँ। अकाल में इन्होंने गाँव के गाँव पाले। | பாலைவன மரங்களின் காய்கள். பஞ்ச காலத்தில் ஊர்களையே காப்பாற்றின. | ಮರುಭೂಮಿಯ ಮರದ ಕಾಯಿಗಳು. ಬರಗಾಲದಲ್ಲಿ ಊರೂರನ್ನೇ ಸಾಕಿದವು.
+# laal_maas | Rajasthani | ld | 2 20 70 5 | curry | 9E1B10
+T Laal maas | లాల్ మాస్ | लाल मांस | லால் மாஸ் | ಲಾಲ್ ಮಾಸ್
+= mutton 800 g; red_chilli 18 pc; curd 200 g; onion 3 pc; garlic 20 pc; ginger 10 g; coriander_powder 1.5 tbsp; cumin 1 tsp; clove 5 pc; cardamom 4 pc; cinnamon 1 pc; bay_leaf 2 pc; turmeric 0.25 tsp; ghee 6 tbsp; salt 1.75 tsp
+! Soak the red chillies in hot water and grind with half the garlic to a red paste. | ఎండుమిర్చి వేడినీళ్ళలో నానబెట్టి సగం వెల్లుల్లితో రుబ్బండి. | सूखी लाल मिर्च गरम पानी में भिगोकर आधे लहसुन के साथ पीसें। | காய்ந்த மிளகாயை வெந்நீரில் ஊற வைத்துப் பாதி பூண்டுடன் அரைக்கவும். | ಒಣ ಮೆಣಸಿನಕಾಯಿಯನ್ನು ಬಿಸಿನೀರಿನಲ್ಲಿ ನೆನೆಸಿ ಅರ್ಧ ಬೆಳ್ಳುಳ್ಳಿಯೊಂದಿಗೆ ರುಬ್ಬಿ.
+marinate mutton > curd,ground,turmeric,salt ~2h
+temper ghee > cumin,clove,cardamom,cinnamon,bay_leaf
+onion onion @10m
+raw ggpaste @2m
+sear mutton,coriander_powder @10h
+boilin hotwater ^2
+meat @45l
+coal
+serve bajra,roti
+* Mathania chillies give the red without killing you. Mix Kashmiri and hot ones if you can't find them. | మథానియా మిర్చి ఎక్కువ కారం లేకుండా ఎర్రదనం ఇస్తుంది. లేకపోతే కాశ్మీరీ, మామూలు మిర్చి కలపండి. | मथानिया मिर्च जान लिए बिना लाल रंग देती है। न मिले तो कश्मीरी और तीखी मिर्च मिलाएँ। | மதானியா மிளகாய் அதிகக் காரமின்றிச் சிவப்பைத் தரும். கிடைக்காவிட்டால் காஷ்மீரியும் கார மிளகாயும் கலக்கவும். | ಮಥಾನಿಯಾ ಮೆಣಸಿನಕಾಯಿ ಹೆಚ್ಚು ಖಾರವಿಲ್ಲದೆ ಕೆಂಪು ಕೊಡುತ್ತದೆ. ಸಿಗದಿದ್ದರೆ ಕಾಶ್ಮೀರಿ, ಖಾರದ್ದು ಬೆರೆಸಿ.
+# safed_maas | Rajasthani | ld | 2 15 60 5 | curry | EBDDBD
+T Safed maas (white mutton) | సఫేద్ మాస్ | सफ़ेद मांस | சஃபேத் மாஸ் (வெள்ளை மட்டன்) | ಸಫೇದ್ ಮಾಸ್
+= mutton 700 g; curd 200 g; cashew 40 g; almond 20 g; poppy 1 tbsp; coconut 0.15 pc; onion 2 pc; ginger 15 g; garlic 8 pc; green_chilli 4 pc; cardamom 5 pc; clove 4 pc; cinnamon 1 pc; pepper 1 tsp; cream 60 ml; ghee 5 tbsp; salt 1.5 tsp
+softsoak cashew,almond,poppy ~20
+grind cashew,almond,poppy,coconut
+! Boil the mutton for five minutes in salted water and throw the water away, so that the gravy stays white. @5m | మటన్‌ను ఉప్పు నీళ్ళలో అయిదు నిమిషాలు మరిగించి ఆ నీళ్ళు పారబోయండి, గ్రేవీ తెల్లగా ఉంటుంది. | मटन को नमक के पानी में पाँच मिनट उबालकर पानी फेंक दें, ताकि तरी सफ़ेद रहे। | மட்டனை உப்பு நீரில் ஐந்து நிமிடம் கொதிக்க வைத்து நீரைக் கொட்டவும், குழம்பு வெள்ளையாக இருக்கும். | ಮಟನ್ ಅನ್ನು ಉಪ್ಪು ನೀರಿನಲ್ಲಿ ಐದು ನಿಮಿಷ ಕುದಿಸಿ ನೀರು ಚೆಲ್ಲಿ, ಸಾರು ಬಿಳಿಯಾಗಿರುತ್ತದೆ.
+temper ghee > cardamom,clove,cinnamon,pepper -
+soft onion,ginger,garlic,green_chilli @6m
+add mutton,curd,salt
+boilin hotwater ^1.5
+meat @38l
+pastein ^0.5 @7l
+finish cream
+* Royal kitchens made the red one for soldiers and the white one for guests. | రాజ వంటశాలల్లో సైనికులకు ఎర్రది, అతిథులకు తెల్లది. | शाही रसोई में लाल सैनिकों के लिए बनता था, सफ़ेद मेहमानों के लिए। | அரண்மனைச் சமையலில் வீரர்களுக்குச் சிவப்பு, விருந்தினருக்கு வெள்ளை. | ಅರಮನೆಯಲ್ಲಿ ಸೈನಿಕರಿಗೆ ಕೆಂಪು, ಅತಿಥಿಗಳಿಗೆ ಬಿಳಿ.
+# bajra_roti | Rajasthani | ld | 2 10 15 4 | flat | A38B6A
+T Bajra roti | బాజ్రా రోటీ (సజ్జ) | बाजरे की रोटी | பாஜ்ரா ரொட்டி (கம்பு) | ಬಾಜ್ರಾ ರೊಟ್ಟಿ (ಸಜ್ಜೆ)
+= bajra 400 g; ghee 3 tbsp; salt 0.75 tsp ?
+! Grind the bajra to fresh flour, or use flour bought this week. Old bajra flour is bitter. | సజ్జలు తాజాగా పట్టించండి. పాత సజ్జ పిండి చేదుగా ఉంటుంది. | बाजरा ताज़ा पिसवाएँ। पुराना बाजरे का आटा कड़वा होता है। | கம்பைப் புதிதாக அரைக்கவும். பழைய கம்பு மாவு கசக்கும். | ಸಜ್ಜೆಯನ್ನು ತಾಜಾ ಬೀಸಿಸಿ. ಹಳೆಯ ಸಜ್ಜೆ ಹಿಟ್ಟು ಕಹಿಯಾಗುತ್ತದೆ.
+! Knead flour for one roti at a time with hot water, pressing with the heel of your palm until smooth. | ఒక్కో రొట్టెకు సరిపడా పిండిని వేడి నీళ్ళతో, అరచేత్తో నొక్కుతూ నునుపుగా పిసకండి. | एक बार में एक रोटी का आटा गरम पानी से हथेली से दबाते हुए चिकना गूँधें। | ஒரு நேரத்தில் ஒரு ரொட்டிக்கான மாவைச் சுடுநீரில், உள்ளங்கையால் அழுத்தி வழவழப்பாகப் பிசையவும். | ಒಂದು ಸಲಕ್ಕೆ ಒಂದು ರೊಟ್ಟಿಯ ಹಿಟ್ಟನ್ನು ಬಿಸಿನೀರಿನಿಂದ, ಅಂಗೈಯಿಂದ ಒತ್ತುತ್ತಾ ನುಣುಪಾಗಿ ನಾದಿ.
+pat @3m
+! Hold it over the flame for a moment to puff, then spread ghee on it. | మంటపై క్షణం పెట్టి పొంగనిచ్చి నెయ్యి రాయండి. | पल भर आँच पर फुलाएँ, फिर घी लगाएँ। | தீயில் சிறிது காட்டி உப்ப வைத்து, நெய் தடவவும். | ಉರಿಯ ಮೇಲೆ ಕ್ಷಣ ಹಿಡಿದು ಉಬ್ಬಿಸಿ, ತುಪ್ಪ ಸವರಿ.
+serve garlic,jag
+* Winter bread. It warms you from inside, so go easy in May. | చలికాలపు రొట్టె. లోపలి నుండి వేడి ఇస్తుంది, వేసవిలో తగ్గించండి. | सर्दी की रोटी। अंदर से गरमाहट देती है, मई में कम खाएँ। | குளிர்கால ரொட்டி. உள்ளிருந்து சூடு தரும், மே மாதத்தில் குறைக்கவும். | ಚಳಿಗಾಲದ ರೊಟ್ಟಿ. ಒಳಗಿನಿಂದ ಬಿಸಿ ಕೊಡುತ್ತದೆ, ಬೇಸಿಗೆಯಲ್ಲಿ ಕಡಿಮೆ ಮಾಡಿ.
+# bajra_khichdi | Rajasthani | ld | 1 15 35 4 | bowl | 9C8A66
+T Bajre ki khichdi | బాజ్రా ఖిచ్డీ (సజ్జ) | बाजरे की खिचड़ी | பாஜ்ரா கிச்சடி (கம்பு) | ಬಾಜ್ರಾ ಖಿಚಡಿ
+= bajra 200 g; moong 100 g; ghee 4 tbsp; cumin 1 tsp; hing 0.25 tsp; ginger 10 g; green_chilli 2 pc; turmeric 0.25 tsp; salt 1.25 tsp
+! Wet the bajra, pound it lightly until the husk comes off, winnow it and soak it with the moong. ~2h | సజ్జలు తడిపి, పొట్టు పోయే వరకు దంచి చెరిగి, పెసరపప్పుతో నానబెట్టండి. | बाजरे को गीला करके छिलका उतरने तक कूटें, फटकें और मूंग दाल के साथ भिगोएँ। | கம்பை ஈரமாக்கி, உமி போக இடித்துப் புடைத்து, பாசிப்பருப்புடன் ஊற வைக்கவும். | ಸಜ್ಜೆಯನ್ನು ಒದ್ದೆ ಮಾಡಿ, ಹೊಟ್ಟು ಹೋಗುವಂತೆ ಕುಟ್ಟಿ ಕೇರಿ, ಹೆಸರುಬೇಳೆಯೊಂದಿಗೆ ನೆನೆಸಿ.
+temper ghee > cumin,hing
+raw ginger,green_chilli @1m
+pressure bajra,moong,turmeric,salt ^4.5/6 @20m
+! Stir well, thin with hot water if needed and pour more ghee on top. | బాగా కలిపి, కావాలంటే వేడి నీళ్ళు పోసి, పైన ఇంకా నెయ్యి వేయండి. | अच्छी तरह चलाएँ, ज़रूरत हो तो गरम पानी मिलाएँ और ऊपर और घी डालें। | நன்றாகக் கிளறி, தேவைப்பட்டால் சுடுநீர் சேர்த்து, மேலே இன்னும் நெய் ஊற்றவும். | ಚೆನ್ನಾಗಿ ಕಲಕಿ, ಬೇಕಾದರೆ ಬಿಸಿನೀರು ಸೇರಿಸಿ, ಮೇಲೆ ಇನ್ನಷ್ಟು ತುಪ್ಪ ಹಾಕಿ.
+serve jag,dahi
+* kids
+# jodhpuri_kadhi | Rajasthani | ld | 1 5 30 4 | curry | E2BE52
+T Rajasthani kadhi (no pakoras) | రాజస్థానీ కడ్హీ | राजस्थानी कढ़ी | ராஜஸ்தானி கடி | ರಾಜಸ್ಥಾನಿ ಕಢಿ
+= curd 400 g; besan 50 g; ginger 10 g; green_chilli 3 pc; garlic 4 pc; turmeric 0.25 tsp; chilli_powder 1 tsp; cumin 1 tsp; mustard 0.5 tsp; methi_seed 0.25 tsp; clove 3 pc; red_chilli 3 pc; hing 0.25 tsp; curry_leaf 8 pc; ghee 2 tbsp; salt 1.25 tsp
+whisk curd,besan,turmeric,salt
+! Thin it with four cups of water and strain. | నాలుగు కప్పుల నీళ్ళతో పల్చగా చేసి వడకట్టండి. | चार कप पानी मिलाकर पतला करें और छान लें। | நான்கு கப் நீர் சேர்த்து நீர்க்க வைத்து வடிகட்டவும். | ನಾಲ್ಕು ಕಪ್ ನೀರು ಸೇರಿಸಿ ತೆಳು ಮಾಡಿ ಸೋಸಿ.
+temper ghee > cumin,mustard,methi_seed,clove,hing,curry_leaf
+raw ginger,garlic,green_chilli @1m
+! Pour in the curd mixture and stir without stopping until the first boil, then let it bubble slowly. @20l | పెరుగు మిశ్రమం పోసి, మొదటి పొంగు వరకు ఆపకుండా కలిపి, తర్వాత నెమ్మదిగా మరగనివ్వండి. | दही का घोल डालकर पहले उबाल तक लगातार चलाएँ, फिर धीरे-धीरे पकने दें। | தயிர்க் கலவையை ஊற்றி, முதல் கொதி வரை நிறுத்தாமல் கிளறி, பிறகு மெதுவாகக் கொதிக்க விடவும். | ಮೊಸರಿನ ಮಿಶ್ರಣ ಹಾಕಿ, ಮೊದಲ ಕುದಿವರೆಗೆ ನಿಲ್ಲಿಸದೆ ಕಲಕಿ, ನಂತರ ನಿಧಾನವಾಗಿ ಕುದಿಯಲು ಬಿಡಿ.
+pour ghee > red_chilli,chilli_powder
+serve rice,bajra
+* Old sour curd makes the best kadhi. This is where it should go, not down the sink. | పులిసిన పాత పెరుగే కడ్హీకి మంచిది. పారేయకండి. | पुराना खट्टा दही ही सबसे अच्छी कढ़ी बनाता है। फेंकें नहीं। | புளித்த பழைய தயிரே கடிக்குச் சிறந்தது. வீச வேண்டாம். | ಹುಳಿ ಬಂದ ಹಳೆ ಮೊಸರೇ ಕಢಿಗೆ ಉತ್ತಮ. ಎಸೆಯಬೇಡಿ.
+# papad_sabzi | Rajasthani | ld | 1 5 12 4 | curry | C06A25
+T Papad ki sabzi | పాపడ్ కీ సబ్జీ (అప్పడాల కూర) | पापड़ की सब्ज़ी | அப்பள சப்ஜி | ಹಪ್ಪಳದ ಸಬ್ಜಿ
+= papad 6 pc; curd 250 g; besan 1 tsp; chilli_powder 1.25 tsp; coriander_powder 1 tbsp; turmeric 0.25 tsp; cumin 1 tsp; hing 0.25 tsp; ginger 10 g; green_chilli 2 pc; ghee 2 tbsp; coriander 10 g; salt 0.5 tsp
+! Roast the papads and break them into large pieces. | అప్పడాలు కాల్చి పెద్ద ముక్కలు చేయండి. | पापड़ सेंककर बड़े टुकड़ों में तोड़ें। | அப்பளத்தைச் சுட்டு பெரிய துண்டுகளாக உடைக்கவும். | ಹಪ್ಪಳ ಸುಟ್ಟು ದೊಡ್ಡ ಚೂರು ಮಾಡಿ.
+whisk curd,besan,chilli_powder,coriander_powder,turmeric
+temper ghee > cumin,hing
+raw ginger,green_chilli @1m
+curdcook curd @6l
+! Slip in the papad, simmer for two minutes and serve before it goes soft. @2l | అప్పడాలు వేసి రెండు నిమిషాలు ఉడికించి, మెత్తబడే ముందే వడ్డించండి. | पापड़ डालकर दो मिनट पकाएँ और गलने से पहले परोसें। | அப்பளத்தைப் போட்டு இரண்டு நிமிடம் கொதிக்க விட்டு, நமத்துப் போகும் முன் பரிமாறவும். | ಹಪ್ಪಳ ಹಾಕಿ ಎರಡು ನಿಮಿಷ ಕುದಿಸಿ, ಮೆತ್ತಗಾಗುವ ಮೊದಲು ಬಡಿಸಿ.
+finish coriander,salt
+* Papad is salty already. Taste first, salt last. | అప్పడాల్లోనే ఉప్పు ఉంటుంది. ముందు రుచి చూసి, చివర్లో ఉప్పు. | पापड़ में पहले से नमक है। पहले चखें, नमक बाद में। | அப்பளத்திலேயே உப்பு உண்டு. முதலில் ருசி பார்த்து, கடைசியில் உப்பு. | ಹಪ್ಪಳದಲ್ಲೇ ಉಪ್ಪಿದೆ. ಮೊದಲು ರುಚಿ ನೋಡಿ, ಕೊನೆಗೆ ಉಪ್ಪು.
+# mangodi_aloo | Rajasthani | ld | 1 15 30 4 | curry | C9892F
+T Mangodi aloo (moong nuggets) | మంగోడీ ఆలూ (పెసర వడియాలు) | मंगोड़ी आलू | மங்கோடி ஆலு (பாசிப்பருப்பு வடகம்) | ಮಂಗೋಡಿ ಆಲೂ
+= moong 120 g; potato 3 pc; tomato 2 pc; onion 1 pc; ginger 10 g; green_chilli 2 pc; cumin 1 tsp; hing 0.25 tsp; chilli_powder 1 tsp; coriander_powder 1.5 tsp; turmeric 0.5 tsp; coriander 10 g; oil 5 tbsp; salt 1.5 tsp
+soak moong ~3h
+coarse moong,ginger,green_chilli
+drop oil @7m
+temper oil > cumin,hing
+onion onion @6m
+tomato tomato,chilli_powder,coriander_powder,turmeric @5m
+boilin potato,salt ^2.5
+simmer @10m
+! Add the mangodi and cook until they have drunk the gravy and gone soft. @7l | మంగోడీలు వేసి, గ్రేవీ పీల్చుకుని మెత్తబడే వరకు ఉడికించండి. | मंगोड़ी डालें और रस पीकर नरम होने तक पकाएँ। | மங்கோடியைச் சேர்த்து, குழம்பை உறிஞ்சி மென்மையாகும் வரை வேக வைக்கவும். | ಮಂಗೋಡಿ ಹಾಕಿ, ಸಾರು ಹೀರಿ ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish coriander
+* In summer, dry the raw drops in the sun for two days. They keep for a year. | వేసవిలో ఈ ముద్దలను రెండు రోజులు ఎండబెడితే ఏడాది ఉంటాయి. | गरमी में कच्ची मंगोड़ी दो दिन धूप में सुखाएँ तो साल भर चलती है। | வெயில் காலத்தில் இரண்டு நாள் வெயிலில் உலர்த்தினால் ஒரு வருடம் இருக்கும். | ಬೇಸಿಗೆಯಲ್ಲಿ ಎರಡು ದಿನ ಬಿಸಿಲಲ್ಲಿ ಒಣಗಿಸಿದರೆ ವರ್ಷ ಇರುತ್ತವೆ.
+# lehsun_chutney | Rajasthani | bld | 1 10 8 8 | bowl | A8200F
+T Lehsun ki chutney (red garlic chutney) | లెహసున్ చట్నీ (వెల్లుల్లి) | लहसुन की चटनी | பூண்டு சட்னி (ராஜஸ்தானி) | ಬೆಳ್ಳುಳ್ಳಿ ಚಟ್ನಿ (ರಾಜಸ್ಥಾನಿ)
+= garlic 40 pc; red_chilli 12 pc; cumin 1 tsp; coriander_powder 1 tsp; amchur 1 tsp; oil 6 tbsp; salt 1.25 tsp
+softsoak red_chilli ~20
+grind garlic,red_chilli,cumin,salt
+! Heat the oil well, lower the flame and cook the paste, stirring, until the oil turns red and floats. @7l | నూనె బాగా వేడి చేసి, మంట తగ్గించి, ముద్దను కలుపుతూ నూనె ఎర్రబడి తేలే వరకు వేయించండి. | तेल अच्छा गरम करें, आँच धीमी करके पेस्ट को तेल लाल होकर ऊपर आने तक चलाते हुए पकाएँ। | எண்ணெயை நன்றாகச் சூடாக்கி, தீயைக் குறைத்து, விழுதை எண்ணெய் சிவந்து மிதக்கும் வரை கிளறவும். | ಎಣ್ಣೆ ಚೆನ್ನಾಗಿ ಕಾಯಿಸಿ, ಉರಿ ಕಡಿಮೆ ಮಾಡಿ, ಮಸಾಲೆಯನ್ನು ಎಣ್ಣೆ ಕೆಂಪಾಗಿ ತೇಲುವವರೆಗೆ ಕಲಕುತ್ತಾ ಹುರಿಯಿರಿ.
+add coriander_powder,amchur
+serve bajra,bati
+* It keeps for two weeks in the fridge under its layer of oil. | నూనె పొర కింద ఫ్రిజ్‌లో రెండు వారాలు ఉంటుంది. | तेल की परत के नीचे फ्रिज में दो हफ़्ते चलती है। | எண்ணெய் மூடியிருந்தால் ஃப்ரிட்ஜில் இரண்டு வாரம் இருக்கும். | ಎಣ್ಣೆಯ ಪದರದಡಿ ಫ್ರಿಜ್‌ನಲ್ಲಿ ಎರಡು ವಾರ ಇರುತ್ತದೆ.
+# mirchi_vada | Rajasthani | s | 2 25 15 4 | dry | C98A2B
+T Jodhpuri mirchi vada | జోధ్‌పురీ మిర్చీ వడా | जोधपुरी मिर्ची वड़ा | ஜோத்பூரி மிர்ச்சி வடை | ಜೋಧಪುರಿ ಮಿರ್ಚಿ ವಡಾ
+= green_chilli 10 pc; potato 4 pc; besan 180 g; coriander 15 g; fennel 1 tsp; chilli_powder 1 tsp; amchur 1 tsp; hing 0.1 tsp; turmeric 0.25 tsp; baking_soda 0.1 tsp; oil 300 ml; salt 1.5 tsp
+boil potato
+stuffing potato,coriander,fennel,chilli_powder,amchur,salt
+! Take the big, thick green chillies, slit and seed them and stuff them full of potato. | పెద్ద లావు పచ్చిమిర్చి చీల్చి, గింజలు తీసి ఆలూ కూరండి. | बड़ी मोटी हरी मिर्च चीरकर बीज निकालें और आलू भर दें। | பெரிய தடித்த பச்சை மிளகாயைக் கீறி, விதை நீக்கி உருளையை அடைக்கவும். | ದೊಡ್ಡ ದಪ್ಪ ಹಸಿಮೆಣಸು ಸೀಳಿ, ಬೀಜ ತೆಗೆದು ಆಲೂಗಡ್ಡೆ ತುಂಬಿ.
+batter besan,turmeric,hing,baking_soda
+dip green_chilli
+deepfry oil @7m
+serve ichutney,tea
+* hotoil
+# pyaaz_kachori | Rajasthani | bs | 3 35 30 5 | dry | C4833A
+T Jodhpuri pyaaz kachori | ప్యాజ్ కచోరీ (ఉల్లి) | प्याज़ की कचौरी | வெங்காய கச்சோரி | ಈರುಳ್ಳಿ ಕಚೋರಿ
+= maida 300 g; ghee 4 tbsp; onion 4 pc; potato 1 pc; besan 2 tbsp; fennel 1 tsp; coriander_seed 1 tsp; nigella 0.5 tsp; chilli_powder 1 tsp; garam_masala 0.5 tsp; hing 0.25 tsp; green_chilli 2 pc; oil 300 ml; salt 1.5 tsp
+rub maida > ghee
+stiff maida,salt ~30
+! Fry the onions and green chillies with the fennel, coriander seeds, nigella, hing and besan until soft and dry, then mix in mashed potato, chilli powder and garam masala. @9m | ఉల్లిపాయలు, పచ్చిమిర్చిని సోంపు, ధనియాలు, కలోంజీ, ఇంగువ, శనగపిండితో పొడిగా వేయించి, చిదిమిన ఆలూ, కారం, గరం మసాలా కలపండి. | प्याज़ और हरी मिर्च को सौंफ, साबुत धनिया, कलौंजी, हींग और बेसन के साथ सूखा भूनें, फिर मसला आलू, लाल मिर्च और गरम मसाला मिलाएँ। | வெங்காயம், பச்சை மிளகாயைச் சோம்பு, மல்லி, கருஞ்சீரகம், பெருங்காயம், கடலை மாவுடன் வதக்கி, மசித்த உருளை, மிளகாய்த்தூள், கரம் மசாலா சேர்க்கவும். | ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸನ್ನು ಸೋಂಪು, ಕೊತ್ತಂಬರಿ ಬೀಜ, ಕಲೋಂಜಿ, ಇಂಗು, ಕಡಲೆಹಿಟ್ಟಿನೊಂದಿಗೆ ಹುರಿದು, ಹಿಸುಕಿದ ಆಲೂ, ಖಾರ, ಗರಂ ಮಸಾಲೆ ಸೇರಿಸಿ.
+fill
+! Press each one flat with your palm and fry in barely warm oil, slowly, until it swells and hardens. @18l | అరచేత్తో నొక్కి, గోరువెచ్చని నూనెలో నెమ్మదిగా, పొంగి గట్టిపడే వరకు వేయించండి. | हथेली से चपटा करें और हल्के गरम तेल में धीरे-धीरे फूलकर कड़ा होने तक तलें। | உள்ளங்கையால் அழுத்தி, மிதமான எண்ணெயில் மெதுவாக உப்பிக் கெட்டியாகும் வரை பொரிக்கவும். | ಅಂಗೈಯಿಂದ ಒತ್ತಿ, ಉಗುರುಬೆಚ್ಚಗಿನ ಎಣ್ಣೆಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಉಬ್ಬಿ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಕರಿಯಿರಿ.
+serve ichutney,tea
+* Hot oil gives you bubbles and a raw middle. Start warm, finish hot. | నూనె ఎక్కువ వేడైతే బుడగలు వచ్చి లోపల పచ్చిగా ఉంటుంది. | तेज़ गरम तेल में बुलबुले आते हैं और अंदर कच्चा रहता है। | அதிகச் சூட்டில் குமிழ் வந்து உள்ளே வேகாது. | ಎಣ್ಣೆ ಹೆಚ್ಚು ಕಾದರೆ ಗುಳ್ಳೆ ಬಂದು ಒಳಗೆ ಹಸಿಯಾಗಿರುತ್ತದೆ.
+# khoba_roti | Rajasthani | ld | 2 15 20 3 | flat | CFA15E
+T Khoba roti (pinched roti) | ఖోబా రోటీ | खोबा रोटी | கோபா ரொட்டி | ಖೋಬಾ ರೋಟಿ
+= atta 350 g; ghee 5 tbsp; cumin 1 tsp; salt 1 tsp
+stiff atta,cumin,salt ~20
+! Roll into a thick round, put it on a warm tawa and pinch the top all over into small wells while the bottom sets. @4l | మందంగా ఒత్తి, గోరువెచ్చని పెనంపై వేసి, అడుగు కాలుతుండగా పైన అంతా చిన్న గుంటలుగా గిల్లండి. | मोटी रोटी बेलकर हल्के गरम तवे पर रखें और नीचे सिकते समय ऊपर चुटकी से छोटे-छोटे गड्ढे बनाएँ। | தடிமனாகத் தேய்த்து மிதமான கல்லில் போட்டு, அடி வேகும்போது மேலே முழுவதும் சிறு குழிகளாகக் கிள்ளவும். | ದಪ್ಪ ಲಟ್ಟಿಸಿ ಬೆಚ್ಚಗಿನ ಕಾವಲಿಗೆ ಹಾಕಿ, ಅಡಿ ಬೇಯುವಾಗ ಮೇಲೆಲ್ಲ ಸಣ್ಣ ಗುಳಿಗಳಾಗಿ ಚಿವುಟಿ.
+! Turn it over and cook on the lowest flame until biscuit-brown. @12l | తిప్పి, అతి సన్నని మంటపై బిస్కెట్ రంగు వచ్చే వరకు కాల్చండి. | पलटकर सबसे धीमी आँच पर बिस्कुट जैसा भूरा होने तक सेंकें। | திருப்பி, மிகச் சிறு தீயில் பிஸ்கட் நிறம் வரும் வரை சுடவும். | ತಿರುಗಿಸಿ, ಅತಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬಿಸ್ಕತ್ ಬಣ್ಣ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Fill the wells with warm ghee. | గుంటల్లో వెచ్చటి నెయ్యి నింపండి. | गड्ढों में गरम घी भरें। | குழிகளில் சூடான நெய் நிரப்பவும். | ಗುಳಿಗಳಲ್ಲಿ ಬೆಚ್ಚಗಿನ ತುಪ್ಪ ತುಂಬಿ.
+serve dal,garlic
+* The pinching is a game for children. Let them. | ఆ గిల్లడం పిల్లలకు ఆట. వాళ్ళకే ఇవ్వండి. | चुटकी काटना बच्चों का खेल है। उन्हें करने दें। | கிள்ளுவது குழந்தைகளுக்கு விளையாட்டு. அவர்களிடம் விடுங்கள். | ಚಿವುಟುವುದು ಮಕ್ಕಳಿಗೆ ಆಟ. ಅವರಿಗೇ ಬಿಡಿ.
+# bajra_raab | Rajasthani | b | 1 5 20 4 | glass | A98F63
+T Bajre ki raab (warm millet drink) | బాజ్రా రాబ్ | बाजरे की राब | பாஜ்ரா ராப் (கம்பு பானம்) | ಬಾಜ್ರಾ ರಾಬ್
+= bajra 80 g; ghee 1.5 tbsp; jaggery 60 g; dry_ginger 0.5 tsp; ajwain 0.5 tsp; almond 10 g ?
+powder bajra
+gheeroast ghee > bajra,ajwain @5l
+! Pour in four cups of water with the jaggery, stirring, and simmer until it coats the spoon. @11l | నాలుగు కప్పుల నీళ్ళు, బెల్లం కలుపుతూ పోసి, గరిటెకు పట్టే వరకు మరిగించండి. | चार कप पानी और गुड़ चलाते हुए डालें और चम्मच पर चढ़ने तक पकाएँ। | நான்கு கப் நீர், வெல்லத்தைக் கிளறியபடி சேர்த்து, கரண்டியில் ஒட்டும் வரை காய்ச்சவும். | ನಾಲ್ಕು ಕಪ್ ನೀರು, ಬೆಲ್ಲ ಕಲಕುತ್ತಾ ಹಾಕಿ, ಚಮಚಕ್ಕೆ ಅಂಟುವವರೆಗೆ ಕುದಿಸಿ.
+finish dry_ginger
+hot
+* Given to new mothers, to anyone with a cold. | బాలింతలకు, జలుబు చేసిన వాళ్ళకు ఇస్తారు. | नई माँओं को और सर्दी-ज़ुकाम में पिलाते हैं। | புதிய தாய்மாருக்கும் சளி பிடித்தவர்களுக்கும் கொடுப்பார்கள். | ಬಾಣಂತಿಯರಿಗೆ, ನೆಗಡಿಯಾದವರಿಗೆ ಕೊಡುತ್ತಾರೆ.
+# moong_dal_halwa | Rajasthani | s | 2 10 45 6 | bowl | D39A2D
+T Moong dal halwa | మూంగ్ దాల్ హల్వా | मूंग दाल हलवा | பாசிப்பருப்பு அல்வா | ಹೆಸರುಬೇಳೆ ಹಲ್ವಾ
+= moong 200 g; ghee 180 g; sugar 220 g; milk 400 ml; khoya 60 g ?; cardamom 5 pc; almond 15 g; saffron 0.1 g ?
+soak moong ~4h
+coarse moong
+! Fry the paste in the ghee on a low flame, stirring without a break, until it is brown and grainy and the ghee comes out. @28l | ముద్దను నెయ్యిలో సన్నని మంటపై ఆపకుండా కలుపుతూ, గోధుమ రంగు వచ్చి నెయ్యి బయటికి వచ్చే వరకు వేయించండి. | पेस्ट को घी में धीमी आँच पर बिना रुके चलाते हुए भूरा, दानेदार और घी छूटने तक भूनें। | விழுதை நெய்யில் சிறு தீயில் நிறுத்தாமல் கிளறி, பழுப்பாகி நெய் பிரியும் வரை வறுக்கவும். | ಮಸಾಲೆಯನ್ನು ತುಪ್ಪದಲ್ಲಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬಿಡದೆ ಕಲಕುತ್ತಾ, ಕಂದಾಗಿ ತುಪ್ಪ ಬಿಡುವವರೆಗೆ ಹುರಿಯಿರಿ.
+milk hotmilk @5l
+sweeten sugar @6l
+finish cardamom,almond
+* Your arm will complain at twenty minutes. The halwa begins at twenty-one. | ఇరవై నిమిషాలకు చెయ్యి నొప్పి. ఇరవై ఒకటో నిమిషంలోనే హల్వా మొదలు. | बीस मिनट पर बाँह शिकायत करेगी। हलवा इक्कीसवें मिनट से शुरू होता है। | இருபது நிமிடத்தில் கை வலிக்கும். இருபத்தொன்றில்தான் அல்வா தொடங்கும். | ಇಪ್ಪತ್ತು ನಿಮಿಷಕ್ಕೆ ಕೈ ನೋಯುತ್ತದೆ. ಹಲ್ವಾ ಶುರುವಾಗುವುದು ಇಪ್ಪತ್ತೊಂದಕ್ಕೆ.
+# ghevar | Rajasthani | s | 3 20 40 6 | dry | E3B24A
+T Ghevar | ఘేవర్ | घेवर | கேவர் | ಘೇವರ್
+= maida 200 g; ghee 60 g; milk 100 ml; lemon 0.25 pc; sugar 250 g; khoya 80 g ?; almond 15 g; cardamom 3 pc; saffron 0.1 g ?; oil 400 ml
+! Rub the solid ghee with ice until white and creamy, then whisk in the maida, milk, lemon juice and three cups of ice-cold water to a very thin batter. | గడ్డ నెయ్యిని ఐస్‌తో తెల్లగా రుద్ది, మైదా, పాలు, నిమ్మరసం, మూడు కప్పుల చల్లటి నీళ్ళతో చాలా పల్చటి పిండి చేయండి. | जमे घी को बर्फ़ से सफ़ेद होने तक मसलें, फिर मैदा, दूध, नींबू का रस और तीन कप बर्फ़ीला पानी मिलाकर बहुत पतला घोल बनाएँ। | உறைந்த நெய்யை ஐஸ் கொண்டு வெண்மையாகத் தேய்த்து, மைதா, பால், எலுமிச்சைச் சாறு, மூன்று கப் குளிர்ந்த நீர் சேர்த்து மிக நீர்த்த மாவாக்கவும். | ಗಟ್ಟಿ ತುಪ್ಪವನ್ನು ಐಸ್‌ನಿಂದ ಬಿಳಿಯಾಗುವವರೆಗೆ ಉಜ್ಜಿ, ಮೈದಾ, ಹಾಲು, ನಿಂಬೆರಸ, ಮೂರು ಕಪ್ ತಣ್ಣೀರು ಸೇರಿಸಿ ತುಂಬಾ ತೆಳು ಹಿಟ್ಟು ಮಾಡಿ.
+! Half fill a tall pot with hot oil. Pour one spoon of batter from a height into the centre and wait until the bubbles settle. Repeat fifteen times. @15m | లోతైన గిన్నెలో సగం వేడి నూనె పోసి, ఎత్తు నుండి మధ్యలో ఒక చెంచా పిండి పోసి, బుడగలు తగ్గే వరకు ఆగండి. ఇలా పదిహేనుసార్లు. | ऊँचे बर्तन में आधा गरम तेल लें। ऊँचाई से बीच में एक चम्मच घोल डालें, बुलबुले बैठने दें। ऐसा पंद्रह बार करें। | ஆழமான பாத்திரத்தில் பாதி சூடான எண்ணெய் வைத்து, உயரத்திலிருந்து நடுவில் ஒரு ஸ்பூன் மாவு ஊற்றி, குமிழி அடங்கும் வரை காத்திருக்கவும். பதினைந்து முறை செய்யவும். | ಎತ್ತರದ ಪಾತ್ರೆಯಲ್ಲಿ ಅರ್ಧ ಕಾದ ಎಣ್ಣೆ ಹಾಕಿ, ಎತ್ತರದಿಂದ ನಡುವೆ ಒಂದು ಚಮಚ ಹಿಟ್ಟು ಸುರಿದು, ಗುಳ್ಳೆ ತಗ್ಗುವವರೆಗೆ ಕಾಯಿರಿ. ಹೀಗೆ ಹದಿನೈದು ಸಲ.
+! Lift the golden honeycomb out through its middle hole and drain it well. | బంగారు రంగు తేనెపట్టును మధ్య రంధ్రం నుండి పైకి తీసి నూనె ఓడ్చండి. | सुनहरे जालीदार घेवर को बीच के छेद से उठाकर तेल निथारें। | பொன்னிறத் தேன்கூட்டை நடுத் துளை வழியே தூக்கி எண்ணெய் வடிக்கவும். | ಹೊಂಬಣ್ಣದ ಜೇನುಗೂಡನ್ನು ನಡುವಿನ ತೂತಿನಿಂದ ಎತ್ತಿ ಎಣ್ಣೆ ಬಸಿಯಿರಿ.
+syrup sugar,cardamom ^0.75 @7m
+! Spoon the syrup over the ghevar and finish with almonds. | ఘేవర్‌పై పాకం పోసి బాదం చల్లండి. | घेवर पर चाशनी डालें और बादाम सजाएँ। | கேவர் மேல் பாகை ஊற்றி பாதாம் தூவவும். | ಘೇವರ್ ಮೇಲೆ ಪಾಕ ಹಾಕಿ ಬಾದಾಮಿ ಉದುರಿಸಿ.
+* Teej is not Teej without it. The batter must stay ice cold till the last spoon. | తీజ్ పండుగకు ఇది తప్పనిసరి. పిండి చివరి వరకు చల్లగా ఉండాలి. | इसके बिना तीज नहीं। घोल आखिरी चम्मच तक बर्फ़ जैसा ठंडा रहे। | தீஜ் பண்டிகைக்கு இது கட்டாயம். மாவு கடைசி வரை குளிர்ந்தே இருக்க வேண்டும். | ತೀಜ್ ಹಬ್ಬಕ್ಕೆ ಇದು ಬೇಕೇ ಬೇಕು. ಹಿಟ್ಟು ಕೊನೆಯವರೆಗೆ ತಣ್ಣಗಿರಬೇಕು.
+# kabuli_jodhpuri | Rajasthani | ld | 2 25 40 5 | rice | D7B062
+T Jodhpuri kabuli (layered rice) | జోధ్‌పురీ కాబులీ | जोधपुरी काबुली | ஜோத்பூரி காபூலி | ಜೋಧಪುರಿ ಕಾಬೂಲಿ
+= rice 350 g; curd 250 g; potato 2 pc; carrot 1 pc; cauliflower 200 g; peas 100 g; bread 3 pc; cashew 25 g; raisin 20 g; cumin 1 tsp; clove 4 pc; cardamom 4 pc; cinnamon 1 pc; chilli_powder 1.5 tsp; coriander_powder 1.5 tsp; turmeric 0.25 tsp; mint 15 g; ghee 4 tbsp; oil 4 tbsp; salt 2.25 tsp
+cookrice
+! Fry cubes of bread, potato and cauliflower in the oil until golden and set aside. @9m | బ్రెడ్, బంగాళాదుంప, కాలీఫ్లవర్ ముక్కలు నూనెలో ఎర్రగా వేయించి పక్కన పెట్టండి. | ब्रेड, आलू और फूलगोभी के टुकड़े तेल में सुनहरे तलकर रखें। | பிரெட், உருளைக்கிழங்கு, காலிஃப்ளவர் துண்டுகளை எண்ணெயில் பொன்னிறமாக வறுத்து வைக்கவும். | ಬ್ರೆಡ್, ಆಲೂಗಡ್ಡೆ, ಹೂಕೋಸು ತುಂಡುಗಳನ್ನು ಎಣ್ಣೆಯಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು ಇಡಿ.
+nuts ghee > cashew,raisin
+temper ghee > cumin,clove,cardamom,cinnamon -
+fry carrot,peas @4m
+! Stir in the curd beaten with the chilli powder, coriander powder, turmeric and salt and cook until thick. @6l | కారం, ధనియాల పొడి, పసుపు, ఉప్పు కలిపిన పెరుగు వేసి చిక్కబడే వరకు ఉడికించండి. | लाल मिर्च, धनिया पाउडर, हल्दी और नमक मिला फेंटा दही डालकर गाढ़ा होने तक पकाएँ। | மிளகாய்த்தூள், மல்லித்தூள், மஞ்சள், உப்பு கலந்த தயிரைச் சேர்த்துக் கெட்டியாகும் வரை வேக வைக்கவும். | ಖಾರ, ಧನಿಯಾ ಪುಡಿ, ಅರಿಶಿನ, ಉಪ್ಪು ಬೆರೆಸಿದ ಮೊಸರು ಹಾಕಿ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Layer rice, vegetables, bread, nuts and mint, ending with rice. | అన్నం, కూరగాయలు, బ్రెడ్, జీడిపప్పు, పుదీనా పొరలుగా వేసి, పైన అన్నం వేయండి. | चावल, सब्ज़ियाँ, ब्रेड, मेवे और पुदीना परतों में लगाएँ, ऊपर चावल रखें। | சாதம், காய்கள், பிரெட், முந்திரி, புதினா அடுக்கி, மேலே சாதம் வைக்கவும். | ಅನ್ನ, ತರಕಾರಿ, ಬ್ರೆಡ್, ಗೋಡಂಬಿ, ಪುದೀನ ಪದರವಾಗಿ ಹಾಕಿ, ಮೇಲೆ ಅನ್ನ ಇಡಿ.
+dum @14l
+serve raita
+* A vegetarian answer to biryani, from the kitchens of Jodhpur. | బిర్యానీకి జోధ్‌పూర్ వంటశాలల శాకాహార జవాబు. | बिरयानी का शाकाहारी जवाब, जोधपुर की रसोई से। | பிரியாணிக்கு ஜோத்பூர் சமையலறையின் சைவப் பதில். | ಬಿರಿಯಾನಿಗೆ ಜೋಧಪುರದ ಅಡುಗೆಮನೆಯ ಸಸ್ಯಾಹಾರಿ ಉತ್ತರ.

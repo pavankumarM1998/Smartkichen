@@ -1,0 +1,224 @@
+# goan_fish_curry | Goan | ld | 1 20 20 4 | curry | D9661F
+T Goan fish curry (xitt kodi) | గోవా చేపల కూర | गोवा फिश करी (शीत कोडी) | கோவா மீன் குழம்பு | ಗೋವಾ ಮೀನು ಸಾರು
+= fish 600 g; coconut 0.7 pc; red_chilli 8 pc; coriander_seed 1.5 tbsp; cumin 0.5 tsp; pepper 0.5 tsp; turmeric 0.5 tsp; garlic 6 pc; ginger 10 g; tamarind 15 g; onion 1 pc; green_chilli 3 pc; coconut_oil 1 tbsp; salt 1.5 tsp
+marinate fish > turmeric,salt ~15
+softsoak red_chilli,coriander_seed,tamarind ~15
+grind coconut,red_chilli,coriander_seed,cumin,pepper,garlic,ginger,tamarind
+soft coconut_oil,onion @4m
+pastein ^2.5 @8m
+add green_chilli
+fish fish @7l
+rest ~15
+serve rice,pickle
+* nextday
+# chicken_xacuti | Goan | ld | 2 25 40 5 | curry | 7A3B18
+T Chicken xacuti | చికెన్ షకుటి | चिकन शकुटी | சிக்கன் ஷகுட்டி | ಚಿಕನ್ ಶಕುಟಿ
+= chicken 800 g; coconut 0.6 pc; onion 3 pc; red_chilli 8 pc; coriander_seed 2 tbsp; poppy 1 tbsp; cumin 1 tsp; pepper 1 tsp; fennel 1 tsp; clove 5 pc; cinnamon 1 pc; star_anise 1 pc; nutmeg 0.15 pc; turmeric 0.5 tsp; ginger 15 g; garlic 12 pc; tamarind 10 g; coconut_oil 4 tbsp; salt 1.75 tsp
+marinate chicken > ggpaste,turmeric,salt ~30
+roast red_chilli,coriander_seed,poppy,cumin,pepper,fennel,clove,cinnamon,star_anise @4l
+! Roast the coconut with one sliced onion, slowly, until coffee brown. Grind it with the spices, nutmeg and tamarind. @9l | కొబ్బరి, ఒక ఉల్లిపాయ కాఫీ రంగు వచ్చే వరకు నెమ్మదిగా వేయించి, మసాలాలు, జాజికాయ, చింతపండుతో రుబ్బండి. | नारियल और एक कटा प्याज़ धीरे-धीरे कॉफ़ी जैसा भूरा भूनें। मसालों, जायफल और इमली के साथ पीसें। | தேங்காய், ஒரு வெங்காயத்தைக் காபி நிறம் வரும் வரை மெதுவாக வறுத்து, மசாலா, ஜாதிக்காய், புளியுடன் அரைக்கவும். | ತೆಂಗು, ಒಂದು ಈರುಳ್ಳಿಯನ್ನು ಕಾಫಿ ಬಣ್ಣ ಬರುವವರೆಗೆ ನಿಧಾನವಾಗಿ ಹುರಿದು, ಮಸಾಲೆ, ಜಾಯಿಕಾಯಿ, ಹುಣಸೆಯೊಂದಿಗೆ ರುಬ್ಬಿ.
+onion coconut_oil,onion @7m
+sear chicken @5h
+pastein ^2
+meat @20l
+serve rice,pav
+* The colour comes from patience with the coconut, not from more chilli. | ఆ రంగు కొబ్బరిని ఓపిగ్గా వేయించడం వల్ల వస్తుంది, ఎక్కువ కారం వల్ల కాదు. | रंग नारियल को धीरज से भूनने से आता है, ज़्यादा मिर्च से नहीं। | நிறம் தேங்காயைப் பொறுமையாக வறுப்பதால் வரும், அதிக மிளகாயால் அல்ல. | ಬಣ್ಣ ಬರುವುದು ತೆಂಗನ್ನು ತಾಳ್ಮೆಯಿಂದ ಹುರಿಯುವುದರಿಂದ, ಹೆಚ್ಚು ಖಾರದಿಂದಲ್ಲ.
+# chicken_cafreal | Goan | ld | 1 20 30 4 | dry | 4F7A2B
+T Chicken cafreal | చికెన్ కఫ్రియల్ | चिकन कैफ्रियल | சிக்கன் கஃப்ரியல் | ಚಿಕನ್ ಕಫ್ರಿಯಲ್
+= chicken 800 g; coriander 80 g; mint 15 g; green_chilli 6 pc; ginger 20 g; garlic 12 pc; pepper 1 tsp; cumin 1 tsp; clove 4 pc; cinnamon 1 pc; lemon 2 pc; vinegar 1 tbsp; potato 2 pc; onion 1 pc; oil 4 tbsp; salt 1.75 tsp
+! Grind the coriander leaves, mint, green chillies, ginger, garlic, pepper, cumin, cloves, cinnamon, vinegar and salt to a green paste. | కొత్తిమీర, పుదీనా, పచ్చిమిర్చి, అల్లం, వెల్లుల్లి, మిరియాలు, జీలకర్ర, లవంగం, దాల్చినచెక్క, వెనిగర్, ఉప్పు పచ్చటి ముద్దగా రుబ్బండి. | हरा धनिया, पुदीना, हरी मिर्च, अदरक, लहसुन, काली मिर्च, जीरा, लौंग, दालचीनी, सिरका और नमक पीसकर हरा पेस्ट बनाएँ। | கொத்தமல்லி, புதினா, பச்சை மிளகாய், இஞ்சி, பூண்டு, மிளகு, சீரகம், கிராம்பு, பட்டை, வினிகர், உப்பைப் பச்சை விழுதாக அரைக்கவும். | ಕೊತ್ತಂಬರಿ, ಪುದೀನ, ಹಸಿಮೆಣಸು, ಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಮೆಣಸು, ಜೀರಿಗೆ, ಲವಂಗ, ಚಕ್ಕೆ, ವಿನೆಗರ್, ಉಪ್ಪು ಹಸಿರು ಪೇಸ್ಟ್ ಆಗಿ ರುಬ್ಬಿ.
+marinate chicken > ground,lemon ~2h
+panfry oil @10m
+! Add the rest of the marinade with a splash of water, cover and cook until tender and almost dry. @16l | మిగిలిన మసాలా, కొంచెం నీళ్ళు వేసి మూతపెట్టి, మెత్తబడి పొడిగా అయ్యే వరకు ఉడికించండి. | बचा मसाला थोड़े पानी के साथ डालें, ढककर नरम और लगभग सूखा होने तक पकाएँ। | மீதி மசாலாவைச் சிறிது நீருடன் சேர்த்து, மூடி, மென்மையாகி வற்றும் வரை வேக வைக்கவும். | ಉಳಿದ ಮಸಾಲೆಯನ್ನು ಸ್ವಲ್ಪ ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ, ಮುಚ್ಚಿ, ಮೃದುವಾಗಿ ಒಣಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Fry potato slices golden in the same pan and serve with onion rings. @7m | అదే పెనంలో ఆలూ ముక్కలు ఎర్రగా వేయించి, ఉల్లి చక్రాలతో వడ్డించండి. | उसी तवे में आलू के टुकड़े सुनहरे तलें और प्याज़ के छल्लों के साथ परोसें। | அதே சட்டியில் உருளைத் துண்டுகளைப் பொன்னிறமாக வறுத்து, வெங்காய வளையங்களுடன் பரிமாறவும். | ಅದೇ ಬಾಣಲೆಯಲ್ಲಿ ಆಲೂ ಹೋಳು ಹುರಿದು, ಈರುಳ್ಳಿ ಬಿಲ್ಲೆಯೊಂದಿಗೆ ಬಡಿಸಿ.
+* It came to Goa on Portuguese ships from Africa and never went home. | పోర్చుగీసు ఓడల్లో ఆఫ్రికా నుండి గోవా వచ్చి ఇక్కడే ఉండిపోయింది. | यह पुर्तगाली जहाज़ों में अफ्रीका से गोवा आया और यहीं बस गया। | போர்ச்சுகீசியக் கப்பல்களில் ஆப்பிரிக்காவிலிருந்து கோவா வந்து இங்கேயே தங்கிவிட்டது. | ಪೋರ್ಚುಗೀಸ್ ಹಡಗಿನಲ್ಲಿ ಆಫ್ರಿಕಾದಿಂದ ಗೋವಾಗೆ ಬಂದು ಇಲ್ಲೇ ಉಳಿಯಿತು.
+# pork_vindaloo | Goan | ld | 2 25 50 5 | curry | 9E2A12
+T Pork vindaloo (vindalho) | పోర్క్ విందాలూ | पोर्क विंदालू | பன்றி இறைச்சி விண்டாலு | ಪೋರ್ಕ್ ವಿಂದಾಲು
+= pork 750 g; red_chilli 14 pc; garlic 16 pc; ginger 20 g; vinegar 5 tbsp; cumin 1 tsp; mustard 1 tsp; pepper 1 tsp; clove 6 pc; cinnamon 1 pc; turmeric 0.5 tsp; sugar 1 tsp; onion 3 pc; oil 3 tbsp; salt 2 tsp
+! Soak the red chillies in the vinegar for twenty minutes, then grind with the garlic, ginger, cumin, mustard, pepper, cloves, cinnamon, turmeric and sugar. | ఎండుమిర్చి వెనిగర్‌లో ఇరవై నిమిషాలు నానబెట్టి, వెల్లుల్లి, అల్లం, జీలకర్ర, ఆవాలు, మిరియాలు, లవంగం, దాల్చినచెక్క, పసుపు, పంచదారతో రుబ్బండి. | सूखी मिर्च को सिरके में बीस मिनट भिगोएँ, फिर लहसुन, अदरक, जीरा, राई, काली मिर्च, लौंग, दालचीनी, हल्दी और चीनी के साथ पीसें। | காய்ந்த மிளகாயை வினிகரில் இருபது நிமிடம் ஊற வைத்து, பூண்டு, இஞ்சி, சீரகம், கடுகு, மிளகு, கிராம்பு, பட்டை, மஞ்சள், சர்க்கரையுடன் அரைக்கவும். | ಒಣಮೆಣಸನ್ನು ವಿನೆಗರ್‌ನಲ್ಲಿ ಇಪ್ಪತ್ತು ನಿಮಿಷ ನೆನೆಸಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಶುಂಠಿ, ಜೀರಿಗೆ, ಸಾಸಿವೆ, ಮೆಣಸು, ಲವಂಗ, ಚಕ್ಕೆ, ಅರಿಶಿನ, ಸಕ್ಕರೆಯೊಂದಿಗೆ ರುಬ್ಬಿ.
+marinate pork > ground,salt ~4h
+onion oil,onion @9m
+sear pork @6h
+boilin hotwater ^1.5
+meat @35l
+serve rice,pav
+* It means wine and garlic. There was never any aloo in it. | దీని అర్థం వైన్, వెల్లుల్లి. ఇందులో ఆలూ ఎప్పుడూ లేదు. | इसका मतलब है वाइन और लहसुन। इसमें आलू कभी था ही नहीं। | இதன் பொருள் வைன், பூண்டு. இதில் ஆலு எப்போதும் இருந்ததில்லை. | ಇದರ ಅರ್ಥ ವೈನ್ ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿ. ಇದರಲ್ಲಿ ಆಲೂ ಎಂದೂ ಇರಲಿಲ್ಲ.
+* nextday
+# prawn_balchao | Goan | ld | 2 20 20 4 | dry | A62B14
+T Prawn balchao | రొయ్యల బల్చావ్ | झींगा बालचाओ | இறால் பல்சாவ் | ಸಿಗಡಿ ಬಲ್ಚಾವ್
+= prawns 500 g; onion 3 pc; tomato 2 pc; red_chilli 12 pc; garlic 12 pc; ginger 15 g; vinegar 4 tbsp; cumin 1 tsp; pepper 0.5 tsp; clove 5 pc; cinnamon 1 pc; turmeric 0.5 tsp; sugar 1.5 tsp; curry_leaf 10 pc; oil 6 tbsp; salt 1.5 tsp
+marinate prawns > turmeric,salt ~15
+softsoak red_chilli ~15
+grind red_chilli,garlic,ginger,cumin,pepper,clove,cinnamon,vinegar
+aside oil > prawns
+onion onion,curry_leaf @9m
+tomato tomato @5m
+pastefry @6l
+add sugar
+back prawns @4l
+serve rice,pav
+* A pickle that is eaten as a curry. It keeps a week in the fridge and gets better every day. | కూరలా తినే పచ్చడి. ఫ్రిజ్‌లో వారం ఉంటుంది, రోజురోజుకీ రుచి పెరుగుతుంది. | सब्ज़ी की तरह खाया जाने वाला अचार। फ्रिज में हफ्ता भर चलता है और हर दिन बेहतर होता है। | குழம்பாகச் சாப்பிடும் ஊறுகாய். ஃப்ரிட்ஜில் ஒரு வாரம் இருக்கும், நாளுக்கு நாள் சுவை கூடும். | ಸಾರಿನಂತೆ ತಿನ್ನುವ ಉಪ್ಪಿನಕಾಯಿ. ಫ್ರಿಜ್‌ನಲ್ಲಿ ವಾರ ಇರುತ್ತದೆ, ದಿನದಿನ ರುಚಿ ಹೆಚ್ಚುತ್ತದೆ.
+# ros_omelette | Goan | bs | 1 10 20 3 | curry | D68A2C
+T Ros omelette | రస్ ఆమ్లెట్ | रस ऑमलेट | ரஸ் ஆம்லெட் | ರಸ್ ಆಮ್ಲೆಟ್
+= egg 6 pc; onion 3 pc; tomato 1 pc; coconut 0.4 pc; red_chilli 5 pc; coriander_seed 1 tbsp; cumin 0.5 tsp; pepper 0.5 tsp; clove 3 pc; garlic 5 pc; turmeric 0.25 tsp; green_chilli 2 pc; coriander 10 g; pav 6 pc; oil 5 tbsp; salt 1.5 tsp
+frygrind coconut,red_chilli,coriander_seed,cumin,pepper,clove,garlic @5l
+! Fry two onions in two spoons of oil until brown, add the tomato and turmeric and cook until mushy. @9m | రెండు ఉల్లిపాయలు రెండు చెంచాల నూనెలో ఎర్రగా వేయించి, టమాటా, పసుపు వేసి మెత్తబడనివ్వండి. | दो प्याज़ दो चम्मच तेल में भूरे भूनें, टमाटर और हल्दी डालकर गलने तक पकाएँ। | இரண்டு வெங்காயத்தை இரண்டு ஸ்பூன் எண்ணெயில் வறுத்து, தக்காளி, மஞ்சள் சேர்த்துக் குழைய வதக்கவும். | ಎರಡು ಈರುಳ್ಳಿಯನ್ನು ಎರಡು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಕಂದಾಗುವಂತೆ ಹುರಿದು, ಟೊಮೆಟೊ, ಅರಿಶಿನ ಹಾಕಿ ಮೆತ್ತಗಾಗಿಸಿ.
+pastein ^2 @8l
+! Beat the eggs with the last onion, green chillies, coriander leaves and salt, and fry omelettes in the rest of the oil. @6m | గుడ్లు, మిగిలిన ఉల్లిపాయ, పచ్చిమిర్చి, కొత్తిమీర, ఉప్పు గిలకొట్టి, మిగతా నూనెలో ఆమ్లెట్లు వేయండి. | अंडों को बचे प्याज़, हरी मिर्च, हरे धनिये और नमक के साथ फेंटें और बचे तेल में ऑमलेट बनाएँ। | முட்டையை மீதி வெங்காயம், பச்சை மிளகாய், கொத்தமல்லி, உப்புடன் அடித்து, மீதி எண்ணெயில் ஆம்லெட் போடவும். | ಮೊಟ್ಟೆಯನ್ನು ಉಳಿದ ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಕೊತ್ತಂಬರಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ಕಲಕಿ, ಉಳಿದ ಎಣ್ಣೆಯಲ್ಲಿ ಆಮ್ಲೆಟ್ ಮಾಡಿ.
+! Pour the hot gravy over the omelette and mop it up with pav. | వేడి గ్రేవీ ఆమ్లెట్‌పై పోసి, పావ్‌తో అద్దుకుని తినండి. | गरम रस ऑमलेट पर डालें और पाव से पोंछकर खाएँ। | சூடான குழம்பை ஆம்லெட் மேல் ஊற்றி, பாவால் தொட்டுச் சாப்பிடவும். | ಬಿಸಿ ರಸವನ್ನು ಆಮ್ಲೆಟ್ ಮೇಲೆ ಸುರಿದು, ಪಾವ್‌ನಿಂದ ಅದ್ದಿ ತಿನ್ನಿ.
+* The midnight food of Goa: left-over xacuti gravy works even better. | గోవా అర్ధరాత్రి తిండి: మిగిలిన షకుటి గ్రేవీ అయితే ఇంకా రుచి. | गोवा का आधी रात का खाना: बची शकुटी की ग्रेवी हो तो और भी बढ़िया। | கோவாவின் நள்ளிரவு உணவு: மீந்த ஷகுட்டிக் குழம்பு இன்னும் சிறப்பு. | ಗೋವಾದ ಮಧ್ಯರಾತ್ರಿ ತಿಂಡಿ: ಉಳಿದ ಶಕುಟಿ ರಸವಿದ್ದರೆ ಇನ್ನೂ ಚೆನ್ನ.
+# recheado_fish | Goan | ld | 1 20 15 4 | dry | A83217
+T Recheado mackerel | రేషాద్ బంగడా (కారం నింపిన చేప) | रेशाद बांगड़ा | ரேஷாத் அயிலை மீன் | ರೇಶಾದ್ ಬಂಗುಡೆ
+= fish 600 g; red_chilli 12 pc; garlic 10 pc; ginger 10 g; vinegar 3 tbsp; tamarind 5 g; cumin 1 tsp; pepper 0.75 tsp; clove 4 pc; cinnamon 1 pc; turmeric 0.5 tsp; sugar 1 tsp; rava 40 g; oil 5 tbsp; salt 1.5 tsp
+softsoak red_chilli ~15
+! Grind them with the garlic, ginger, vinegar, tamarind, cumin, pepper, cloves, cinnamon, turmeric, sugar and salt to a thick red paste, using no water. | వెల్లుల్లి, అల్లం, వెనిగర్, చింతపండు, జీలకర్ర, మిరియాలు, లవంగం, దాల్చినచెక్క, పసుపు, పంచదార, ఉప్పుతో నీళ్ళు లేకుండా చిక్కటి ఎర్ర ముద్దగా రుబ్బండి. | लहसुन, अदरक, सिरका, इमली, जीरा, काली मिर्च, लौंग, दालचीनी, हल्दी, चीनी और नमक के साथ बिना पानी गाढ़ा लाल पेस्ट पीसें। | பூண்டு, இஞ்சி, வினிகர், புளி, சீரகம், மிளகு, கிராம்பு, பட்டை, மஞ்சள், சர்க்கரை, உப்புடன் நீர் இல்லாமல் கெட்டிச் சிவப்பு விழுதாக அரைக்கவும். | ಬೆಳ್ಳುಳ್ಳಿ, ಶುಂಠಿ, ವಿನೆಗರ್, ಹುಣಸೆ, ಜೀರಿಗೆ, ಮೆಣಸು, ಲವಂಗ, ಚಕ್ಕೆ, ಅರಿಶಿನ, ಸಕ್ಕರೆ, ಉಪ್ಪಿನೊಂದಿಗೆ ನೀರಿಲ್ಲದೆ ಗಟ್ಟಿ ಕೆಂಪು ಮಸಾಲೆ ರುಬ್ಬಿ.
+! Cut a pocket along both sides of the backbone of each whole fish, fill it with the paste and rub the rest outside. ~20 | చేప వెన్నెముకకు రెండు వైపులా చీల్చి, ముద్ద నింపి, మిగతాది పైన రాయండి. | हर साबुत मछली की रीढ़ के दोनों ओर जेब बनाएँ, पेस्ट भरें और बाकी ऊपर मलें। | முழு மீனின் முதுகெலும்பின் இருபுறமும் கீறி, விழுதை நிரப்பி, மீதியை மேலே தடவவும். | ಇಡೀ ಮೀನಿನ ಬೆನ್ನೆಲುಬಿನ ಎರಡೂ ಬದಿ ಸೀಳಿ, ಮಸಾಲೆ ತುಂಬಿ, ಉಳಿದದ್ದನ್ನು ಮೇಲೆ ಸವರಿ.
+dip rava
+panfry oil @10m
+serve rice,solkadhi,lemon
+* freshfish
+# prawn_caldine | Goan | ld | 1 20 20 4 | curry | E9C04A
+T Prawn caldine (mild yellow curry) | రొయ్యల కల్దీన్ | झींगा काल्दीन | இறால் கல்தீன் | ಸಿಗಡಿ ಕಲ್ದೀನ್
+= prawns 500 g; coconut_milk 400 ml; onion 2 pc; tomato 1 pc; green_chilli 5 pc; coriander_seed 1 tbsp; cumin 1 tsp; pepper 0.5 tsp; poppy 1 tsp; garlic 5 pc; ginger 10 g; turmeric 0.5 tsp; tamarind 5 g; oil 3 tbsp; salt 1.5 tsp
+marinate prawns > turmeric,salt ~15
+softsoak coriander_seed,poppy ~15
+grind coriander_seed,poppy,cumin,pepper,garlic,ginger,tamarind
+soft oil,onion @4m
+tomato tomato @4m
+pastefry @4l
+cocoin coconut_milk @5l
+prawn prawns,green_chilli @5m
+serve rice,poi
+* kids
+# khatkhate | Goan | ld | 2 25 35 6 | curry | D09A3C
+T Khatkhate (festive vegetable stew) | ఖట్‌ఖటే | खटखटे | கட்கடே | ಖಟ್‌ಖಟೆ
+= toor 100 g; potato 1 pc; carrot 1 pc; radish 1 pc; drumstick 1 pc; pumpkin 150 g; raw_banana 1 pc; sweet_potato 1 pc; corn 1 pc; coconut 0.6 pc; red_chilli 7 pc; turmeric 0.5 tsp; kokum 6 g; jaggery 20 g; pepper 0.5 tsp; coconut_oil 1 tbsp; salt 2 tsp
+pressure toor,turmeric ^3/3 @11m
+big potato,carrot,radish,drumstick,pumpkin,raw_banana,sweet_potato,corn
+boilin hotwater,veg ^3
+veg @15m
+grind coconut,red_chilli
+pastein ^1 @5l
+add cdal,kokum,jaggery,salt
+! Crush the pepper into the coconut oil and stir it in at the end. | మిరియాలు దంచి కొబ్బరి నూనెలో కలిపి చివర్లో వేయండి. | काली मिर्च कूटकर नारियल तेल में मिलाएँ और अंत में डालें। | மிளகை இடித்துத் தேங்காய் எண்ணெயில் கலந்து கடைசியில் சேர்க்கவும். | ಮೆಣಸು ಜಜ್ಜಿ ತೆಂಗಿನ ಎಣ್ಣೆಯಲ್ಲಿ ಬೆರೆಸಿ ಕೊನೆಗೆ ಹಾಕಿ.
+serve rice,poori
+* Made for Ganesh Chaturthi without onion or garlic. Tradition asks for at least five vegetables. | గణేశ్ చతుర్థికి ఉల్లి, వెల్లుల్లి లేకుండా చేస్తారు. కనీసం ఐదు కూరగాయలు ఉండాలి. | गणेश चतुर्थी पर बिना प्याज़-लहसुन बनता है। परंपरा में कम से कम पाँच सब्ज़ियाँ होती हैं। | விநாயகர் சதுர்த்திக்கு வெங்காயம், பூண்டு இல்லாமல் செய்வது. குறைந்தது ஐந்து காய்கள் வேண்டும். | ಗಣೇಶ ಚತುರ್ಥಿಗೆ ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಇಲ್ಲದೆ ಮಾಡುತ್ತಾರೆ. ಕನಿಷ್ಠ ಐದು ತರಕಾರಿ ಬೇಕು.
+# mushroom_tonak | Goan | bld | 1 20 25 4 | curry | 8A5524
+T Mushroom tonak | పుట్టగొడుగుల తోణాక్ | मशरूम तोणाक | காளான் தோணாக் | ಅಣಬೆ ತೋಣಾಕ್
+= mushroom 400 g; onion 2 pc; coconut 0.5 pc; red_chilli 6 pc; coriander_seed 1.5 tbsp; pepper 0.5 tsp; clove 4 pc; cinnamon 1 pc; fennel 0.5 tsp; poppy 1 tsp; garlic 6 pc; turmeric 0.25 tsp; tamarind 5 g; coconut_oil 3 tbsp; salt 1.5 tsp
+roast red_chilli,coriander_seed,pepper,clove,cinnamon,fennel,poppy @4l
+! Fry the coconut and garlic in a spoon of the oil until brown and grind with the spices and tamarind. @5l | కొబ్బరి, వెల్లుల్లి చెంచా నూనెలో ఎర్రగా వేయించి, మసాలాలు, చింతపండుతో రుబ్బండి. | नारियल और लहसुन एक चम्मच तेल में भूरा भूनकर मसालों और इमली के साथ पीसें। | தேங்காய், பூண்டை ஒரு ஸ்பூன் எண்ணெயில் வறுத்து, மசாலா, புளியுடன் அரைக்கவும். | ತೆಂಗು, ಬೆಳ್ಳುಳ್ಳಿಯನ್ನು ಒಂದು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಹುರಿದು, ಮಸಾಲೆ, ಹುಣಸೆಯೊಂದಿಗೆ ರುಬ್ಬಿ.
+onion coconut_oil,onion @6m
+fry mushroom,turmeric,salt @6h
+pastein ^1.5 @9l
+serve poi,poori
+* In the rains Goans hunt wild mushrooms for this. Button mushrooms love the masala too. | వర్షాకాలంలో గోవా వాళ్ళు అడవి పుట్టగొడుగులు వెతుకుతారు. మామూలువి కూడా బాగుంటాయి. | बारिश में गोवा वाले जंगली मशरूम खोजते हैं। बटन मशरूम भी इसमें खूब जमते हैं। | மழைக்காலத்தில் கோவாவில் காட்டுக் காளான் தேடுவார்கள். சாதாரணக் காளானும் பொருந்தும். | ಮಳೆಗಾಲದಲ್ಲಿ ಗೋವಾದವರು ಕಾಡು ಅಣಬೆ ಹುಡುಕುತ್ತಾರೆ. ಸಾಮಾನ್ಯ ಅಣಬೆಯೂ ಚೆನ್ನ.
+# ambot_tik | Goan | ld | 1 20 15 4 | curry | B5301A
+T Ambot tik (sour and hot fish) | అంబోట్ తీక్ | आंबट तीक | அம்போட் தீக் | ಅಂಬಟ್ ತೀಕ್
+= fish 600 g; red_chilli 12 pc; garlic 8 pc; ginger 10 g; cumin 0.5 tsp; pepper 0.5 tsp; turmeric 0.5 tsp; tamarind 15 g; kokum 5 g; vinegar 1 tbsp; onion 1 pc; coconut_oil 3 tbsp; salt 1.5 tsp
+softsoak red_chilli,tamarind ~15
+grind red_chilli,tamarind,garlic,ginger,cumin,pepper,turmeric,vinegar
+soft coconut_oil,onion @5m
+pastefry @4l
+boilin hotwater,kokum,salt ^2 @5m
+fish fish @8l
+serve rice
+* No coconut here: only sour and fire. That is why it keeps so well on a boat. | ఇందులో కొబ్బరి లేదు: పులుపు, కారం మాత్రమే. అందుకే పడవలో కూడా నిల్వ ఉంటుంది. | इसमें नारियल नहीं: बस खटास और आग। इसीलिए नाव पर भी टिकती है। | இதில் தேங்காய் இல்லை: புளிப்பும் காரமும் மட்டுமே. அதனால் படகிலும் கெடாது. | ಇದರಲ್ಲಿ ತೆಂಗಿಲ್ಲ: ಹುಳಿ, ಖಾರ ಮಾತ್ರ. ಅದಕ್ಕೇ ದೋಣಿಯಲ್ಲೂ ಕೆಡುವುದಿಲ್ಲ.
+# dalitoy | Goan | ld | 1 5 20 4 | soup | E6B93F
+T Dalitoy (Konkani dal) | దాళితోయ్ | दाळीतोय | தாளிதோய் | ದಾಳಿತೋಯ್
+= toor 180 g; green_chilli 5 pc; ginger 10 g; mustard 1 tsp; red_chilli 3 pc; curry_leaf 12 pc; hing 0.25 tsp; coriander 10 g; coconut_oil 2 tbsp; salt 1.25 tsp
+pressure toor ^3/4 @13m
+mashdal cdal
+boilin hotwater,green_chilli,gpaste,salt ^1.5 @7m
+pour coconut_oil > mustard,red_chilli,curry_leaf,hing
+finish coriander
+serve rice,papad
+* lowoil
+# sannas | Goan | bs | 2 20 20 5 | dry | F4EFE4
+T Sannas (steamed coconut rice cakes) | సన్నాస్ | सन्नास | சன்னாஸ் | ಸನ್ನಾಸ್
+= rice 350 g; urad 60 g; coconut 0.6 pc; yeast 1 tsp; sugar 3 tbsp; oil 1 tbsp; salt 1 tsp
+soak rice,urad ~5h
+wetgrind rice,urad,coconut
+! Stir the yeast and sugar into half a cup of warm water, wait ten minutes until it foams and mix it into the batter. | ఈస్ట్, పంచదార అరకప్పు గోరువెచ్చని నీళ్ళలో కలిపి, పది నిమిషాలు నురుగు వచ్చాక పిండిలో కలపండి. | खमीर और चीनी आधे कप गुनगुने पानी में घोलें, दस मिनट झाग आने दें और घोल में मिलाएँ। | ஈஸ்ட், சர்க்கரையை அரை கப் வெதுவெதுப்பான நீரில் கரைத்து, பத்து நிமிடம் நுரை வந்ததும் மாவில் கலக்கவும். | ಈಸ್ಟ್, ಸಕ್ಕರೆಯನ್ನು ಅರ್ಧ ಕಪ್ ಬೆಚ್ಚಗಿನ ನೀರಿನಲ್ಲಿ ಕರಗಿಸಿ, ಹತ್ತು ನಿಮಿಷ ನೊರೆ ಬಂದ ಮೇಲೆ ಹಿಟ್ಟಿಗೆ ಬೆರೆಸಿ.
+ferment salt ~2h
+! Fill oiled bowls or idli moulds only half full; they rise again. | నూనె రాసిన గిన్నెలు లేదా ఇడ్లీ ప్లేట్లలో సగం వరకే పోయండి; మళ్ళీ పొంగుతాయి. | तेल लगी कटोरियों या इडली साँचों को आधा ही भरें; वे फिर फूलते हैं। | எண்ணெய் தடவிய கிண்ணம் அல்லது இட்லித் தட்டில் பாதி மட்டும் ஊற்றவும்; மீண்டும் உப்பும். | ಎಣ್ಣೆ ಸವರಿದ ಬಟ್ಟಲು ಅಥವಾ ಇಡ್ಲಿ ತಟ್ಟೆಯಲ್ಲಿ ಅರ್ಧ ಮಾತ್ರ ಹಾಕಿ; ಮತ್ತೆ ಉಬ್ಬುತ್ತವೆ.
+steam @15h
+serve chickencurry,coconutc
+* Long ago fresh toddy did the work of the yeast. | పూర్వం ఈస్ట్ బదులు తాజా కల్లు వాడేవారు. | पहले खमीर का काम ताज़ी ताड़ी करती थी। | முன்பு ஈஸ்டுக்குப் பதில் புதிய கள் பயன்பட்டது. | ಹಿಂದೆ ಈಸ್ಟ್ ಬದಲು ತಾಜಾ ಕಳ್ಳು ಬಳಸುತ್ತಿದ್ದರು.
+# crab_xec_xec | Goan | ld | 3 25 30 4 | curry | C2571F
+T Crab xec xec | పీతల షెక్ షెక్ | केकड़ा शेक शेक | நண்டு ஷெக் ஷெக் | ಏಡಿ ಶೆಕ್ ಶೆಕ್
+= crab 900 g; coconut 0.7 pc; red_chilli 8 pc; coriander_seed 2 tbsp; cumin 0.5 tsp; pepper 0.75 tsp; clove 4 pc; turmeric 0.5 tsp; garlic 8 pc; onion 2 pc; tamarind 10 g; coconut_oil 4 tbsp; salt 1.75 tsp
+! Clean the crabs, crack the big claws and cut the bodies in half. | పీతలు శుభ్రం చేసి, పెద్ద గోళ్ళు పగలగొట్టి, సగానికి కోయండి. | केकड़े साफ़ करें, बड़े पंजे चटकाएँ और बीच से काटें। | நண்டைச் சுத்தம் செய்து, பெரிய கால்களை உடைத்து, பாதியாக வெட்டவும். | ಏಡಿ ಶುದ್ಧ ಮಾಡಿ, ದೊಡ್ಡ ಕೊಂಡಿ ಒಡೆದು, ಅರ್ಧಕ್ಕೆ ಕತ್ತರಿಸಿ.
+frygrind coconut,red_chilli,coriander_seed,cumin,pepper,clove,garlic @8l
+onion coconut_oil,onion @6m
+fry crab,turmeric,salt @4h
+pastein ^2 @5m
+! Add the tamarind water, cover and cook until the shells are bright orange. @12l | చింతపండు పులుసు పోసి మూతపెట్టి, పెంకులు నారింజ రంగు వచ్చే వరకు ఉడికించండి. | इमली का पानी डालें, ढककर खोल चटक नारंगी होने तक पकाएँ। | புளிக்கரைசல் சேர்த்து மூடி, ஓடு ஆரஞ்சு நிறமாகும் வரை வேக வைக்கவும். | ಹುಣಸೆ ರಸ ಹಾಕಿ ಮುಚ್ಚಿ, ಚಿಪ್ಪು ಕಿತ್ತಳೆಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+serve rice,pav
+* No spoon, no manners: this one is eaten with ten fingers. | చెంచా వద్దు, మర్యాద వద్దు: పది వేళ్ళతో తినాలి. | न चम्मच, न तहज़ीब: इसे दसों उँगलियों से खाते हैं। | கரண்டி வேண்டாம், நாகரிகம் வேண்டாம்: பத்து விரல்களால் சாப்பிட வேண்டும். | ಚಮಚ ಬೇಡ, ಶಿಷ್ಟಾಚಾರ ಬೇಡ: ಹತ್ತೂ ಬೆರಳಿನಿಂದ ತಿನ್ನಬೇಕು.
+# tisreo_sukkem | Goan | ld | 1 20 15 4 | dry | B98C52
+T Tisreo sukkem (clams with coconut) | తిస్రియో సుక్కే (ఆలిచిప్పలు) | तिसऱ्यो सुक्के | திஸ்ரியோ சுக்கே (மட்டி) | ತಿಸ್ರಿಯೊ ಸುಕ್ಕೆ (ಮರುವಾಯಿ)
+= clams 700 g; onion 2 pc; coconut 0.4 pc; red_chilli 5 pc; coriander_seed 1 tbsp; pepper 0.25 tsp; garlic 5 pc; turmeric 0.5 tsp; kokum 5 g; curry_leaf 8 pc; coriander 10 g; coconut_oil 3 tbsp; salt 0.75 tsp
+! Leave the clams in salted water for an hour so that they spit out the sand, then rinse well. ~1h | ఆలిచిప్పలను ఉప్పు నీళ్ళలో గంట ఉంచితే ఇసుక వదులుతాయి; తర్వాత బాగా కడగండి. | सीपियों को नमक वाले पानी में एक घंटा रखें ताकि रेत निकल जाए, फिर अच्छी तरह धोएँ। | மட்டியை உப்பு நீரில் ஒரு மணி நேரம் வைத்தால் மணல் வெளியேறும்; பிறகு நன்றாகக் கழுவவும். | ಮರುವಾಯಿಯನ್ನು ಉಪ್ಪು ನೀರಿನಲ್ಲಿ ಒಂದು ಗಂಟೆ ಇಟ್ಟರೆ ಮರಳು ಬಿಡುತ್ತದೆ; ನಂತರ ಚೆನ್ನಾಗಿ ತೊಳೆಯಿರಿ.
+coarse coconut,red_chilli,coriander_seed,pepper,garlic
+soft coconut_oil,onion,curry_leaf @5m
+! Add the clams, turmeric and salt, cover and cook on a high flame until they open. Throw away any that stay shut. @5h | ఆలిచిప్పలు, పసుపు, ఉప్పు వేసి మూతపెట్టి తెరుచుకునే వరకు పెద్ద మంటపై ఉడికించండి. తెరుచుకోనివి పారేయండి. | सीपियाँ, हल्दी और नमक डालकर ढकें और तेज़ आँच पर खुलने तक पकाएँ। जो बंद रहें उन्हें फेंक दें। | மட்டி, மஞ்சள், உப்பு சேர்த்து மூடி, திறக்கும் வரை பெரிய தீயில் வேக வைக்கவும். திறக்காதவற்றை வீசவும். | ಮರುವಾಯಿ, ಅರಿಶಿನ, ಉಪ್ಪು ಹಾಕಿ ಮುಚ್ಚಿ, ತೆರೆಯುವವರೆಗೆ ದೊಡ್ಡ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ. ತೆರೆಯದವನ್ನು ಎಸೆಯಿರಿ.
+add ground,kokum
+dry @5m
+finish coriander
+serve rice,poi
+* freshfish
+# goan_prawn_pulao | Goan | ld | 2 20 30 4 | rice | D9974A
+T Goan prawn pulao (arroz) | గోవా రొయ్యల పులావ్ | गोवा झींगा पुलाव | கோவா இறால் புலாவ் | ಗೋವಾ ಸಿಗಡಿ ಪುಲಾವ್
+= rice 350 g; prawns 400 g; onion 2 pc; tomato 2 pc; garlic 6 pc; ginger 10 g; clove 4 pc; cardamom 3 pc; cinnamon 1 pc; bay_leaf 1 pc; turmeric 0.5 tsp; pepper 0.5 tsp; coconut_milk 150 ml; green_chilli 3 pc; coriander 10 g; lemon 1 pc; oil 4 tbsp; salt 2 tsp
+! Boil the prawn heads and shells in four cups of water for ten minutes and strain. This broth is the whole flavour. @10m | రొయ్యల తలలు, పెంకులు నాలుగు కప్పుల నీళ్ళలో పది నిమిషాలు మరిగించి వడకట్టండి. రుచంతా ఇందులోనే ఉంది. | झींगों के सिर और छिलके चार कप पानी में दस मिनट उबालकर छानें। सारा स्वाद इसी में है। | இறால் தலை, ஓடுகளை நான்கு கப் நீரில் பத்து நிமிடம் கொதிக்க வைத்து வடிகட்டவும். சுவை முழுவதும் இதில்தான். | ಸಿಗಡಿ ತಲೆ, ಸಿಪ್ಪೆಯನ್ನು ನಾಲ್ಕು ಕಪ್ ನೀರಿನಲ್ಲಿ ಹತ್ತು ನಿಮಿಷ ಕುದಿಸಿ ಸೋಸಿ. ರುಚಿಯೆಲ್ಲ ಇದರಲ್ಲೇ.
+temper oil > clove,cardamom,cinnamon,bay_leaf -
+onion onion @6m
+raw ggpaste,green_chilli
+tomato tomato,turmeric,pepper @4m
+add rice,coconut_milk,salt
+! Pour in three cups of the prawn broth, cover and cook on a low flame until nearly dry. @12l | మూడు కప్పుల రొయ్యల రసం పోసి మూతపెట్టి దాదాపు ఇగిరే వరకు ఉడికించండి. | झींगे का तीन कप शोरबा डालें, ढककर धीमी आँच पर लगभग सूखने तक पकाएँ। | மூன்று கப் இறால் சாறு ஊற்றி மூடி, கிட்டத்தட்ட வற்றும் வரை சிறு தீயில் வேக வைக்கவும். | ಮೂರು ಕಪ್ ಸಿಗಡಿ ರಸ ಹಾಕಿ ಮುಚ್ಚಿ, ಬಹುತೇಕ ಆರುವವರೆಗೆ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.
+! Lay the prawns on top, cover again for five minutes, then fold them in with the coriander leaves and lemon juice. @5l | రొయ్యలు పైన పరిచి, మళ్ళీ ఐదు నిమిషాలు మూతపెట్టి, కొత్తిమీర, నిమ్మరసంతో కలపండి. | झींगे ऊपर रखें, पाँच मिनट फिर ढकें, फिर हरे धनिये और नींबू के रस के साथ मिलाएँ। | இறாலை மேலே பரப்பி, மீண்டும் ஐந்து நிமிடம் மூடி, கொத்தமல்லி, எலுமிச்சைச் சாறுடன் கலக்கவும். | ಸಿಗಡಿಯನ್ನು ಮೇಲೆ ಹರಡಿ, ಮತ್ತೆ ಐದು ನಿಮಿಷ ಮುಚ್ಚಿ, ಕೊತ್ತಂಬರಿ, ನಿಂಬೆರಸದೊಂದಿಗೆ ಬೆರೆಸಿ.
+serve raita
+* season
+# alle_belle | Goan | bs | 1 10 20 4 | flat | D8A860
+T Alle belle (coconut pancakes) | అల్లే బెల్లే | आले बेले | அல்லே பெல்லே | ಅಲ್ಲೆ ಬೆಲ್ಲೆ
+= maida 180 g; egg 2 pc; milk 350 ml; coconut 0.8 pc; jaggery 130 g; cardamom 3 pc; butter 25 g; salt 0.25 tsp
+! Whisk the maida, eggs, milk and salt to a thin smooth batter. ~15 | మైదా, గుడ్లు, పాలు, ఉప్పు పల్చటి నున్నటి పిండిగా గిలకొట్టండి. | मैदा, अंडे, दूध और नमक का पतला चिकना घोल फेंटें। | மைதா, முட்டை, பால், உப்பை மெல்லிய மிருதுவான மாவாக அடிக்கவும். | ಮೈದಾ, ಮೊಟ್ಟೆ, ಹಾಲು, ಉಪ್ಪನ್ನು ತೆಳುವಾದ ನುಣುಪು ಹಿಟ್ಟಾಗಿ ಕಲಕಿ.
+! Melt the jaggery with two spoons of water, stir in the coconut and cardamom and cook until sticky. @6l | బెల్లం రెండు చెంచాల నీళ్ళతో కరిగించి, కొబ్బరి, యాలకులు వేసి అంటుకునేలా ఉడికించండి. | गुड़ को दो चम्मच पानी के साथ पिघलाएँ, नारियल और इलायची डालकर चिपचिपा होने तक पकाएँ। | வெல்லத்தை இரண்டு ஸ்பூன் நீரில் உருக்கி, தேங்காய், ஏலக்காய் சேர்த்து ஒட்டும் வரை கிளறவும். | ಬೆಲ್ಲವನ್ನು ಎರಡು ಚಮಚ ನೀರಿನಲ್ಲಿ ಕರಗಿಸಿ, ತೆಂಗು, ಏಲಕ್ಕಿ ಹಾಕಿ ಅಂಟಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+crepe butter @12m
+! Put a spoon of filling on each pancake and roll it up. | ఒక్కో దానిపై చెంచా పూర్ణం పెట్టి చుట్టండి. | हर पैनकेक पर एक चम्मच भरावन रखकर लपेटें। | ஒவ்வொன்றிலும் ஒரு ஸ்பூன் பூரணம் வைத்துச் சுருட்டவும். | ಪ್ರತಿಯೊಂದರ ಮೇಲೆ ಒಂದು ಚಮಚ ಹೂರಣ ಇಟ್ಟು ಸುತ್ತಿ.
+serve tea
+* kids
+# patoleo | Goan | s | 2 25 20 5 | dry | A7B878
+T Patoleo (turmeric leaf dumplings) | పాతోళి | पातोळी | பாதோளி | ಪಾತೋಳಿ
+= rice 300 g; coconut 0.9 pc; jaggery 170 g; cardamom 4 pc; salt 0.5 tsp
+soak rice ~4h -
+! Grind the rice with the salt to a thick, smooth paste that can be spread with the fingers. | బియ్యం, ఉప్పు వేళ్ళతో రాసేలా చిక్కగా మెత్తగా రుబ్బండి. | चावल को नमक के साथ उँगलियों से फैलाने लायक गाढ़ा, बारीक पीसें। | அரிசியை உப்புடன் விரலால் தடவும் அளவு கெட்டியாக, நைசாக அரைக்கவும். | ಅಕ್ಕಿಯನ್ನು ಉಪ್ಪಿನೊಂದಿಗೆ ಬೆರಳಿನಿಂದ ಸವರುವಷ್ಟು ಗಟ್ಟಿಯಾಗಿ ನುಣ್ಣಗೆ ರುಬ್ಬಿ.
+stuffing coconut,jaggery,cardamom
+! Spread the paste thinly on washed turmeric leaves, put the filling along the middle and fold the leaf over. Banana leaf works too. | కడిగిన పసుపు ఆకులపై పిండి పల్చగా రాసి, మధ్యలో పూర్ణం పెట్టి ఆకు మడవండి. అరటి ఆకు కూడా వాడవచ్చు. | धुले हल्दी के पत्तों पर पेस्ट पतला फैलाएँ, बीच में भरावन रखें और पत्ता मोड़ें। केले का पत्ता भी चलेगा। | கழுவிய மஞ்சள் இலையில் மாவை மெல்லியதாகத் தடவி, நடுவில் பூரணம் வைத்து இலையை மடிக்கவும். வாழை இலையும் சரி. | ತೊಳೆದ ಅರಿಶಿನ ಎಲೆಯ ಮೇಲೆ ಹಿಟ್ಟು ತೆಳ್ಳಗೆ ಸವರಿ, ನಡುವೆ ಹೂರಣ ಇಟ್ಟು ಎಲೆ ಮಡಚಿ. ಬಾಳೆ ಎಲೆಯೂ ಆಗುತ್ತದೆ.
+steam @15h -
+! Peel off the leaf while warm. | వేడిగా ఉండగానే ఆకు తీయండి. | गरम रहते ही पत्ता उतारें। | சூடாக இருக்கும்போதே இலையைப் பிரிக்கவும். | ಬಿಸಿಯಿರುವಾಗಲೇ ಎಲೆ ತೆಗೆಯಿರಿ.
+* On 15 August every Goan house smells of steaming turmeric leaves. | ఆగస్టు 15న ప్రతి గోవా ఇంట్లో పసుపు ఆకుల వాసన. | 15 अगस्त को गोवा के हर घर से हल्दी के पत्तों की खुशबू आती है। | ஆகஸ்ட் 15 அன்று ஒவ்வொரு கோவா வீட்டிலும் மஞ்சள் இலை மணம். | ಆಗಸ್ಟ್ 15ರಂದು ಪ್ರತಿ ಗೋವಾ ಮನೆಯಲ್ಲಿ ಅರಿಶಿನ ಎಲೆಯ ಪರಿಮಳ.
+# bebinca | Goan | s | 3 20 75 10 | dry | A9662E
+T Bebinca (layered pudding) | బెబింకా | बेबिंका | பெபிங்கா | ಬೆಬಿಂಕಾ
+= coconut_milk 600 ml; egg 7 pc; sugar 280 g; maida 130 g; ghee 130 g; nutmeg 0.25 pc; cardamom 3 pc; salt 0.1 tsp
+! Whisk the egg yolks with the sugar, then the coconut milk, maida, nutmeg, cardamom and salt, and strain. | గుడ్డు పచ్చసొనలు, పంచదార గిలకొట్టి, కొబ్బరి పాలు, మైదా, జాజికాయ, యాలకులు, ఉప్పు కలిపి వడకట్టండి. | अंडे की ज़र्दी और चीनी फेंटें, फिर नारियल दूध, मैदा, जायफल, इलायची और नमक मिलाकर छानें। | முட்டை மஞ்சள் கரு, சர்க்கரையை அடித்து, தேங்காய்ப் பால், மைதா, ஜாதிக்காய், ஏலக்காய், உப்பு கலந்து வடிகட்டவும். | ಮೊಟ್ಟೆ ಹಳದಿ, ಸಕ್ಕರೆ ಕಲಕಿ, ತೆಂಗಿನ ಹಾಲು, ಮೈದಾ, ಜಾಯಿಕಾಯಿ, ಏಲಕ್ಕಿ, ಉಪ್ಪು ಬೆರೆಸಿ ಸೋಸಿ.
+! Heat a spoon of ghee in a small deep pan, pour in a thin layer of batter and bake under the grill or with hot coals on the lid until dark spots appear. @10m | చిన్న లోతైన గిన్నెలో చెంచా నెయ్యి వేడి చేసి, పల్చగా పిండి పోసి, పైనుండి వేడితో మచ్చలు వచ్చే వరకు కాల్చండి. | छोटे गहरे बर्तन में एक चम्मच घी गरम करें, घोल की पतली परत डालें और ऊपर की आँच से गहरे धब्बे आने तक सेंकें। | சிறிய ஆழமான பாத்திரத்தில் ஒரு ஸ்பூன் நெய் சூடாக்கி, மெல்லிய அடுக்காக மாவு ஊற்றி, மேல் சூட்டில் புள்ளிகள் வரும் வரை சுடவும். | ಸಣ್ಣ ಆಳದ ಪಾತ್ರೆಯಲ್ಲಿ ಒಂದು ಚಮಚ ತುಪ್ಪ ಕಾಯಿಸಿ, ತೆಳು ಪದರ ಹಿಟ್ಟು ಹಾಕಿ, ಮೇಲಿನ ಶಾಖದಿಂದ ಕಲೆ ಬರುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Spread another spoon of ghee and pour the next layer. Go on until the batter is finished: seven layers are proper. @60m | మళ్ళీ చెంచా నెయ్యి రాసి తర్వాతి పొర పోయండి. పిండి అయ్యే వరకు కొనసాగించండి: ఏడు పొరలు పద్ధతి. | फिर एक चम्मच घी फैलाकर अगली परत डालें। घोल खत्म होने तक दोहराएँ: सात परतें सही मानी जाती हैं। | மீண்டும் ஒரு ஸ்பூன் நெய் தடவி அடுத்த அடுக்கு ஊற்றவும். மாவு தீரும் வரை தொடரவும்: ஏழு அடுக்கு முறை. | ಮತ್ತೆ ಒಂದು ಚಮಚ ತುಪ್ಪ ಸವರಿ ಮುಂದಿನ ಪದರ ಹಾಕಿ. ಹಿಟ್ಟು ಮುಗಿಯುವವರೆಗೆ ಮುಂದುವರಿಸಿ: ಏಳು ಪದರ ಸರಿ.
+cool
+* Do not hurry it. The queen of Goan sweets takes an afternoon, and one good book. | తొందర వద్దు. గోవా స్వీట్ల రాణికి ఒక మధ్యాహ్నం, ఒక మంచి పుస్తకం కావాలి. | जल्दी न करें। गोवा की मिठाइयों की रानी को एक दोपहर और एक अच्छी किताब चाहिए। | அவசரம் வேண்டாம். கோவா இனிப்புகளின் ராணிக்கு ஒரு மதியமும் ஒரு நல்ல புத்தகமும் வேண்டும். | ಅವಸರ ಬೇಡ. ಗೋವಾ ಸಿಹಿಗಳ ರಾಣಿಗೆ ಒಂದು ಮಧ್ಯಾಹ್ನ, ಒಂದು ಒಳ್ಳೆಯ ಪುಸ್ತಕ ಬೇಕು.
+# goan_patal_bhaji | Goan | bs | 1 15 20 4 | curry | C9822E
+T Pav patal bhaji (white peas) | పాతళ్ భాజీ | पातळ भाजी | பாதள் பாஜி | ಪಾತಳ್ ಭಾಜಿ
+= white_peas 200 g; potato 1 pc; onion 2 pc; tomato 1 pc; coconut 0.4 pc; red_chilli 4 pc; coriander_seed 1 tbsp; clove 3 pc; cinnamon 1 pc; fennel 0.5 tsp; garlic 4 pc; turmeric 0.25 tsp; mustard 0.5 tsp; curry_leaf 8 pc; tamarind 5 g; coriander 10 g; oil 3 tbsp; salt 1.5 tsp
+soak white_peas ~8h
+pressure white_peas,potato,turmeric,salt ^3/4 @13m
+frygrind coconut,red_chilli,coriander_seed,clove,cinnamon,fennel,garlic,tamarind @6l
+temper oil > mustard,curry_leaf
+onion onion @6m
+tomato tomato @3m
+pastein ^1 @3m
+! Tip in the peas with their water and boil until the gravy is loose but tasty. @7m | బఠాణీలు నీళ్ళతో సహా వేసి పల్చటి గ్రేవీ వచ్చేలా మరిగించండి. | मटर पानी समेत डालें और पतली स्वादिष्ट ग्रेवी होने तक उबालें। | பட்டாணியை நீருடன் சேர்த்து, நீர்க்கக் குழம்பாகக் கொதிக்க விடவும். | ಬಟಾಣಿಯನ್ನು ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ, ತೆಳು ರಸವಾಗುವಂತೆ ಕುದಿಸಿ.
+finish coriander
+serve pav,poori
+* The breakfast of every Goan market, with a mirchi bhajiya on the side. | ప్రతి గోవా బజారు ఉదయం తిండి, పక్కన మిర్చి బజ్జీ. | गोवा के हर बाज़ार का नाश्ता, साथ में मिर्ची भजिया। | ஒவ்வொரு கோவா சந்தையின் காலை உணவு, பக்கத்தில் மிளகாய் பஜ்ஜி. | ಪ್ರತಿ ಗೋವಾ ಸಂತೆಯ ಬೆಳಗಿನ ತಿಂಡಿ, ಪಕ್ಕದಲ್ಲಿ ಮೆಣಸಿನಕಾಯಿ ಬಜ್ಜಿ.

@@ -1,0 +1,297 @@
+# chicken_65 | Tamil | s | 2 20 15 4 | dry | B02E12
+T Chicken 65 | చికెన్ 65 | चिकन 65 | சிக்கன் 65 | ಚಿಕನ್ 65
+= chicken 600 g; curd 60 g; rice_flour 3 tbsp; maida 2 tbsp; egg 1 pc; ginger 15 g; garlic 10 pc; chilli_powder 2.5 tsp; pepper 0.5 tsp; turmeric 0.25 tsp; garam_masala 0.5 tsp; lemon 1 pc; curry_leaf 25 pc; green_chilli 5 pc; oil 250 ml; salt 1.5 tsp
+marinate chicken > ggpaste,curd,chilli_powder,pepper,turmeric,garam_masala,lemon,salt ~1h
+mix egg,rice_flour,maida
+! Coat the chicken in this just before frying. | వేయించే ముందే చికెన్‌కు ఇది పట్టించండి. | तलने से ठीक पहले चिकन पर इसकी परत चढ़ाएँ। | பொரிக்கும் முன்பே கோழியில் இதைப் பிரட்டவும். | ಕರಿಯುವ ಮೊದಲು ಕೋಳಿಗೆ ಇದನ್ನು ಹಚ್ಚಿ.
+deepfry oil @8m
+! Fry the curry leaves and slit green chillies in the same oil for a few seconds and shower them on top. | అదే నూనెలో కరివేపాకు, పచ్చిమిర్చి కొన్ని క్షణాలు వేయించి పైన చల్లండి. | उसी तेल में करी पत्ते और चीरी हरी मिर्च कुछ पल तलकर ऊपर बिखेरें। | அதே எண்ணெயில் கறிவேப்பிலை, கீறிய பச்சை மிளகாயைச் சில நொடிகள் பொரித்து மேலே தூவவும். | ಅದೇ ಎಣ್ಣೆಯಲ್ಲಿ ಕರಿಬೇವು, ಸೀಳಿದ ಹಸಿಮೆಣಸು ಕೆಲವು ಕ್ಷಣ ಕರಿದು ಮೇಲೆ ಉದುರಿಸಿ.
+serve onion,lemon
+* Nobody agrees what the 65 stands for. Everybody agrees on one more piece. | 65 అంటే ఏమిటో ఎవరికీ తెలియదు. ఇంకో ముక్క కావాలని మాత్రం అందరికీ తెలుసు. | 65 का मतलब कोई पक्का नहीं जानता। एक और टुकड़ा चाहिए, यह सब जानते हैं। | 65 என்றால் என்னவென்று யாருக்கும் உறுதியாகத் தெரியாது. இன்னொரு துண்டு வேண்டும் என்பது எல்லோருக்கும் தெரியும். | 65 ಅಂದರೆ ಏನೆಂದು ಯಾರಿಗೂ ಗೊತ್ತಿಲ್ಲ. ಇನ್ನೊಂದು ತುಂಡು ಬೇಕೆಂಬುದು ಎಲ್ಲರಿಗೂ ಗೊತ್ತು.
+# ambur_biryani | Tamil | ld | 3 25 55 6 | rice | C46A2A
+T Ambur mutton biryani | ఆంబూర్ మటన్ బిర్యానీ | आंबूर मटन बिरयानी | ஆம்பூர் மட்டன் பிரியாணி | ಆಂಬೂರ್ ಮಟನ್ ಬಿರಿಯಾನಿ
+= mutton 700 g; rice 500 g; red_chilli 15 pc; onion 4 pc; tomato 3 pc; curd 100 g; ginger 30 g; garlic 20 pc; mint 25 g; coriander 25 g; clove 5 pc; cinnamon 2 pc; cardamom 4 pc; lemon 0.5 pc; oil 100 ml; salt 3 tsp
+soak rice ~30
+! Soak the red chillies in hot water and grind to a smooth red paste. | ఎండుమిర్చి వేడినీళ్ళలో నానబెట్టి మెత్తటి ఎర్ర ముద్దగా రుబ్బండి. | सूखी लाल मिर्च गरम पानी में भिगोकर महीन लाल पेस्ट बनाएँ। | காய்ந்த மிளகாயை வெந்நீரில் ஊற வைத்து நைசான சிவப்பு விழுதாக அரைக்கவும். | ಒಣ ಮೆಣಸಿನಕಾಯಿಯನ್ನು ಬಿಸಿನೀರಿನಲ್ಲಿ ನೆನೆಸಿ ನುಣ್ಣನೆಯ ಕೆಂಪು ಪೇಸ್ಟ್ ಮಾಡಿ.
+temper oil > clove,cinnamon,cardamom -
+onion onion @9m
+raw ggpaste,ground @4m
+sear mutton @6h
+add tomato,curd,mint,coriander,salt
+boilin hotwater ^2
+meat @32l
+! In another pot, half-cook the rice in salted boiling water for five minutes and drain. | మరో గిన్నెలో బియ్యం ఉప్పు నీళ్ళలో అయిదు నిమిషాలు సగం ఉడికించి వంపండి. | दूसरे बर्तन में चावल नमक के उबलते पानी में पाँच मिनट आधा पकाकर निथार लें। | இன்னொரு பாத்திரத்தில் அரிசியை உப்பு நீரில் ஐந்து நிமிடம் அரை வேக்காடு வைத்து வடிக்கவும். | ಇನ್ನೊಂದು ಪಾತ್ರೆಯಲ್ಲಿ ಅಕ್ಕಿಯನ್ನು ಉಪ್ಪು ನೀರಿನಲ್ಲಿ ಐದು ನಿಮಿಷ ಅರೆಬೇಯಿಸಿ ಬಸಿಯಿರಿ.
+! Fold the rice and lemon juice into the mutton. | బియ్యం, నిమ్మరసం మటన్‌లో కలపండి. | चावल और नींबू का रस मटन में मिलाएँ। | அரிசி, எலுமிச்சைச் சாறை மட்டனில் கலக்கவும். | ಅಕ್ಕಿ, ನಿಂಬೆರಸವನ್ನು ಮಟನ್‌ಗೆ ಬೆರೆಸಿ.
+dum @15l
+serve raita,brinjal
+* The colour comes from the chilli paste alone. Never add chilli powder here. | రంగంతా మిరప ముద్ద నుండే. ఇందులో కారప్పొడి వేయకండి. | रंग सिर्फ़ मिर्च के पेस्ट से आता है। इसमें मिर्च पाउडर न डालें। | நிறம் மிளகாய் விழுதிலிருந்து மட்டுமே. இதில் மிளகாய்த்தூள் சேர்க்க வேண்டாம். | ಬಣ್ಣ ಮೆಣಸಿನ ಪೇಸ್ಟ್‌ನಿಂದ ಮಾತ್ರ. ಇದಕ್ಕೆ ಖಾರದ ಪುಡಿ ಹಾಕಬೇಡಿ.
+# dindigul_biryani | Tamil | ld | 2 25 50 6 | rice | B98A4A
+T Dindigul chicken biryani | దిండిగల్ చికెన్ బిర్యానీ | डिंडीगुल चिकन बिरयानी | திண்டுக்கல் சிக்கன் பிரியாணி | ದಿಂಡಿಗಲ್ ಚಿಕನ್ ಬಿರಿಯಾನಿ
+= chicken 800 g; rice 500 g; shallot 250 g; tomato 2 pc; curd 80 g; ginger 25 g; garlic 15 pc; green_chilli 6 pc; mint 25 g; coriander 25 g; pepper 1 tsp; fennel 1 tsp; clove 5 pc; cinnamon 2 pc; cardamom 4 pc; star_anise 1 pc; chilli_powder 1 tsp; lemon 0.5 pc; ghee 3 tbsp; oil 3 tbsp; salt 2.75 tsp
+soak rice ~20
+roastpowder pepper,fennel,clove,cinnamon,cardamom,star_anise @2l
+grind shallot,ginger,garlic,green_chilli
+onion oil,ground @9m
+add tomato,curd,mint,coriander,chilli_powder,gpowder,salt
+sear chicken @5h
+meat @12l
+! Add the drained rice and one and a half times its volume of hot water and bring to a boil. @4h | వంపిన బియ్యం, ఒకటిన్నర రెట్లు వేడి నీళ్ళు వేసి మరిగించండి. | निथरे चावल और डेढ़ गुना गरम पानी डालकर उबालें। | வடித்த அரிசி, ஒன்றரை மடங்கு சுடுநீர் சேர்த்துக் கொதிக்க விடவும். | ಬಸಿದ ಅಕ್ಕಿ, ಒಂದೂವರೆ ಪಟ್ಟು ಬಿಸಿನೀರು ಹಾಕಿ ಕುದಿಸಿ.
+finish ghee,lemon
+dum @15l
+* Seeraga samba, the tiny fragrant rice, is the soul here. Basmati makes it somebody else's biryani. | చిన్న సువాసన సీరగ సాంబ బియ్యమే దీని ప్రాణం. బాస్మతితో ఇది వేరే బిర్యానీ అవుతుంది. | छोटा सुगंधित सीरगा सांबा चावल इसकी जान है। बासमती से यह किसी और की बिरयानी बन जाती है। | சீரகச் சம்பா அரிசியே இதன் உயிர். பாஸ்மதியில் செய்தால் வேறு ஊர் பிரியாணி. | ಸೀರಗ ಸಾಂಬಾ ಅಕ್ಕಿಯೇ ಇದರ ಜೀವ. ಬಾಸ್ಮತಿ ಹಾಕಿದರೆ ಬೇರೆ ಊರಿನ ಬಿರಿಯಾನಿ.
+# kola_urundai | Tamil | s | 2 25 15 4 | dry | 8A4416
+T Mutton kola urundai (Chettinad balls) | మటన్ కోలా ఉరుండై | मटन कोला उरुंडै | மட்டன் கோலா உருண்டை | ಮಟನ್ ಕೋಲಾ ಉಂಡೆ
+= mutton 400 g; roasted_chana 60 g; coconut 0.15 pc; onion 1 pc; ginger 10 g; garlic 8 pc; green_chilli 3 pc; fennel 1 tsp; clove 3 pc; cinnamon 1 pc; poppy 1 tsp; turmeric 0.25 tsp; curry_leaf 10 pc; coriander 10 g; egg 1 pc; oil 200 ml; salt 1.25 tsp
+powder roasted_chana,fennel,clove,cinnamon,poppy
+! Cook the minced mutton with turmeric and salt until all its water is gone, then cool. @10m | మటన్ కైమాను పసుపు, ఉప్పుతో నీరంతా ఇంకే వరకు ఉడికించి చల్లార్చండి. | मटन कीमा हल्दी-नमक के साथ पानी सूखने तक पकाएँ, फिर ठंडा करें। | மட்டன் கொத்துக்கறியை மஞ்சள், உப்புடன் நீர் வற்றும் வரை வேக வைத்து ஆற விடவும். | ಮಟನ್ ಕೈಮಾವನ್ನು ಅರಿಶಿನ, ಉಪ್ಪಿನೊಂದಿಗೆ ನೀರು ಇಂಗುವವರೆಗೆ ಬೇಯಿಸಿ ಆರಿಸಿ.
+coarse ginger,garlic,green_chilli,coconut
+! Pulse the mutton with this paste for a few seconds, then mix in the powder, onion, curry leaves, coriander leaves and egg. | మటన్, ఈ ముద్దను కొన్ని క్షణాలు తిప్పి, పొడి, ఉల్లిపాయ, కరివేపాకు, కొత్తిమీర, గుడ్డు కలపండి. | मटन को इस मसाले के साथ कुछ पल चलाएँ, फिर चूर्ण, प्याज़, करी पत्ता, हरा धनिया और अंडा मिलाएँ। | மட்டனை இந்த விழுதுடன் சில நொடிகள் அரைத்து, பொடி, வெங்காயம், கறிவேப்பிலை, கொத்தமல்லி, முட்டை சேர்த்துப் பிசையவும். | ಮಟನ್ ಅನ್ನು ಈ ಮಸಾಲೆಯೊಂದಿಗೆ ಕೆಲವು ಕ್ಷಣ ತಿರುಗಿಸಿ, ಪುಡಿ, ಈರುಳ್ಳಿ, ಕರಿಬೇವು, ಕೊತ್ತಂಬರಿ, ಮೊಟ್ಟೆ ಬೆರೆಸಿ.
+balls
+deepfry oil @6m
+serve onion,rasam
+* If a ball breaks in the oil, mix in one more spoon of roasted chana powder. | నూనెలో విరిగితే ఇంకో చెంచా పుట్నాల పొడి కలపండి. | तेल में टूटे तो एक चम्मच भुने चने का चूर्ण और मिलाएँ। | எண்ணெயில் உடைந்தால் இன்னொரு ஸ்பூன் பொட்டுக்கடலை மாவு சேர்க்கவும். | ಎಣ್ಣೆಯಲ್ಲಿ ಒಡೆದರೆ ಇನ್ನೊಂದು ಚಮಚ ಹುರಿಗಡಲೆ ಪುಡಿ ಸೇರಿಸಿ.
+# mutton_chukka | Tamil | ld | 2 15 50 4 | dry | 5E2C14
+T Mutton chukka | మటన్ చుక్కా | मटन चुक्का | மட்டன் சுக்கா | ಮಟನ್ ಸುಕ್ಕಾ
+= mutton 600 g; shallot 200 g; ginger 15 g; garlic 12 pc; coriander_powder 1.5 tbsp; chilli_powder 1.5 tsp; pepper 1.5 tsp; fennel 1 tsp; cumin 0.5 tsp; turmeric 0.5 tsp; curry_leaf 25 pc; oil 4 tbsp; salt 1.5 tsp
+pressure mutton,turmeric,salt ^1/6 @20m
+roastpowder pepper,fennel,cumin @1l
+onion oil,shallot,curry_leaf @9m
+raw ggpaste @2m
+spice coriander_powder,chilli_powder
+! Add the mutton with its broth and cook on a high flame until the broth clings to the meat. @8h | మటన్, దాని నీళ్ళతో వేసి, పెద్ద మంటపై ముక్కలకు పట్టే వరకు ఉడికించండి. | मटन शोरबे समेत डालकर तेज़ आँच पर शोरबा चिपकने तक पकाएँ। | மட்டனை அதன் நீருடன் சேர்த்து, பெரிய தீயில் கறியில் ஒட்டும் வரை வேக வைக்கவும். | ಮಟನ್ ಅನ್ನು ಅದರ ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ, ದೊಡ್ಡ ಉರಿಯಲ್ಲಿ ಮಾಂಸಕ್ಕೆ ಅಂಟುವವರೆಗೆ ಬೇಯಿಸಿ.
+powderin
+dry @8l
+* bones
+# nattu_kozhi_kuzhambu | Tamil | ld | 2 20 50 5 | curry | 7D3514
+T Nattu kozhi kuzhambu (country chicken) | నాట్టు కోళి కుళంబు | नाट्टु कोळी कुळंबु (देसी मुर्गा) | நாட்டுக்கோழிக் குழம்பு | ನಾಟಿ ಕೋಳಿ ಕುಳಂಬು
+= chicken 900 g; shallot 200 g; tomato 2 pc; ginger 20 g; garlic 15 pc; coconut 0.3 pc; red_chilli 8 pc; coriander_seed 2.5 tbsp; pepper 1.5 tsp; cumin 1 tsp; fennel 1 tsp; poppy 1 tsp; turmeric 0.5 tsp; curry_leaf 15 pc; oil 4 tbsp; salt 2 tsp
+roast red_chilli,coriander_seed,pepper,cumin,fennel,poppy,coconut @5l
+grind red_chilli,coriander_seed,pepper,cumin,fennel,poppy,coconut -
+onion oil,shallot,curry_leaf @8m
+raw ggpaste @2m
+tomato tomato,turmeric @5m
+sear chicken,salt @6h
+pastein ^3
+meat @32l
+serve idli,dosa,rice
+* A country hen needs time. With a shop chicken, halve the water and cook twenty minutes. | నాటుకోడికి సమయం కావాలి. మామూలు చికెన్ అయితే సగం నీళ్ళు, ఇరవై నిమిషాలు చాలు. | देसी मुर्गे को समय चाहिए। साधारण चिकन हो तो आधा पानी और बीस मिनट काफ़ी। | நாட்டுக்கோழிக்கு நேரம் வேண்டும். சாதாரணக் கோழி என்றால் பாதி நீர், இருபது நிமிடம் போதும். | ನಾಟಿ ಕೋಳಿಗೆ ಸಮಯ ಬೇಕು. ಸಾಮಾನ್ಯ ಕೋಳಿಯಾದರೆ ಅರ್ಧ ನೀರು, ಇಪ್ಪತ್ತು ನಿಮಿಷ ಸಾಕು.
+# nethili_fry | Tamil | ld | 1 20 10 4 | dry | C2702A
+T Nethili fry (anchovies) | నెత్తిలి ఫ్రై (నెత్తళ్ళు) | नेत्तिली फ्राई (छोटी मछली) | நெத்திலி வறுவல் | ನೆತ್ತಿಲಿ ಫ್ರೈ
+= fish 500 g; rice_flour 3 tbsp; chilli_powder 2 tsp; pepper 0.5 tsp; turmeric 0.5 tsp; garlic 8 pc; lemon 0.5 pc; curry_leaf 20 pc; oil 150 ml; salt 1.25 tsp
+! Clean the small fish: pinch off the heads, wash in salt water and drain well. | చిన్న చేపల తలలు తీసి, ఉప్పు నీళ్ళతో కడిగి బాగా ఓడ్చండి. | छोटी मछलियों के सिर हटाएँ, नमक के पानी से धोकर अच्छी तरह निथारें। | சிறு மீன்களின் தலையைக் கிள்ளி, உப்பு நீரில் கழுவி நன்றாக வடிக்கவும். | ಸಣ್ಣ ಮೀನಿನ ತಲೆ ತೆಗೆದು, ಉಪ್ಪು ನೀರಿನಲ್ಲಿ ತೊಳೆದು ಚೆನ್ನಾಗಿ ಬಸಿಯಿರಿ.
+marinate fish > garlicp,chilli_powder,pepper,turmeric,lemon,salt ~20
+toss rice_flour
+deepfry oil @5h
+top curry_leaf
+serve rice,rasam
+* Eat them bones and all, like peanuts. That is where the calcium is. | ముల్లుతో సహా వేరుశనగల్లా తినండి. కాల్షియం అందులోనే. | काँटों समेत मूंगफली की तरह खाएँ। कैल्शियम वहीं है। | முள்ளோடு வேர்க்கடலை போலச் சாப்பிடவும். கால்சியம் அங்கேதான். | ಮುಳ್ಳಿನ ಸಮೇತ ಶೇಂಗಾದಂತೆ ತಿನ್ನಿ. ಕ್ಯಾಲ್ಸಿಯಂ ಅಲ್ಲೇ ಇರುವುದು.
+# eral_thokku | Tamil | ld | 1 20 18 4 | curry | B03E17
+T Eral thokku (prawn masala) | ఎరల్ తొక్కు (రొయ్యలు) | एरल तोक्कु (झींगा मसाला) | இறால் தொக்கு | ಎರಳ್ ತೊಕ್ಕು (ಸಿಗಡಿ)
+= prawns 500 g; onion 2 pc; tomato 3 pc; ginger 10 g; garlic 8 pc; chilli_powder 1.5 tsp; coriander_powder 1.5 tsp; pepper 0.5 tsp; fennel 0.5 tsp; turmeric 0.25 tsp; curry_leaf 12 pc; coriander 10 g; oil 4 tbsp; salt 1.25 tsp
+shell prawns
+temper oil > fennel,curry_leaf
+onion onion @7m
+raw ggpaste @2m
+spice chilli_powder,coriander_powder,turmeric
+tomato tomato,salt @7m
+prawn prawns @5m
+finish pepper,coriander
+* Let the tomatoes cook until the oil comes out. Then the thokku keeps for two days. | నూనె తేలే వరకు టమాటాలు ఉడికిస్తే తొక్కు రెండు రోజులు ఉంటుంది. | टमाटर को तेल छूटने तक पकाएँ, तब तोक्कु दो दिन चलता है। | எண்ணெய் பிரியும் வரை தக்காளியை வதக்கினால் தொக்கு இரண்டு நாள் இருக்கும். | ಎಣ್ಣೆ ಬಿಡುವವರೆಗೆ ಟೊಮೆಟೊ ಬೇಯಿಸಿದರೆ ತೊಕ್ಕು ಎರಡು ದಿನ ಇರುತ್ತದೆ.
+# muttai_kuzhambu | Tamil | ld | 1 10 25 4 | curry | A8451A
+T Muttai kuzhambu (egg curry) | ముట్టై కుళంబు (గుడ్డు పులుసు) | मुट्टै कुळंबु (अंडा करी) | முட்டைக் குழம்பு | ಮುಟ್ಟೈ ಕುಳಂಬು (ಮೊಟ್ಟೆ ಸಾರು)
+= egg 6 pc; shallot 150 g; tomato 2 pc; garlic 10 pc; coconut 0.3 pc; fennel 1 tsp; tamarind 15 g; chilli_powder 1.5 tsp; coriander_powder 1.5 tbsp; turmeric 0.25 tsp; mustard 0.5 tsp; methi_seed 0.25 tsp; curry_leaf 12 pc; oil 3 tbsp; salt 1.5 tsp
+eggs
+tam
+grind coconut,fennel
+temper oil > mustard,methi_seed,curry_leaf
+soft shallot,garlic @6m
+tomato tomato,chilli_powder,coriander_powder,turmeric @5m
+tamin salt @6m
+pastein ^1 @5l
+eggsin @3l
+* Break two raw eggs straight into the bubbling gravy as well. Don't stir. They poach like clouds. | మరిగే గ్రేవీలో రెండు పచ్చి గుడ్లు కూడా పగలగొట్టి వేయండి, కలపకండి. మేఘాల్లా ఉడుకుతాయి. | उबलती तरी में दो कच्चे अंडे भी फोड़ दें, चलाएँ नहीं। बादल जैसे पकेंगे। | கொதிக்கும் குழம்பில் இரண்டு பச்சை முட்டையும் உடைத்து ஊற்றவும், கிளற வேண்டாம். மேகம் போல வேகும். | ಕುದಿಯುವ ಸಾರಿಗೆ ಎರಡು ಹಸಿ ಮೊಟ್ಟೆಯನ್ನೂ ಒಡೆದು ಹಾಕಿ, ಕಲಕಬೇಡಿ. ಮೋಡದಂತೆ ಬೇಯುತ್ತವೆ.
+# mor_kuzhambu | Tamil | ld | 1 15 15 4 | curry | E9D88C
+T Mor kuzhambu (okra in curd) | మోర్ కుళంబు | मोर कुळंबु (भिंडी वाली कढ़ी) | மோர்க்குழம்பு | ಮೋರ್ ಕುಳಂಬು
+= curd 500 g; okra 150 g; coconut 0.35 pc; toor 1 tbsp; coriander_seed 1 tsp; cumin 0.5 tsp; green_chilli 4 pc; ginger 5 g; rice 1 tsp; mustard 0.5 tsp; methi_seed 0.25 tsp; red_chilli 2 pc; curry_leaf 10 pc; turmeric 0.25 tsp; coconut_oil 2 tbsp; salt 1.25 tsp
+softsoak toor,rice,coriander_seed ~20
+grind toor,rice,coriander_seed,coconut,cumin,green_chilli,ginger
+okra okra > coconut_oil @6m
+whisk curd
+add ground,turmeric,salt
+curdcook curd @7l
+back okra @2l
+pour coconut_oil > mustard,methi_seed,red_chilli,curry_leaf
+* curdroom
+* Take it off when it froths at the edge. | అంచున నురగ రాగానే దించండి. | किनारे पर झाग आते ही उतार लें। | ஓரத்தில் நுரை வந்ததும் இறக்கவும். | ಅಂಚಿನಲ್ಲಿ ನೊರೆ ಬಂದ ಕೂಡಲೇ ಇಳಿಸಿ.
+# kara_kuzhambu | Tamil | ld | 1 15 30 4 | curry | 8D2F12
+T Kathirikai kara kuzhambu (brinjal) | కారక్కుళంబు (వంకాయ) | कार कुळंबु (बैंगन) | கத்திரிக்காய் காரக்குழம்பு | ಕಾರ ಕುಳಂಬು (ಬದನೆ)
+= brinjal 300 g; shallot 150 g; garlic 15 pc; tomato 2 pc; tamarind 30 g; chilli_powder 1.5 tsp; coriander_powder 2 tbsp; turmeric 0.25 tsp; coconut 0.2 pc; mustard 0.5 tsp; methi_seed 0.5 tsp; curry_leaf 12 pc; jaggery 5 g; sesame_oil 5 tbsp; salt 1.75 tsp
+tam
+grind coconut,tomato
+temper sesame_oil > mustard,methi_seed,curry_leaf
+soft shallot,garlic @6m
+fry brinjal @5m
+spice chilli_powder,coriander_powder,turmeric
+tamin salt @8m
+pastein ^1 @10l
+add jaggery
+* nextday
+* Don't be shy with the sesame oil. The layer on top keeps the kuzhambu good for days. | నువ్వుల నూనె తగ్గించకండి. పైన తేలే పొర కూరను రోజులు నిలుపుతుంది. | तिल का तेल कम न करें। ऊपर की परत ही इसे कई दिन ठीक रखती है। | நல்லெண்ணெயைக் குறைக்க வேண்டாம். மேலே நிற்கும் எண்ணெயே குழம்பைப் பல நாள் காக்கும். | ಎಳ್ಳೆಣ್ಣೆ ಕಡಿಮೆ ಮಾಡಬೇಡಿ. ಮೇಲಿನ ಪದರವೇ ಸಾರನ್ನು ದಿನಗಟ್ಟಲೆ ಉಳಿಸುತ್ತದೆ.
+# poricha_kuzhambu | Tamil | ld | 1 10 25 4 | curry | B9A65A
+T Poricha kuzhambu (moong and greens) | పొరిచ్చ కుళంబు | पोरिच्च कुळंबु | பொரித்த குழம்பு | ಪೊರಿಚ್ಚ ಕುಳಂಬು
+= moong 120 g; snake_gourd 300 g; coconut 0.35 pc; pepper 1 tsp; cumin 1 tsp; red_chilli 3 pc; urad 1 tbsp; mustard 0.5 tsp; hing 0.1 tsp; turmeric 0.25 tsp; curry_leaf 10 pc; ghee 1.5 tbsp; salt 1.25 tsp
+boilin moong,turmeric ^3
+simmer @10m
+add snake_gourd,salt
+veg @8l
+frygrind urad,pepper,red_chilli,cumin,coconut @3l
+pastein ^0.5 @5l
+pour ghee > mustard,hing,curry_leaf
+* No tamarind, no onion, no garlic: gentle food for tired stomachs. | చింతపండు, ఉల్లి, వెల్లుల్లి ఏవీ లేవు. అలసిన కడుపుకు మెత్తటి భోజనం. | न इमली, न प्याज़, न लहसुन: थके पेट के लिए हल्का खाना। | புளி, வெங்காயம், பூண்டு எதுவும் இல்லை. களைத்த வயிற்றுக்கு இதமான உணவு. | ಹುಣಸೆ, ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ ಯಾವುದೂ ಇಲ್ಲ. ದಣಿದ ಹೊಟ್ಟೆಗೆ ಹಗುರ ಊಟ.
+# rasavangi | Tamil | ld | 1 15 30 5 | curry | 9C5B22
+T Kathirikai rasavangi (brinjal and dal) | రసవాంగి (వంకాయ పప్పు) | रसवांगी (बैंगन दाल) | கத்திரிக்காய் ரசவாங்கி | ರಸವಾಂಗಿ (ಬದನೆ ಬೇಳೆ)
+= brinjal 400 g; toor 100 g; tamarind 20 g; coconut 0.35 pc; chana_dal 1.5 tbsp; coriander_seed 1.5 tbsp; red_chilli 5 pc; pepper 0.25 tsp; hing 0.25 tsp; mustard 0.5 tsp; curry_leaf 12 pc; turmeric 0.25 tsp; peanut 30 g; oil 2 tbsp; salt 1.5 tsp
+pressure toor,turmeric ^2/3 @10m
+tam
+frygrind chana_dal,coriander_seed,red_chilli,pepper,coconut @4l
+big brinjal
+tamin brinjal,salt @10m
+add cdal,ground
+simmer @7l
+pour oil > mustard,peanut,hing,curry_leaf
+* Thicker than sambar, thinner than kootu. A Thanjavur invention. | సాంబార్ కంటే చిక్కగా, కూటు కంటే పల్చగా. తంజావూరు సృష్టి. | सांभर से गाढ़ा, कूटु से पतला। तंजावुर की देन। | சாம்பாரை விடக் கெட்டி, கூட்டை விடத் தளர்வு. தஞ்சாவூர் கண்டுபிடிப்பு. | ಸಾಂಬಾರಿಗಿಂತ ಗಟ್ಟಿ, ಕೂಟಿಗಿಂತ ತೆಳು. ತಂಜಾವೂರಿನ ಕೊಡುಗೆ.
+# paruppu_thogayal | Tamil | ld | 1 5 10 4 | dry | B98B4D
+T Paruppu thogayal (dal chutney) | పరుప్పు తొగయల్ (పప్పు పచ్చడి) | परुप्पु तोगयल (दाल की चटनी) | பருப்புத் துவையல் | ಪರುಪ್ಪು ತೊಗಯಲ್ (ಬೇಳೆ ಚಟ್ನಿ)
+= toor 100 g; coconut 0.2 pc; red_chilli 4 pc; pepper 0.25 tsp; garlic 2 pc; tamarind 5 g; hing 0.1 tsp; oil 1 tsp; salt 0.75 tsp
+! Roast the toor dal, red chillies and pepper in the oil on a low flame until the dal is golden and smells nutty. @6l | కందిపప్పు, ఎండుమిర్చి, మిరియాలు నూనెలో సన్నని మంటపై పప్పు బంగారు రంగు వచ్చే వరకు వేయించండి. | अरहर दाल, लाल मिर्च और काली मिर्च को तेल में धीमी आँच पर सुनहरा और खुशबूदार होने तक भूनें। | துவரம்பருப்பு, மிளகாய், மிளகை எண்ணெயில் சிறு தீயில் பொன்னிறமாகி மணம் வரும் வரை வறுக்கவும். | ತೊಗರಿಬೇಳೆ, ಮೆಣಸಿನಕಾಯಿ, ಕಾಳುಮೆಣಸನ್ನು ಎಣ್ಣೆಯಲ್ಲಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಹೊಂಬಣ್ಣವಾಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+! Cool and grind with the coconut, garlic, tamarind, hing and salt to a thick, slightly coarse chutney, with very little water. | చల్లార్చి కొబ్బరి, వెల్లుల్లి, చింతపండు, ఇంగువ, ఉప్పుతో చాలా తక్కువ నీళ్ళతో గట్టిగా రుబ్బండి. | ठंडा करके नारियल, लहसुन, इमली, हींग और नमक के साथ बहुत कम पानी में गाढ़ा दरदरा पीसें। | ஆறியதும் தேங்காய், பூண்டு, புளி, பெருங்காயம், உப்புடன் மிகக் குறைந்த நீரில் கெட்டியாகக் கொரகொரப்பாக அரைக்கவும். | ಆರಿದ ಮೇಲೆ ತೆಂಗು, ಬೆಳ್ಳುಳ್ಳಿ, ಹುಣಸೆ, ಇಂಗು, ಉಪ್ಪಿನೊಂದಿಗೆ ತುಂಬಾ ಕಡಿಮೆ ನೀರಿನಲ್ಲಿ ಗಟ್ಟಿಯಾಗಿ ತರಿಯಾಗಿ ರುಬ್ಬಿ.
+serve rice,ghee,rasam
+* The rainy-day meal of Tamil homes: hot rice, thogayal, pepper rasam. | తమిళ ఇళ్ళలో వాన రోజు భోజనం: వేడి అన్నం, తొగయల్, మిరియాల రసం. | तमिल घरों का बारिश वाला खाना: गरम चावल, तोगयल, काली मिर्च रसम। | மழை நாள் சாப்பாடு: சூடான சாதம், துவையல், மிளகு ரசம். | ತಮಿಳು ಮನೆಗಳ ಮಳೆಗಾಲದ ಊಟ: ಬಿಸಿ ಅನ್ನ, ತೊಗಯಲ್, ಮೆಣಸಿನ ಸಾರು.
+# avarakkai_poriyal | Tamil | ld | 1 10 12 4 | dry | 74953E
+T Avarakkai poriyal (broad beans) | అవరక్కాయ్ పొరియల్ (చిక్కుడుకాయ) | अवरक्काई पोरियल (सेम फली) | அவரைக்காய் பொரியல் | ಅವರೆಕಾಯಿ ಪೊರಿಯಲ್ (ಚಪ್ಪರದವರೆ)
+= beans 400 g; coconut 0.2 pc; mustard 0.5 tsp; urad 1 tsp; red_chilli 3 pc; curry_leaf 8 pc; turmeric 0.25 tsp; coconut_oil 1.5 tbsp; salt 0.75 tsp
+! Pull the strings off the pods and chop them small. | చిక్కుడు నారలు తీసి సన్నగా తరగండి. | सेम के रेशे निकालकर बारीक काटें। | அவரைக்காயின் நார் நீக்கிப் பொடியாக நறுக்கவும். | ಅವರೆಕಾಯಿಯ ನಾರು ತೆಗೆದು ಸಣ್ಣಗೆ ಹೆಚ್ಚಿ.
+temper coconut_oil > mustard,urad,red_chilli,curry_leaf
+add beans,turmeric,salt
+veg @8l
+finish coconut
+serve rice,sambar
+* Cook without a lid for the last minutes and the green stays bright. | చివరి నిమిషాలు మూత లేకుండా వండితే పచ్చదనం నిలుస్తుంది. | आखिरी मिनट बिना ढक्कन पकाएँ तो हरा रंग बना रहता है। | கடைசி நிமிடங்களில் மூடாமல் சமைத்தால் பச்சை நிறம் நிற்கும். | ಕೊನೆಯ ನಿಮಿಷ ಮುಚ್ಚದೆ ಬೇಯಿಸಿದರೆ ಹಸಿರು ಉಳಿಯುತ್ತದೆ.
+# vazhakkai_varuval | Tamil | ld | 1 10 15 4 | dry | B4702B
+T Vazhakkai varuval (raw banana fry) | వాళక్కాయ్ వరువల్ (అరటికాయ) | वाळक्काई वरुवल (कच्चा केला) | வாழைக்காய் வறுவல் | ಬಾಳೆಕಾಯಿ ವರುವಲ್
+= raw_banana 3 pc; chilli_powder 1.5 tsp; coriander_powder 1 tsp; turmeric 0.5 tsp; fennel 0.5 tsp; garlic 5 pc; rice_flour 1 tbsp; curry_leaf 10 pc; oil 4 tbsp; salt 1 tsp
+slice raw_banana
+marinate raw_banana > garlicp,chilli_powder,coriander_powder,turmeric,fennel,rice_flour,salt ~15
+panfry oil @10m
+finish curry_leaf
+serve rice,sambar,rasam
+* Vegetarians call it their fish fry, and they are not wrong. | శాకాహారులు దీన్ని తమ చేప వేపుడు అంటారు, తప్పు కాదు. | शाकाहारी इसे अपनी फिश फ्राई कहते हैं, और ग़लत नहीं कहते। | சைவர்கள் இதைத் தங்கள் மீன் வறுவல் என்பார்கள், தவறில்லை. | ಸಸ್ಯಾಹಾರಿಗಳು ಇದನ್ನು ತಮ್ಮ ಮೀನು ಫ್ರೈ ಎನ್ನುತ್ತಾರೆ, ತಪ್ಪಿಲ್ಲ.
+# vazhaipoo_vadai | Tamil | s | 2 30 15 4 | dry | 9A5A24
+T Vazhaipoo vadai (banana flower) | వాళైపూ వడై (అరటి పువ్వు) | वाळैपू वडै (केले के फूल) | வாழைப்பூ வடை | ವಾಳೈಪೂ ವಡೆ (ಬಾಳೆ ಹೂ)
+= banana_flower 1 pc; chana_dal 200 g; onion 1 pc; red_chilli 5 pc; fennel 1 tsp; ginger 10 g; garlic 4 pc; curry_leaf 10 pc; coriander 10 g; curd 2 tbsp; oil 200 ml; salt 1.25 tsp
+soak chana_dal ~2h
+! Open the banana flower, pull the hard stalk and the clear scale out of each floret, chop them and drop into thin curd water. | అరటి పువ్వు విప్పి, ప్రతి పువ్వులోని గట్టి కాడ, పారదర్శక రేకు తీసి, తరిగి పల్చటి పెరుగు నీళ్ళలో వేయండి. | केले का फूल खोलें, हर कली से सख़्त डंडी और पारदर्शी पर्त निकालें, काटकर पतले दही के पानी में डालें। | வாழைப்பூவைப் பிரித்து, ஒவ்வொரு பூவிலும் நரம்பு, கண்ணாடித் தோலை நீக்கி, நறுக்கி மோர் நீரில் போடவும். | ಬಾಳೆ ಹೂವನ್ನು ಬಿಡಿಸಿ, ಪ್ರತಿ ಹೂವಿನ ಗಟ್ಟಿ ದಂಟು, ಪಾರದರ್ಶಕ ಪೊರೆ ತೆಗೆದು, ಹೆಚ್ಚಿ ಮೊಸರು ನೀರಿನಲ್ಲಿ ಹಾಕಿ.
+coarse chana_dal,red_chilli,fennel,ginger,garlic
+! Squeeze the florets dry and mix them in with the onion, curry leaves, coriander leaves and salt. | పువ్వులను గట్టిగా పిండి, ఉల్లిపాయ, కరివేపాకు, కొత్తిమీర, ఉప్పుతో కలపండి. | फूलों को निचोड़कर प्याज़, करी पत्ता, हरा धनिया और नमक के साथ मिलाएँ। | பூவைப் பிழிந்து, வெங்காயம், கறிவேப்பிலை, கொத்தமல்லி, உப்புடன் கலக்கவும். | ಹೂವನ್ನು ಹಿಂಡಿ, ಈರುಳ್ಳಿ, ಕರಿಬೇವು, ಕೊತ್ತಂಬರಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ಬೆರೆಸಿ.
+patties
+deepfry oil @6m
+* Oil your fingers before you start, or they stay black till Monday. | మొదలు పెట్టే ముందు వేళ్ళకు నూనె రాయండి, లేకపోతే నల్లబడతాయి. | शुरू करने से पहले उँगलियों पर तेल लगाएँ, नहीं तो काली पड़ जाएँगी। | தொடங்கும் முன் விரலில் எண்ணெய் தடவவும், இல்லையென்றால் கறுத்துவிடும். | ಶುರು ಮಾಡುವ ಮೊದಲು ಬೆರಳಿಗೆ ಎಣ್ಣೆ ಸವರಿ, ಇಲ್ಲದಿದ್ದರೆ ಕಪ್ಪಾಗುತ್ತವೆ.
+# puliyodarai | Tamil | bld | 1 20 20 4 | rice | 91501F
+T Kovil puliyodarai (temple tamarind rice) | కోవిల్ పుళియోదరై | कोविल पुलियोदरै (मंदिर का इमली भात) | கோவில் புளியோதரை | ಕೋವಿಲ್ ಪುಳಿಯೋದರೈ
+= rice 300 g; tamarind 50 g; red_chilli 8 pc; coriander_seed 1.5 tbsp; methi_seed 0.5 tsp; pepper 0.5 tsp; sesame 1 tbsp; chana_dal 2 tbsp; mustard 1 tsp; hing 0.5 tsp; turmeric 0.5 tsp; curry_leaf 15 pc; sesame_oil 6 tbsp; salt 1.75 tsp
+cookrice
+tam
+roastpowder coriander_seed,methi_seed,pepper,sesame @3l
+temper sesame_oil > mustard,chana_dal,red_chilli,curry_leaf
+tamin turmeric,hing,salt @12l
+powderin
+toss crice
+rest ~1h
+* Temples pour raw sesame oil on the hot rice first. That is why theirs smells different. | గుళ్ళలో ముందు వేడి అన్నంపై పచ్చి నువ్వుల నూనె పోస్తారు. అందుకే ఆ వాసన వేరు. | मंदिरों में पहले गरम चावल पर कच्चा तिल का तेल डालते हैं। इसीलिए वह खुशबू अलग है। | கோவிலில் முதலில் சூடான சாதத்தில் பச்சை நல்லெண்ணெய் ஊற்றுவார்கள். அதனால்தான் அந்த மணம். | ದೇವಸ್ಥಾನದಲ್ಲಿ ಮೊದಲು ಬಿಸಿ ಅನ್ನಕ್ಕೆ ಹಸಿ ಎಳ್ಳೆಣ್ಣೆ ಹಾಕುತ್ತಾರೆ. ಅದಕ್ಕೇ ಆ ಘಮ ಬೇರೆ.
+# veg_salna | Tamil | d | 1 15 25 5 | curry | C07B33
+T Parotta salna | పరోటా సాల్నా | परोट्टा सालना | பரோட்டா சால்னா | ಪರೋಟಾ ಸಾಲ್ನಾ
+= onion 2 pc; tomato 3 pc; potato 1 pc; carrot 1 pc; peas 60 g; coconut 0.35 pc; cashew 15 g; roasted_chana 1 tbsp; fennel 1 tsp; ginger 10 g; garlic 6 pc; chilli_powder 1.5 tsp; coriander_powder 1.5 tbsp; turmeric 0.25 tsp; clove 3 pc; cinnamon 1 pc; star_anise 1 pc; mint 10 g; coriander 10 g; oil 3 tbsp; salt 1.5 tsp
+grind coconut,cashew,roasted_chana,fennel
+temper oil > clove,cinnamon,star_anise -
+onion onion @7m
+raw ggpaste,mint @2m
+tomato tomato,chilli_powder,coriander_powder,turmeric @6m
+boilin potato,carrot,peas,salt ^2
+veg @10l
+pastein ^1 @6l
+finish coriander
+serve parotta
+* It must be thin enough to pour. Parotta drinks a lot. | పోసేంత పల్చగా ఉండాలి. పరోటా చాలా పీల్చుకుంటుంది. | डालने लायक पतला हो। परोट्टा बहुत सोखता है। | ஊற்றும் அளவு தளர்வாக இருக்க வேண்டும். பரோட்டா நிறைய உறிஞ்சும். | ಸುರಿಯುವಷ್ಟು ತೆಳುವಾಗಿರಬೇಕು. ಪರೋಟಾ ತುಂಬಾ ಹೀರುತ್ತದೆ.
+# rava_dosa | Tamil | bd | 2 10 20 4 | flat | DDA64C
+T Onion rava dosa | ఉల్లి రవ్వ దోశ | प्याज़ रवा डोसा | வெங்காய ரவா தோசை | ಈರುಳ್ಳಿ ರವಾ ದೋಸೆ
+= rava 120 g; rice_flour 120 g; maida 40 g; curd 60 g; onion 2 pc; green_chilli 3 pc; ginger 5 g; cumin 1 tsp; pepper 0.5 tsp; curry_leaf 10 pc; coriander 10 g; oil 4 tbsp; salt 1.25 tsp
+thin rava,rice_flour,maida,curd,salt
+mix green_chilli,ginger,cumin,pepper,curry_leaf,coriander
+rest ~20
+! Scatter the onion on a very hot tawa and splash the thin batter over it from a height, from the edge inwards. Don't spread it. | బాగా వేడెక్కిన పెనంపై ఉల్లిపాయ చల్లి, పల్చటి పిండిని ఎత్తు నుండి అంచు నుండి లోపలికి పోయండి. పరచకండి. | बहुत गरम तवे पर प्याज़ बिखेरें और पतला घोल ऊँचाई से, किनारे से अंदर की ओर डालें। फैलाएँ नहीं। | மிகச் சூடான கல்லில் வெங்காயம் தூவி, நீர்த்த மாவை உயரத்திலிருந்து ஓரத்திலிருந்து உள்ளே ஊற்றவும். தேய்க்க வேண்டாம். | ತುಂಬಾ ಕಾದ ಕಾವಲಿಯಲ್ಲಿ ಈರುಳ್ಳಿ ಉದುರಿಸಿ, ತೆಳು ಹಿಟ್ಟನ್ನು ಎತ್ತರದಿಂದ, ಅಂಚಿನಿಂದ ಒಳಗೆ ಹಾಕಿ. ಹರಡಬೇಡಿ.
+! Drizzle oil in the holes and cook on a medium flame until crisp. It needs patience. @5m | రంధ్రాల్లో నూనె వేసి మధ్యస్థ మంటపై కరకరలాడే వరకు కాల్చండి. ఓపిక కావాలి. | छेदों में तेल टपकाएँ और मध्यम आँच पर कुरकुरा होने तक पकाएँ। सब्र चाहिए। | துளைகளில் எண்ணெய் விட்டு, மிதமான தீயில் மொறுமொறுப்பாகும் வரை சுடவும். பொறுமை வேண்டும். | ತೂತುಗಳಿಗೆ ಎಣ್ಣೆ ಹಾಕಿ, ಮಧ್ಯಮ ಉರಿಯಲ್ಲಿ ಗರಿಗರಿಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ. ತಾಳ್ಮೆ ಬೇಕು.
+serve chutney,sambar
+* Stir the batter before every dosa; the rava sinks to the bottom. | ప్రతి దోశకు ముందు పిండి కలపండి, రవ్వ అడుగుకు దిగుతుంది. | हर डोसे से पहले घोल चलाएँ, रवा नीचे बैठ जाता है। | ஒவ்வொரு தோசைக்கும் முன் மாவைக் கலக்கவும், ரவை அடியில் தங்கும். | ಪ್ರತಿ ದೋಸೆಗೆ ಮೊದಲು ಹಿಟ್ಟು ಕಲಕಿ, ರವೆ ತಳದಲ್ಲಿ ಕೂರುತ್ತದೆ.
+# podi_idli | Tamil | bs | 1 10 5 4 | dry | C0532A
+T Podi idli | పొడి ఇడ్లీ | पोडी इडली | பொடி இட்லி | ಪುಡಿ ಇಡ್ಲಿ
+= rice 200 g; urad 100 g; chana_dal 50 g; red_chilli 10 pc; sesame 1 tbsp; garlic 5 pc; hing 0.25 tsp; mustard 0.5 tsp; curry_leaf 12 pc; sesame_oil 5 tbsp; salt 1.5 tsp
+! Make small idlis from rice and urad batter, or cut yesterday's idlis into pieces. | బియ్యం, మినప పిండితో చిన్న ఇడ్లీలు చేయండి, లేదా నిన్నటి ఇడ్లీలు ముక్కలు చేయండి. | चावल-उड़द के घोल से छोटी इडली बनाएँ, या कल की इडली के टुकड़े करें। | அரிசி, உளுந்து மாவில் சிறு இட்லி செய்யவும், அல்லது நேற்றைய இட்லியைத் துண்டாக்கவும். | ಅಕ್ಕಿ, ಉದ್ದಿನ ಹಿಟ್ಟಿನಿಂದ ಸಣ್ಣ ಇಡ್ಲಿ ಮಾಡಿ, ಅಥವಾ ನಿನ್ನೆಯ ಇಡ್ಲಿ ತುಂಡು ಮಾಡಿ.
+roast chana_dal,urad,red_chilli,sesame,garlic @6l
+coarse chana_dal,red_chilli,sesame,garlic,hing,salt
+temper sesame_oil > mustard,curry_leaf
+! Toss the idlis in this oil with four spoons of the podi until each one is coated. @2l | ఆ నూనెలో ఇడ్లీలు, నాలుగు చెంచాల పొడి వేసి అన్నిటికీ పట్టేలా కలపండి. | इस तेल में इडली और चार चम्मच पोडी डालकर लपेट लें। | இந்த எண்ணெயில் இட்லி, நான்கு ஸ்பூன் பொடி சேர்த்து எல்லாவற்றிலும் படும்படி பிரட்டவும். | ಆ ಎಣ್ಣೆಯಲ್ಲಿ ಇಡ್ಲಿ, ನಾಲ್ಕು ಚಮಚ ಪುಡಿ ಹಾಕಿ ಎಲ್ಲಕ್ಕೂ ಹತ್ತುವಂತೆ ಬೆರೆಸಿ.
+* box
+* The rest of the podi keeps for a month in a jar. | మిగిలిన పొడి సీసాలో నెల ఉంటుంది. | बची पोडी जार में महीना भर चलती है। | மீதிப் பொடி ஜாடியில் ஒரு மாதம் இருக்கும். | ಉಳಿದ ಪುಡಿ ಜಾಡಿಯಲ್ಲಿ ತಿಂಗಳು ಇರುತ್ತದೆ.
+# kai_murukku | Tamil | s | 2 20 25 10 | dry | CF9A45
+T Thenkuzhal murukku | తేన్‌కుళల్ మురుకు | तेनकुळल मुरुक्कु | தேன்குழல் முறுக்கு | ತೇನ್‌ಕುಳಲ್ ಮುರುಕ್ಕು
+= rice_flour 400 g; urad 80 g; butter 40 g; cumin 1.5 tsp; hing 0.25 tsp; oil 250 ml; salt 1.5 tsp
+roastpowder urad @5l
+rub rice_flour > butter
+stiff urad,cumin,hing,salt ~10
+press oil @5l
+* week
+* A dough that cracks needs a spoon of water; one that sticks needs a spoon of flour. | పిండి పగిలితే చెంచా నీళ్ళు, అంటుకుంటే చెంచా పిండి. | आटा फटे तो एक चम्मच पानी, चिपके तो एक चम्मच आटा। | மாவு விரிந்தால் ஒரு ஸ்பூன் நீர், ஒட்டினால் ஒரு ஸ்பூன் மாவு. | ಹಿಟ್ಟು ಬಿರಿದರೆ ಒಂದು ಚಮಚ ನೀರು, ಅಂಟಿದರೆ ಒಂದು ಚಮಚ ಹಿಟ್ಟು.
+# adhirasam | Tamil | s | 3 20 25 8 | dry | 7F3F1A
+T Adhirasam | అధిరసం | अधिरसम | அதிரசம் | ಅಧಿರಸಂ
+= rice 400 g; jaggery 320 g; cardamom 5 pc; dry_ginger 0.5 tsp; sesame 1 tbsp ?; ghee 1 tbsp; oil 250 ml
+! Soak the rice for two hours, dry it on a cloth for twenty minutes and grind to a fine, still moist flour. | బియ్యం రెండు గంటలు నానబెట్టి, గుడ్డపై ఇరవై నిమిషాలు ఆరబెట్టి, తడిగా ఉండగానే మెత్తగా పిండి చేయండి. | चावल दो घंटे भिगोएँ, कपड़े पर बीस मिनट सुखाएँ और नम रहते ही बारीक आटा पीसें। | அரிசியை இரண்டு மணி நேரம் ஊற வைத்து, துணியில் இருபது நிமிடம் உலர்த்தி, ஈரமாக இருக்கும்போதே நைசாக அரைக்கவும். | ಅಕ್ಕಿಯನ್ನು ಎರಡು ಗಂಟೆ ನೆನೆಸಿ, ಬಟ್ಟೆಯ ಮೇಲೆ ಇಪ್ಪತ್ತು ನಿಮಿಷ ಒಣಗಿಸಿ, ತೇವವಿರುವಾಗಲೇ ನುಣ್ಣಗೆ ಪುಡಿ ಮಾಡಿ.
+! Boil the jaggery with half a cup of water until a drop forms a soft ball in cold water. @8m | బెల్లం అర కప్పు నీళ్ళతో, చల్లటి నీళ్ళలో చుక్క వేస్తే మెత్తటి ఉండ అయ్యే వరకు మరిగించండి. | गुड़ को आधे कप पानी के साथ तब तक उबालें जब तक ठंडे पानी में बूँद नरम गोली न बने। | வெல்லத்தை அரை கப் நீருடன், குளிர்ந்த நீரில் விட்டால் மென்மையான உருண்டையாகும் வரை கொதிக்க விடவும். | ಬೆಲ್ಲವನ್ನು ಅರ್ಧ ಕಪ್ ನೀರಿನೊಂದಿಗೆ, ತಣ್ಣೀರಿನಲ್ಲಿ ಹನಿ ಹಾಕಿದರೆ ಮೃದು ಉಂಡೆಯಾಗುವವರೆಗೆ ಕುದಿಸಿ.
+! Off the flame, stir in the flour, cardamom, dry ginger and ghee. Cover and leave for a day. | దించి, పిండి, యాలకులు, శొంఠి, నెయ్యి కలిపి ఒక రోజు మూతపెట్టి ఉంచండి. | आँच से उतारकर आटा, इलायची, सोंठ और घी मिलाएँ। ढककर एक दिन रखें। | இறக்கி, மாவு, ஏலக்காய், சுக்கு, நெய் கலந்து மூடி ஒரு நாள் வைக்கவும். | ಇಳಿಸಿ, ಹಿಟ್ಟು, ಏಲಕ್ಕಿ, ಶುಂಠಿ, ತುಪ್ಪ ಬೆರೆಸಿ ಮುಚ್ಚಿ ಒಂದು ದಿನ ಬಿಡಿ.
+! Pat small thick rounds on a greased leaf. | నూనె రాసిన ఆకుపై చిన్న మందపాటి అప్పాలు తట్టండి. | चिकने पत्ते पर छोटी मोटी टिकिया थापें। | எண்ணெய் தடவிய இலையில் சிறிய தடித்த வட்டமாகத் தட்டவும். | ಎಣ್ಣೆ ಸವರಿದ ಎಲೆಯ ಮೇಲೆ ಸಣ್ಣ ದಪ್ಪ ವೃತ್ತವಾಗಿ ತಟ್ಟಿ.
+deepsoft oil @5l
+! Press each one between two ladles so that the oil runs out. | రెండు గరిటెల మధ్య నొక్కి నూనె తీయండి. | दो कलछियों के बीच दबाकर तेल निकालें। | இரண்டு கரண்டிக்கு நடுவே அழுத்தி எண்ணெயை வடிக்கவும். | ಎರಡು ಸೌಟಿನ ನಡುವೆ ಒತ್ತಿ ಎಣ್ಣೆ ತೆಗೆಯಿರಿ.
+* week
+# paal_kozhukattai | Tamil | s | 2 25 25 6 | bowl | EFDDB8
+T Paal kozhukattai (rice pearls in milk) | పాల కొళుకట్టై (పాల ఉండ్రాళ్ళు) | पाल कोळुकट्टै (दूध में चावल गोलियाँ) | பால் கொழுக்கட்டை | ಪಾಲ್ ಕೊಳುಕಟ್ಟೈ (ಹಾಲು ಕಡುಬು)
+= rice_flour 200 g; milk 500 ml; coconut_milk 200 ml; jaggery 180 g; coconut 0.15 pc; cardamom 4 pc; ghee 1 tsp; salt 0.1 tsp
+! Pour boiling water with the salt and ghee over the rice flour, knead it soft and roll tiny balls, as small as chickpeas. | బియ్యప్పిండిపై ఉప్పు, నెయ్యి వేసిన మరిగే నీళ్ళు పోసి మెత్తగా పిసికి, శనగలంత చిన్న ఉండలు చేయండి. | चावल के आटे पर नमक-घी वाला उबलता पानी डालकर नरम गूँधें और चने जितनी छोटी गोलियाँ बनाएँ। | அரிசி மாவில் உப்பு, நெய் சேர்த்த கொதிநீர் ஊற்றி மிருதுவாகப் பிசைந்து, கடலை அளவு சிறு உருண்டைகளாக்கவும். | ಅಕ್ಕಿ ಹಿಟ್ಟಿಗೆ ಉಪ್ಪು, ತುಪ್ಪ ಹಾಕಿದ ಕುದಿಯುವ ನೀರು ಸುರಿದು ಮೃದುವಾಗಿ ನಾದಿ, ಕಡಲೆ ಗಾತ್ರದ ಸಣ್ಣ ಉಂಡೆ ಮಾಡಿ.
+milk milk
+! Drop in the balls a handful at a time and cook without stirring until they float. @10l | ఉండలు గుప్పెడు గుప్పెడుగా వేసి, కలపకుండా పైకి తేలే వరకు ఉడికించండి. | मुट्ठी-मुट्ठी करके गोलियाँ डालें और बिना चलाए ऊपर तैरने तक पकाएँ। | உருண்டைகளைக் கைப்பிடி கைப்பிடியாகப் போட்டு, கிளறாமல் மிதக்கும் வரை வேக வைக்கவும். | ಉಂಡೆಗಳನ್ನು ಹಿಡಿ ಹಿಡಿಯಾಗಿ ಹಾಕಿ, ಕಲಕದೆ ತೇಲುವವರೆಗೆ ಬೇಯಿಸಿ.
+sweeten jaggery,cardamom @3l
+cocoin coconut_milk @2l
+finish coconut
+* Turn off the flame before the jaggery goes in if your milk is not very fresh. It may split. | పాలు తాజాగా లేకపోతే మంట ఆపాకే బెల్లం వేయండి, లేకపోతే విరుగుతాయి. | दूध ताज़ा न हो तो आँच बंद करके ही गुड़ डालें, नहीं तो फट सकता है। | பால் புதிதாக இல்லையென்றால் அடுப்பை அணைத்த பிறகே வெல்லம் சேர்க்கவும், திரியலாம். | ಹಾಲು ತಾಜಾ ಇಲ್ಲದಿದ್ದರೆ ಉರಿ ಆರಿಸಿದ ಮೇಲೆ ಬೆಲ್ಲ ಹಾಕಿ, ಒಡೆಯಬಹುದು.
+# jigarthanda | Tamil | s | 1 10 25 4 | glass | D9B07C
+T Madurai jigarthanda | మదురై జిగర్‌తండా | मदुरै जिगरठंडा | மதுரை ஜிகர்தண்டா | ಮದುರೈ ಜಿಗರ್‌ತಂಡಾ
+= milk 1 l; sugar 100 g; cream 100 ml; almond 20 g; ice_cream 200 g; sabudana 30 g
+! Boil the milk to half on a low flame and stir in the cream. This is the basundi. @22l | పాలు సన్నని మంటపై సగమయ్యే వరకు మరిగించి మీగడ కలపండి. ఇదే బాసుంది. | दूध धीमी आँच पर आधा होने तक उबालें और मलाई मिलाएँ। यही बासुंदी है। | பாலைச் சிறு தீயில் பாதியாகச் சுண்டக் காய்ச்சி, கிரீம் கலக்கவும். இதுவே பாசுந்தி. | ಹಾಲನ್ನು ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಅರ್ಧಕ್ಕೆ ಇಳಿಸಿ, ಕೆನೆ ಬೆರೆಸಿ. ಇದೇ ಬಾಸುಂದಿ.
+! Melt half the sugar dry in a small pan to a brown syrup and thin it with water. | సగం పంచదారను చిన్న గిన్నెలో గోధుమ రంగు వచ్చే వరకు కరిగించి నీళ్ళు కలపండి. | आधी चीनी छोटे बर्तन में सूखी पिघलाकर भूरी करें और पानी से पतला करें। | பாதி சர்க்கரையைச் சிறு பாத்திரத்தில் பழுப்பாக உருக்கி, நீர் சேர்த்து இளக்கவும். | ಅರ್ಧ ಸಕ್ಕರೆಯನ್ನು ಸಣ್ಣ ಪಾತ್ರೆಯಲ್ಲಿ ಕಂದಾಗುವಂತೆ ಕರಗಿಸಿ, ನೀರು ಹಾಕಿ ತೆಳು ಮಾಡಿ.
+! Boil the sago until clear and rinse it cold. Sweeten the milk with the rest of the sugar. @10m | సగ్గుబియ్యం పారదర్శకంగా ఉడికించి చల్లటి నీళ్ళతో కడగండి. మిగతా పంచదార పాలలో కలపండి. | साबूदाना पारदर्शी होने तक उबालकर ठंडे पानी से धोएँ। बची चीनी दूध में मिलाएँ। | ஜவ்வரிசியைக் கண்ணாடி போலாகும் வரை வேக வைத்துக் குளிர்ந்த நீரில் அலசவும். மீதி சர்க்கரையைப் பாலில் கலக்கவும். | ಸಬ್ಬಕ್ಕಿಯನ್ನು ಪಾರದರ್ಶಕವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ ತಣ್ಣೀರಿನಲ್ಲಿ ತೊಳೆಯಿರಿ. ಉಳಿದ ಸಕ್ಕರೆ ಹಾಲಿಗೆ ಬೆರೆಸಿ.
+chill ~2h
+! In each glass: sago, brown syrup, cold milk, and a scoop of ice cream with slivered almonds on top. | ఒక్కో గ్లాసులో సగ్గుబియ్యం, పాకం, చల్లటి పాలు, పైన ఐస్‌క్రీమ్, బాదం వేయండి. | हर गिलास में साबूदाना, भूरी चाशनी, ठंडा दूध और ऊपर आइसक्रीम व कतरे बादाम। | ஒவ்வொரு டம்ளரிலும் ஜவ்வரிசி, பாகு, குளிர்ந்த பால், மேலே ஐஸ்கிரீம், பாதாம். | ಪ್ರತಿ ಲೋಟದಲ್ಲಿ ಸಬ್ಬಕ್ಕಿ, ಪಾಕ, ತಣ್ಣನೆಯ ಹಾಲು, ಮೇಲೆ ಐಸ್‌ಕ್ರೀಮ್, ಬಾದಾಮಿ.
+* In Madurai it is made with badam pisin, a tree gum that swells like jelly. Sago is the home answer. | మదురైలో బాదం పిసిన్ వాడతారు. ఇంట్లో సగ్గుబియ్యం సరిపోతుంది. | मदुरै में बादाम पिसिन डालते हैं, जो जेली जैसा फूलता है। घर पर साबूदाना ठीक है। | மதுரையில் பாதாம் பிசின் சேர்ப்பார்கள். வீட்டில் ஜவ்வரிசி போதும். | ಮದುರೈಯಲ್ಲಿ ಬಾದಾಮಿ ಅಂಟು ಬಳಸುತ್ತಾರೆ. ಮನೆಯಲ್ಲಿ ಸಬ್ಬಕ್ಕಿ ಸಾಕು.
+# sukku_coffee | Tamil | bs | 1 2 8 4 | glass | 4E2A17
+T Sukku malli coffee (dry ginger) | సుక్కు మల్లి కాఫీ (శొంఠి) | सुक्कु मल्ली कॉफ़ी (सोंठ) | சுக்கு மல்லி காபி | ಶುಂಠಿ ಮಲ್ಲಿ ಕಾಫಿ
+= dry_ginger 1 tbsp; coriander_seed 2 tbsp; pepper 0.5 tsp; cardamom 3 pc; jaggery 60 g
+roastpowder coriander_seed,pepper,cardamom @2l
+! Boil four cups of water with the jaggery, the dry ginger and two spoons of the powder. @6m | నాలుగు కప్పుల నీళ్ళు బెల్లం, శొంఠి, రెండు చెంచాల పొడితో మరిగించండి. | चार कप पानी को गुड़, सोंठ और दो चम्मच चूर्ण के साथ उबालें। | நான்கு கப் நீரை வெல்லம், சுக்கு, இரண்டு ஸ்பூன் பொடியுடன் கொதிக்க விடவும். | ನಾಲ್ಕು ಕಪ್ ನೀರನ್ನು ಬೆಲ್ಲ, ಶುಂಠಿ, ಎರಡು ಚಮಚ ಪುಡಿಯೊಂದಿಗೆ ಕುದಿಸಿ.
+! Strain into glasses and drink hot. | వడకట్టి వేడిగా తాగండి. | छानकर गरम पिएँ। | வடிகட்டிச் சூடாகக் குடிக்கவும். | ಸೋಸಿ ಬಿಸಿಯಾಗಿ ಕುಡಿಯಿರಿ.
+* There is no coffee in it. Grandmothers just knew how to sell medicine. | ఇందులో కాఫీ లేదు. మందు తాగించడం అమ్మమ్మలకు తెలుసు. | इसमें कॉफ़ी है ही नहीं। दादी को दवा पिलाना आता था। | இதில் காபியே இல்லை. மருந்தைக் குடிக்க வைக்கப் பாட்டிக்குத் தெரியும். | ಇದರಲ್ಲಿ ಕಾಫಿಯೇ ಇಲ್ಲ. ಔಷಧಿ ಕುಡಿಸುವುದು ಅಜ್ಜಿಗೆ ಗೊತ್ತಿತ್ತು.
+# kambu_koozh | Tamil | b | 1 10 20 4 | bowl | A79B7D
+T Kambu koozh (bajra porridge) | కంబు కూళ్ (సజ్జ అంబలి) | कंबु कूळ (बाजरे की राबड़ी) | கம்பங்கூழ் | ಕಂಬು ಕೂಳ್ (ಸಜ್ಜೆ ಅಂಬಲಿ)
+= bajra 200 g; curd 300 g; shallot 80 g; green_chilli 2 pc; salt 1.25 tsp
+! Pulse the bajra to a coarse grit and mix with a cup of water. | సజ్జలు బరకగా పట్టించి కప్పు నీళ్ళతో కలపండి. | बाजरे को दरदरा पीसकर एक कप पानी में मिलाएँ। | கம்பைக் கொரகொரப்பாக உடைத்து ஒரு கப் நீரில் கலக்கவும். | ಸಜ್ಜೆಯನ್ನು ತರಿಯಾಗಿ ಒಡೆದು ಒಂದು ಕಪ್ ನೀರಿನಲ್ಲಿ ಕಲಸಿ.
+! Pour into four cups of boiling water and cook on a low flame, stirring, until thick. @15l | మరిగే నాలుగు కప్పుల నీళ్ళలో పోసి, సన్నని మంటపై కలుపుతూ చిక్కబడే వరకు ఉడికించండి. | चार कप उबलते पानी में डालकर धीमी आँच पर चलाते हुए गाढ़ा होने तक पकाएँ। | கொதிக்கும் நான்கு கப் நீரில் ஊற்றி, சிறு தீயில் கிளறிக் கெட்டியாகும் வரை காய்ச்சவும். | ಕುದಿಯುವ ನಾಲ್ಕು ಕಪ್ ನೀರಿಗೆ ಹಾಕಿ, ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಕಲಕುತ್ತಾ ಗಟ್ಟಿಯಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Cover and leave it overnight. ~8h | మూతపెట్టి రాత్రంతా ఉంచండి. | ढककर रात भर रखें। | மூடி இரவு முழுவதும் வைக்கவும். | ಮುಚ್ಚಿ ರಾತ್ರಿಯಿಡೀ ಬಿಡಿ.
+! Beat in the curd, salt and water until you can drink it, with raw small onions and green chilli on the side. | పెరుగు, ఉప్పు, నీళ్ళు కలిపి తాగేంత పల్చగా చేసి, పచ్చి చిన్న ఉల్లిపాయలు, పచ్చిమిర్చితో ఇవ్వండి. | दही, नमक और पानी मिलाकर पीने लायक करें, साथ में कच्चे छोटे प्याज़ और हरी मिर्च दें। | தயிர், உப்பு, நீர் சேர்த்துக் குடிக்கும் பதமாகக் கரைத்து, சின்ன வெங்காயம், பச்சை மிளகாயுடன் கொடுக்கவும். | ಮೊಸರು, ಉಪ್ಪು, ನೀರು ಬೆರೆಸಿ ಕುಡಿಯುವ ಹದ ಮಾಡಿ, ಹಸಿ ಸಣ್ಣ ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸಿನೊಂದಿಗೆ ಕೊಡಿ.
+* Sold from clay pots at every roadside in summer. It cools better than any cola. | వేసవిలో రోడ్ల పక్కన మట్టి కుండల్లో అమ్ముతారు. కూల్‌డ్రింక్ కంటే చలువ. | गरमी में सड़क किनारे मिट्टी के घड़ों से बिकता है। किसी भी कोला से ज़्यादा ठंडक देता है। | வெயில் காலத்தில் சாலையோரம் மண்பானையில் விற்பார்கள். எந்தக் குளிர்பானத்தை விடவும் குளிர்ச்சி. | ಬೇಸಿಗೆಯಲ್ಲಿ ರಸ್ತೆ ಬದಿ ಮಣ್ಣಿನ ಮಡಕೆಯಲ್ಲಿ ಮಾರುತ್ತಾರೆ. ಯಾವ ಕೋಲಾಗಿಂತಲೂ ತಂಪು.

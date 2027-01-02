@@ -1,0 +1,182 @@
+# gongura_mamsam | Andhra | ld | 2 20 50 5 | curry | 5E3A1B
+T Gongura mamsam (mutton with sorrel) | గోంగూర మాంసం | गोंगुरा मांसम (मटन) | கோங்குரா மட்டன் | ಗೋಂಗುರ ಮಾಂಸಂ
+= mutton 700 g; gongura 250 g; onion 2 pc; green_chilli 5 pc; ginger 20 g; garlic 12 pc; chilli_powder 2 tsp; coriander_powder 1.5 tbsp; turmeric 0.5 tsp; clove 4 pc; cinnamon 1 pc; oil 5 tbsp; salt 1.75 tsp
+pressure mutton,turmeric,salt ^1.5/5 @18m
+wash gongura
+! Cook the gongura with the green chillies in a spoon of oil until it turns to a paste. @7m | గోంగూర, పచ్చిమిర్చి చెంచా నూనెలో ముద్దలా అయ్యే వరకు మగ్గించండి. | गोंगुरा और हरी मिर्च को एक चम्मच तेल में पेस्ट बनने तक पकाएँ। | கோங்குரா, பச்சை மிளகாயை ஒரு ஸ்பூன் எண்ணெயில் விழுதாகும் வரை வதக்கவும். | ಗೋಂಗುರ, ಹಸಿಮೆಣಸನ್ನು ಒಂದು ಚಮಚ ಎಣ್ಣೆಯಲ್ಲಿ ಪೇಸ್ಟ್ ಆಗುವವರೆಗೆ ಬಾಡಿಸಿ.
+temper oil > clove,cinnamon -
+onion onion @8m
+raw ggpaste @2m
+spice chilli_powder,coriander_powder
+! Add the mutton with its broth and boil down by half, then stir in the gongura and cook until oil floats. @14m | మటన్‌ను నీళ్ళతో సహా వేసి సగం ఇగిరాక, గోంగూర కలిపి నూనె తేలే వరకు ఉడికించండి. | मटन शोरबे समेत डालकर आधा सुखाएँ, फिर गोंगुरा मिलाकर तेल ऊपर आने तक पकाएँ। | மட்டனை நீருடன் சேர்த்துப் பாதியாக வற்றியதும், கோங்குரா சேர்த்து எண்ணெய் மிதக்கும் வரை வேக வைக்கவும். | ಮಟನ್ ಅನ್ನು ನೀರಿನೊಂದಿಗೆ ಹಾಕಿ ಅರ್ಧ ಇಂಗಿದಾಗ, ಗೋಂಗುರ ಸೇರಿಸಿ ಎಣ್ಣೆ ತೇಲುವವರೆಗೆ ಬೇಯಿಸಿ.
+serve rice,ragi,onion
+* nextday
+* Red-stemmed gongura is sourer than the green one. Taste before you add salt at the end. | ఎర్ర కాడ గోంగూర ఎక్కువ పులుపు. చివర్లో రుచి చూసి ఉప్పు వేయండి. | लाल डंठल वाला गोंगुरा ज़्यादा खट्टा होता है। अंत में चखकर नमक डालें। | சிவப்புத் தண்டு கோங்குரா அதிகப் புளிப்பு. கடைசியில் ருசி பார்த்து உப்பு சேர்க்கவும். | ಕೆಂಪು ಕಾಂಡದ ಗೋಂಗುರ ಹೆಚ್ಚು ಹುಳಿ. ಕೊನೆಗೆ ರುಚಿ ನೋಡಿ ಉಪ್ಪು ಹಾಕಿ.
+# royyala_vepudu | Andhra | ld | 1 20 15 4 | dry | B4441A
+T Royyala vepudu (prawn fry) | రొయ్యల వేపుడు | रोय्यला वेपुडु (झींगा फ्राई) | ராய்யல வேப்புடு (இறால் வறுவல்) | ರೊಯ್ಯಲ ವೇಪುಡು (ಸಿಗಡಿ)
+= prawns 500 g; onion 1 pc; ginger 10 g; garlic 8 pc; chilli_powder 2 tsp; coriander_powder 1 tsp; turmeric 0.5 tsp; garam_masala 0.5 tsp; curry_leaf 20 pc; green_chilli 3 pc; cashew 20 g ?; lemon 0.5 pc; oil 4 tbsp; salt 1.25 tsp
+shell prawns
+marinate prawns > ggpaste,turmeric,chilli_powder,salt ~15
+onion oil,onion,green_chilli,curry_leaf @6m
+prawn prawns @5h
+spice coriander_powder,garam_masala
+dry @3h
+lemon lemon
+serve rice,dal
+* Buy prawns with the shell on: they weigh more, but they are always fresher. | పెంకుతో ఉన్న రొయ్యలు కొనండి, ఎప్పుడూ తాజాగా ఉంటాయి. | छिलके वाले झींगे लें, वे हमेशा ज़्यादा ताज़े होते हैं। | ஓட்டுடன் உள்ள இறாலை வாங்கவும், எப்போதும் புதிதாக இருக்கும். | ಚಿಪ್ಪಿನ ಸಮೇತ ಸಿಗಡಿ ಕೊಳ್ಳಿ, ಯಾವಾಗಲೂ ತಾಜಾ ಇರುತ್ತದೆ.
+# dosakaya_pappu | Andhra | ld | 1 10 25 5 | curry | E2B93A
+T Dosakaya pappu (yellow cucumber dal) | దోసకాయ పప్పు | दोसकाया पप्पु (पीली ककड़ी दाल) | தோசக்காய் பப்பு | ದೋಸಕಾಯ ಪಪ್ಪು (ಸೌತೆಕಾಯಿ)
+= toor 200 g; cucumber 300 g; green_chilli 5 pc; tomato 1 pc; tamarind 10 g; turmeric 0.5 tsp; mustard 0.5 tsp; cumin 0.5 tsp; garlic 6 pc; red_chilli 3 pc; curry_leaf 10 pc; hing 0.1 tsp; ghee 2 tbsp; salt 1.5 tsp
+! Taste a piece of the yellow cucumber first. If it is bitter, throw it away. Peel, seed and cut it. | ముందు దోసకాయ ముక్క రుచి చూడండి, చేదుగా ఉంటే పారేయండి. చెక్కు, గింజలు తీసి కోయండి. | पहले पीली ककड़ी का टुकड़ा चखें, कड़वी हो तो फेंक दें। छीलकर बीज निकालें और काटें। | முதலில் மஞ்சள் வெள்ளரித் துண்டைச் சுவைக்கவும், கசந்தால் வீசிவிடவும். தோல், விதை நீக்கி நறுக்கவும். | ಮೊದಲು ಹಳದಿ ಸೌತೆಕಾಯಿ ತುಂಡನ್ನು ರುಚಿ ನೋಡಿ, ಕಹಿಯಿದ್ದರೆ ಎಸೆಯಿರಿ. ಸಿಪ್ಪೆ, ಬೀಜ ತೆಗೆದು ಹೆಚ್ಚಿ.
+pressure toor,cucumber,green_chilli,tomato,tamarind,turmeric ^3/3 @12m
+mashdal cdal
+add salt
+pour ghee > mustard,cumin,garlic,red_chilli,curry_leaf,hing
+serve rice,ghee
+* kids
+# mamidikaya_pappu | Andhra | ld | 1 10 25 5 | curry | E8C233
+T Mamidikaya pappu (raw mango dal) | మామిడికాయ పప్పు | मामिडिकाया पप्पु (कैरी दाल) | மாங்காய் பப்பு | ಮಾವಿನಕಾಯಿ ಪಪ್ಪು
+= toor 200 g; raw_mango 1 pc; green_chilli 5 pc; onion 1 pc; turmeric 0.5 tsp; chilli_powder 0.5 tsp; mustard 0.5 tsp; cumin 0.5 tsp; garlic 6 pc; red_chilli 3 pc; curry_leaf 10 pc; ghee 2 tbsp; salt 1.5 tsp
+pressure toor,turmeric ^2.5/3 @11m
+! In another pot cook the raw mango with onions, green chillies, salt and chilli powder in a cup of water until soft. @8m | మరో గిన్నెలో మామిడికాయ, ఉల్లి, పచ్చిమిర్చి, ఉప్పు, కారం కప్పు నీళ్ళలో మెత్తబడే వరకు ఉడికించండి. | दूसरे बर्तन में कच्चा आम, प्याज़, हरी मिर्च, नमक और लाल मिर्च एक कप पानी में नरम होने तक पकाएँ। | இன்னொரு பாத்திரத்தில் மாங்காய், வெங்காயம், பச்சை மிளகாய், உப்பு, மிளகாய்த்தூளை ஒரு கப் நீரில் மென்மையாக வேக வைக்கவும். | ಇನ್ನೊಂದು ಪಾತ್ರೆಯಲ್ಲಿ ಮಾವಿನಕಾಯಿ, ಈರುಳ್ಳಿ, ಹಸಿಮೆಣಸು, ಉಪ್ಪು, ಖಾರದ ಪುಡಿಯನ್ನು ಒಂದು ಕಪ್ ನೀರಿನಲ್ಲಿ ಮೃದುವಾಗಿ ಬೇಯಿಸಿ.
+add cdal
+simmer @4l
+pour ghee > mustard,cumin,garlic,red_chilli,curry_leaf
+serve rice,ghee,papad
+* Leave the mango stone in the pot. The one who gets it on the plate is the luckiest. | మామిడి టెంకను పప్పులోనే ఉంచండి. అది ఎవరి కంచంలో పడితే వాళ్ళే అదృష్టవంతులు. | गुठली दाल में ही रहने दें। जिसकी थाली में आए, वही खुशकिस्मत। | மாங்கொட்டையைப் பருப்பிலேயே விடவும். யார் தட்டில் விழுகிறதோ அவரே அதிர்ஷ்டசாலி. | ಮಾವಿನ ಓಟೆ ಪಪ್ಪಿನಲ್ಲೇ ಇರಲಿ. ಯಾರ ತಟ್ಟೆಗೆ ಬೀಳುತ್ತದೋ ಅವರೇ ಅದೃಷ್ಟವಂತರು.
+# vankaya_kothimeera | Andhra | ld | 1 10 20 4 | dry | 5E6B2C
+T Vankaya kothimeera karam (brinjal, coriander) | వంకాయ కొత్తిమీర కారం | वंकाया कोत्तिमीरा कारम (बैंगन) | கத்திரிக்காய் கொத்தமல்லி காரம் | ಬದನೆ ಕೊತ್ತಂಬರಿ ಖಾರ
+= brinjal 500 g; coriander 80 g; green_chilli 6 pc; ginger 15 g; cumin 1 tsp; mustard 0.5 tsp; chana_dal 1 tsp; urad 1 tsp; curry_leaf 10 pc; turmeric 0.25 tsp; oil 4 tbsp; salt 1.25 tsp
+grind coriander,green_chilli,ginger,cumin -
+temper oil > mustard,chana_dal,urad,curry_leaf
+! Add the cut brinjals, turmeric and salt, cover and cook, turning now and then. @12l | కోసిన వంకాయలు, పసుపు, ఉప్పు వేసి మూతపెట్టి, అప్పుడప్పుడు కలుపుతూ మగ్గించండి. | कटे बैंगन, हल्दी और नमक डालकर ढकें और बीच-बीच में पलटते हुए पकाएँ। | நறுக்கிய கத்திரிக்காய், மஞ்சள், உப்பு சேர்த்து மூடி, அவ்வப்போது கிளறி வேக வைக்கவும். | ಹೆಚ್ಚಿದ ಬದನೆಕಾಯಿ, ಅರಿಶಿನ, ಉಪ್ಪು ಹಾಕಿ ಮುಚ್ಚಿ, ಆಗಾಗ ಕಲಕುತ್ತಾ ಬೇಯಿಸಿ.
+add ground
+dry @4l
+serve rice,ghee
+* Keep cut brinjals in salt water until the oil is hot, or they turn black. | కోసిన వంకాయలు నూనె వేడయ్యే వరకు ఉప్పు నీళ్ళలో ఉంచండి, నల్లబడవు. | कटे बैंगन तेल गरम होने तक नमक के पानी में रखें, काले नहीं पड़ेंगे। | நறுக்கிய கத்திரிக்காயை எண்ணெய் காயும் வரை உப்பு நீரில் வைக்கவும், கறுக்காது. | ಹೆಚ್ಚಿದ ಬದನೆಯನ್ನು ಎಣ್ಣೆ ಕಾಯುವವರೆಗೆ ಉಪ್ಪು ನೀರಿನಲ್ಲಿಡಿ, ಕಪ್ಪಾಗದು.
+# dappalam | Andhra | ld | 1 15 30 6 | curry | B0561E
+T Dappalam (wedding vegetable stew) | దప్పళం | दप्पलम (शादी वाली सब्ज़ी) | தப்பளம் | ದಪ್ಪಳಂ
+= pumpkin 200 g; bottle_gourd 200 g; drumstick 2 pc; brinjal 150 g; sweet_potato 1 pc; onion 2 pc; green_chilli 4 pc; tamarind 40 g; jaggery 30 g; rice_flour 1 tbsp; sambar_powder 1 tbsp; turmeric 0.5 tsp; mustard 0.5 tsp; methi_seed 0.25 tsp; red_chilli 3 pc; curry_leaf 12 pc; hing 0.25 tsp; oil 2 tbsp; salt 1.75 tsp
+tam
+big pumpkin,bottle_gourd,drumstick,brinjal,sweet_potato
+boilin veg,onion,green_chilli,turmeric,salt ^3
+veg @12l
+tamin jaggery,sambar_powder @8m
+thickflour rice_flour
+pour oil > mustard,methi_seed,red_chilli,curry_leaf,hing
+serve rice,dal,papad
+* It started as a way to use every vegetable left in the house. It ended at weddings. | ఇంట్లో మిగిలిన కూరగాయలన్నీ వాడటానికి మొదలై, పెళ్ళి భోజనాల దాకా చేరింది. | घर की बची सब्ज़ियाँ निपटाने से शुरू हुआ, शादियों तक पहुँच गया। | வீட்டில் மீந்த காய்களைத் தீர்க்கத் தொடங்கி, கல்யாணப் பந்தி வரை போனது. | ಮನೆಯಲ್ಲಿ ಉಳಿದ ತರಕಾರಿ ಮುಗಿಸಲು ಶುರುವಾಗಿ, ಮದುವೆ ಊಟದವರೆಗೆ ಹೋಯಿತು.
+# aratikaya_vepudu | Andhra | ld | 1 10 15 4 | dry | B37A2F
+T Aratikaya vepudu (raw banana fry) | అరటికాయ వేపుడు | अरटिकाया वेपुडु (कच्चा केला) | வாழைக்காய் வேப்புடு | ಬಾಳೆಕಾಯಿ ವೇಪುಡು
+= raw_banana 4 pc; coconut 0.15 pc; garlic 6 pc; chilli_powder 1.5 tsp; cumin 1 tsp; mustard 0.5 tsp; urad 1 tsp; curry_leaf 12 pc; turmeric 0.25 tsp; oil 4 tbsp; salt 1 tsp
+! Boil the raw bananas in their skins until just tender, peel and cut into cubes. @8m | అరటికాయలు తొక్కతోనే కొంచెం మెత్తబడే వరకు ఉడికించి, తొక్క తీసి ముక్కలు చేయండి. | कच्चे केले छिलके समेत थोड़ा नरम होने तक उबालें, छीलकर टुकड़े करें। | வாழைக்காயைத் தோலுடன் லேசாக வேக வைத்து, தோல் நீக்கித் துண்டாக்கவும். | ಬಾಳೆಕಾಯಿಯನ್ನು ಸಿಪ್ಪೆಯೊಂದಿಗೆ ಸ್ವಲ್ಪ ಬೇಯಿಸಿ, ಸಿಪ್ಪೆ ತೆಗೆದು ತುಂಡು ಮಾಡಿ.
+coarse coconut,garlic,chilli_powder,cumin,salt
+temper oil > mustard,urad,curry_leaf
+! Add the banana and turmeric and leave it to brown before you turn it. @7l | అరటి ముక్కలు, పసుపు వేసి, తిప్పే ముందు ఎర్రబడనివ్వండి. | केला और हल्दी डालें और पलटने से पहले भूरा होने दें। | வாழைக்காய், மஞ்சள் சேர்த்து, திருப்பும் முன் சிவக்க விடவும். | ಬಾಳೆಕಾಯಿ, ಅರಿಶಿನ ಹಾಕಿ, ತಿರುಗಿಸುವ ಮೊದಲು ಕೆಂಪಾಗಲು ಬಿಡಿ.
+powderin
+serve rice,rasam
+* itchy
+# potlakaya_perugu | Andhra | ld | 1 10 12 4 | bowl | DCE3C2
+T Potlakaya perugu pachadi (snake gourd, curd) | పొట్లకాయ పెరుగు పచ్చడి | पोटलकाया पेरुगु पच्चड़ी (चिचिंडा) | புடலங்காய் தயிர் பச்சடி | ಪಡವಲಕಾಯಿ ಮೊಸರು ಪಚ್ಚಡಿ
+= snake_gourd 350 g; curd 400 g; green_chilli 3 pc; ginger 5 g; mustard 0.5 tsp; urad 1 tsp; cumin 0.5 tsp; red_chilli 2 pc; curry_leaf 8 pc; turmeric 0.25 tsp; coriander 10 g; oil 1.5 tbsp; salt 1.25 tsp
+chop snake_gourd
+temper oil > mustard,urad,cumin,red_chilli,curry_leaf
+add snake_gourd,green_chilli,ginger,turmeric,salt
+veg @8l
+cool
+whisk curd
+addcurd curd,coriander
+* The gourd must be cool before the curd goes in, or it turns watery. | పొట్లకాయ చల్లారాకే పెరుగు కలపండి, లేకపోతే నీళ్ళు వదులుతుంది. | चिचिंडा ठंडा होने पर ही दही मिलाएँ, वरना पानी छोड़ देगा। | புடலங்காய் ஆறிய பிறகே தயிர் சேர்க்கவும், இல்லையென்றால் நீர்த்துவிடும். | ಪಡವಲಕಾಯಿ ಆರಿದ ಮೇಲೆಯೇ ಮೊಸರು ಸೇರಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ನೀರಾಗುತ್ತದೆ.
+# kobbari_annam | Andhra | bld | 1 10 12 4 | rice | F2EDDC
+T Kobbari annam (coconut rice) | కొబ్బరి అన్నం | कोब्बरी अन्नम (नारियल भात) | கொப்பரி அன்னம் (ஆந்திர தேங்காய் சாதம்) | ಕೊಬ್ಬರಿ ಅನ್ನಂ
+= rice 300 g; coconut 0.6 pc; coconut_milk 100 ml; cashew 30 g; mustard 0.5 tsp; chana_dal 1 tbsp; urad 1 tbsp; green_chilli 4 pc; red_chilli 2 pc; ginger 5 g; curry_leaf 12 pc; hing 0.1 tsp; ghee 3 tbsp; salt 1.25 tsp
+! Cook the rice with the coconut milk in place of a third of the water. @13l | నీళ్ళలో మూడో వంతు బదులు కొబ్బరి పాలు పోసి అన్నం వండండి. | पानी के एक तिहाई हिस्से की जगह नारियल का दूध डालकर चावल पकाएँ। | நீரில் மூன்றில் ஒரு பங்குக்குப் பதில் தேங்காய்ப் பால் ஊற்றிச் சாதம் வைக்கவும். | ನೀರಿನ ಮೂರನೇ ಒಂದು ಭಾಗದ ಬದಲು ತೆಂಗಿನ ಹಾಲು ಹಾಕಿ ಅನ್ನ ಮಾಡಿ.
+temper ghee > mustard,chana_dal,urad,cashew,red_chilli
+fry green_chilli,ginger,curry_leaf,hing @1m
+! Add the grated coconut and stir until it smells sweet, but keep it white. @2l | కొబ్బరి తురుము వేసి కమ్మటి వాసన వచ్చే వరకు వేయించండి, తెల్లగానే ఉండాలి. | कसा नारियल डालकर मीठी खुशबू आने तक चलाएँ, पर सफ़ेद ही रखें। | தேங்காய்த் துருவல் சேர்த்து மணம் வரும் வரை கிளறவும், வெள்ளையாகவே இருக்கட்டும். | ತೆಂಗಿನ ತುರಿ ಹಾಕಿ ಘಮ ಬರುವವರೆಗೆ ಕಲಕಿ, ಬಿಳಿಯಾಗಿಯೇ ಇರಲಿ.
+toss crice,salt
+* Offered to the goddess during Dasara, and to children on every other day. | దసరాలో అమ్మవారికి నైవేద్యం, మిగతా రోజుల్లో పిల్లలకు. | दशहरे में देवी को चढ़ता है, बाकी दिनों में बच्चों को। | தசராவில் அம்மனுக்கு நைவேத்தியம், மற்ற நாளில் குழந்தைகளுக்கு. | ದಸರಾದಲ್ಲಿ ದೇವಿಗೆ ನೈವೇದ್ಯ, ಉಳಿದ ದಿನ ಮಕ್ಕಳಿಗೆ.
+# karam_dosa | Andhra | bd | 2 15 20 4 | flat | BE5A22
+T Karam dosa (Guntur style) | కారం దోశ | कारम डोसा (गुंटूर) | காரம் தோசை (குண்டூர்) | ಖಾರಂ ದೋಸೆ
+= rice 300 g; urad 100 g; methi_seed 0.5 tsp; onion 2 pc; red_chilli 10 pc; garlic 8 pc; tamarind 5 g; cumin 1 tsp; roasted_chana 60 g; ghee 4 tbsp; salt 2 tsp
+soak rice,urad,methi_seed ~5h
+wetgrind rice,urad,methi_seed
+ferment salt ~10h
+! For the karam, grind the red chillies, garlic, onions, tamarind, cumin and salt to a smooth red paste. | కారానికి ఎండుమిర్చి, వెల్లుల్లి, ఉల్లిపాయలు, చింతపండు, జీలకర్ర, ఉప్పు మెత్తగా రుబ్బండి. | कारम के लिए लाल मिर्च, लहसुन, प्याज़, इमली, जीरा और नमक बारीक पीसें। | காரத்துக்கு மிளகாய், பூண்டு, வெங்காயம், புளி, சீரகம், உப்பை நைசாக அரைக்கவும். | ಖಾರಕ್ಕೆ ಮೆಣಸಿನಕಾಯಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಈರುಳ್ಳಿ, ಹುಣಸೆ, ಜೀರಿಗೆ, ಉಪ್ಪನ್ನು ನುಣ್ಣಗೆ ರುಬ್ಬಿ.
+powder roasted_chana -
+crepe ghee @2m
+! Spread the karam over the dosa on the tawa, sprinkle the chana powder, add more ghee and roast until crisp. @2l | పెనంపైనే దోశకు కారం రాసి, పప్పుల పొడి చల్లి, ఇంకొంచెం నెయ్యి వేసి కరకరలాడే వరకు కాల్చండి. | तवे पर ही डोसे पर कारम फैलाएँ, चने का चूर्ण छिड़कें, और घी डालकर कुरकुरा करें। | கல்லிலேயே தோசை மேல் காரம் தடவி, பொட்டுக்கடலைப் பொடி தூவி, இன்னும் நெய் விட்டு மொறுமொறுப்பாகச் சுடவும். | ಕಾವಲಿಯಲ್ಲೇ ದೋಸೆಗೆ ಖಾರ ಸವರಿ, ಹುರಿಗಡಲೆ ಪುಡಿ ಉದುರಿಸಿ, ಇನ್ನಷ್ಟು ತುಪ್ಪ ಹಾಕಿ ಗರಿಗರಿಯಾಗಿ ಬೇಯಿಸಿ.
+serve pchutney
+* kids
+# natu_kodi_iguru | Andhra | ld | 2 20 45 5 | dry | 7A2F14
+T Kodi iguru (dry chicken masala) | కోడి ఇగురు | कोडी इगुरु (सूखा चिकन मसाला) | கோடி இகுரு (கோழி மசாலா) | ಕೋಡಿ ಇಗುರು
+= chicken 800 g; onion 3 pc; tomato 1 pc; ginger 20 g; garlic 12 pc; coconut 0.15 pc; poppy 1 tbsp; coriander_seed 1.5 tbsp; clove 5 pc; cinnamon 1 pc; cardamom 3 pc; chilli_powder 2.5 tsp; turmeric 0.5 tsp; curry_leaf 15 pc; coriander 15 g; oil 5 tbsp; salt 1.75 tsp
+roastpowder coriander_seed,clove,cinnamon,cardamom,poppy,coconut @4l
+onion oil,onion,curry_leaf @10m
+raw ggpaste @2m
+sear chicken,turmeric,chilli_powder,salt @6h
+add tomato
+meat @18l
+powderin
+dry @8l
+finish coriander
+serve rice,dal
+* bones
+# ariselu | Andhra | s | 3 25 25 10 | dry | 8E4A1E
+T Ariselu | అరిసెలు | अरिसेलु | அரிசெலு | ಅರಿಸೆಲು
+= rice 500 g; jaggery 400 g; sesame 3 tbsp; cardamom 5 pc; ghee 2 tbsp; oil 300 ml
+! Soak the rice for a full day, changing the water twice. Drain, dry in the shade for fifteen minutes and grind to a fine moist flour. | బియ్యం రోజంతా నానబెట్టి, రెండుసార్లు నీళ్ళు మార్చండి. వంపి, నీడలో పావుగంట ఆరబెట్టి తడి పిండి పట్టించండి. | चावल पूरा दिन भिगोएँ, दो बार पानी बदलें। निथारकर छाया में पंद्रह मिनट सुखाएँ और नम बारीक आटा पीसें। | அரிசியை முழு நாள் ஊற வைத்து, இருமுறை நீர் மாற்றவும். வடித்து, நிழலில் கால் மணி நேரம் உலர்த்தி, ஈர மாவாக அரைக்கவும். | ಅಕ್ಕಿಯನ್ನು ಪೂರ್ತಿ ದಿನ ನೆನೆಸಿ, ಎರಡು ಸಲ ನೀರು ಬದಲಿಸಿ. ಬಸಿದು, ನೆರಳಲ್ಲಿ ಕಾಲು ಗಂಟೆ ಒಣಗಿಸಿ, ತೇವದ ಹಿಟ್ಟು ಮಾಡಿ.
+! Boil the jaggery with a little water until a drop in cold water rolls into a soft ball. @10m | బెల్లం కొంచెం నీళ్ళతో, చల్లటి నీళ్ళలో చుక్క వేస్తే మెత్తటి ఉండ అయ్యే వరకు పాకం పట్టండి. | गुड़ को थोड़े पानी के साथ उबालें, जब तक ठंडे पानी में बूँद नरम गोली न बन जाए। | வெல்லத்தைச் சிறிது நீருடன், குளிர்ந்த நீரில் விட்டால் மென்மையான உருண்டையாகும் வரை காய்ச்சவும். | ಬೆಲ್ಲವನ್ನು ಸ್ವಲ್ಪ ನೀರಿನೊಂದಿಗೆ, ತಣ್ಣೀರಿನಲ್ಲಿ ಹನಿ ಹಾಕಿದರೆ ಮೃದು ಉಂಡೆಯಾಗುವವರೆಗೆ ಕುದಿಸಿ.
+! Take it off, add the ghee and cardamom, and beat in the flour handful by handful until it is a thick dough. | దించి, నెయ్యి, యాలకులు వేసి, పిండి గుప్పెడు గుప్పెడుగా వేస్తూ గట్టి ముద్ద అయ్యే వరకు కలపండి. | उतारकर घी और इलायची डालें और मुट्ठी-मुट्ठी आटा मिलाकर गाढ़ा गूँधें। | இறக்கி, நெய், ஏலக்காய் சேர்த்து, மாவைக் கைப்பிடி கைப்பிடியாகச் சேர்த்துக் கெட்டியாகப் பிசையவும். | ಇಳಿಸಿ, ತುಪ್ಪ, ಏಲಕ್ಕಿ ಹಾಕಿ, ಹಿಟ್ಟನ್ನು ಹಿಡಿ ಹಿಡಿಯಾಗಿ ಸೇರಿಸಿ ಗಟ್ಟಿಯಾಗಿ ಕಲಸಿ.
+! Press small balls flat on a greased leaf with sesame seeds on both sides. | నూనె రాసిన ఆకుపై చిన్న ఉండలను, రెండు వైపులా నువ్వులు అద్ది చదునుగా ఒత్తండి. | चिकने पत्ते पर छोटी लोइयाँ दोनों तरफ़ तिल लगाकर चपटी दबाएँ। | எண்ணெய் தடவிய இலையில் சிறு உருண்டைகளை இருபுறமும் எள் ஒட்டித் தட்டையாக அழுத்தவும். | ಎಣ್ಣೆ ಸವರಿದ ಎಲೆಯ ಮೇಲೆ ಸಣ್ಣ ಉಂಡೆಗಳನ್ನು ಎರಡೂ ಕಡೆ ಎಳ್ಳು ಹಚ್ಚಿ ಚಪ್ಪಟೆಯಾಗಿ ಒತ್ತಿ.
+deepsoft oil @5l
+! Press out the oil between two flat ladles. | రెండు చట్రాల మధ్య నొక్కి నూనె తీయండి. | दो चपटी कलछियों के बीच दबाकर तेल निकालें। | இரண்டு தட்டைக் கரண்டிக்கு நடுவே அழுத்தி எண்ணெயை எடுக்கவும். | ಎರಡು ಚಪ್ಪಟೆ ಸೌಟಿನ ನಡುವೆ ಒತ್ತಿ ಎಣ್ಣೆ ತೆಗೆಯಿರಿ.
+* No Sankranti without ariselu, and no ariselu without a neighbour to help. | అరిసెలు లేకుండా సంక్రాంతి లేదు, పొరుగింటి సాయం లేకుండా అరిసెలు లేవు. | अरिसेलु के बिना संक्रांति नहीं, और पड़ोसी की मदद के बिना अरिसेलु नहीं। | அரிசெலு இல்லாமல் சங்கராந்தி இல்லை, பக்கத்து வீட்டு உதவி இல்லாமல் அரிசெலு இல்லை. | ಅರಿಸೆಲು ಇಲ್ಲದೆ ಸಂಕ್ರಾಂತಿ ಇಲ್ಲ, ನೆರೆಯವರ ಸಹಾಯವಿಲ್ಲದೆ ಅರಿಸೆಲು ಇಲ್ಲ.
+* week
+# boorelu | Andhra | s | 2 25 25 8 | dry | A9662A
+T Boorelu (sweet dal balls) | బూరెలు | बूरेलु (मीठे दाल गोले) | பூரெலு (சுய்யம்) | ಬೂರೆಲು (ಸುಕ್ಕಿನುಂಡೆ)
+= chana_dal 250 g; jaggery 250 g; cardamom 5 pc; coconut 0.2 pc; rice 150 g; urad 70 g; ghee 2 tbsp; oil 300 ml; salt 0.25 tsp
+soak rice,urad ~4h
+wetgrind rice,urad
+pressure chana_dal ^2/3 @10m
+! Drain the dal, mash it and cook with the jaggery and coconut until it holds together. Add the cardamom. @10l | పప్పు వంపి మెత్తగా చేసి, బెల్లం, కొబ్బరితో ముద్దగా అయ్యే వరకు ఉడికించి యాలకులు వేయండి. | दाल निथारकर मसलें और गुड़, नारियल के साथ बँधने तक पकाएँ। इलायची डालें। | பருப்பை வடித்து மசித்து, வெல்லம், தேங்காயுடன் சேர்ந்து வரும் வரை கிளறி, ஏலக்காய் சேர்க்கவும். | ಬೇಳೆ ಬಸಿದು ಹಿಸುಕಿ, ಬೆಲ್ಲ, ತೆಂಗಿನೊಂದಿಗೆ ಉಂಡೆಯಾಗುವವರೆಗೆ ಕಾಯಿಸಿ, ಏಲಕ್ಕಿ ಹಾಕಿ.
+cool
+balls
+! Add the salt to the batter, dip each ball and slide it into hot oil. Fry until golden. @6m | పిండిలో ఉప్పు కలిపి, ఒక్కో ఉండను ముంచి వేడి నూనెలో వేసి బంగారు రంగులో వేయించండి. | घोल में नमक मिलाएँ, हर गोला डुबोकर गरम तेल में सुनहरा तलें। | மாவில் உப்பு கலந்து, ஒவ்வொரு உருண்டையாகத் தோய்த்துச் சூடான எண்ணெயில் பொன்னிறமாகப் பொரிக்கவும். | ಹಿಟ್ಟಿಗೆ ಉಪ್ಪು ಬೆರೆಸಿ, ಪ್ರತಿ ಉಂಡೆ ಅದ್ದಿ ಕಾದ ಎಣ್ಣೆಯಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಕರಿಯಿರಿ.
+! Make a hole in the hot boorelu with your thumb and pour in the ghee. | వేడి బూరెకు బొటనవేలితో గుంట చేసి నెయ్యి పోయండి. | गरम बूरेलु में अँगूठे से छेद करके घी डालें। | சூடான பூரெலுவில் கட்டை விரலால் குழி செய்து நெய் ஊற்றவும். | ಬಿಸಿ ಬೂರೆಲಿಗೆ ಹೆಬ್ಬೆರಳಿನಿಂದ ಗುಳಿ ಮಾಡಿ ತುಪ್ಪ ಹಾಕಿ.
+* A thin batter makes them burst; it should coat the ball like a shirt. | పిండి పల్చగా ఉంటే పగులుతాయి. ఉండకు చొక్కాలా పట్టాలి. | घोल पतला हो तो फट जाते हैं; गोले पर कुर्ते की तरह चढ़ना चाहिए। | மாவு நீர்த்தால் உடையும்; உருண்டைக்குச் சட்டை போல ஒட்ட வேண்டும். | ಹಿಟ್ಟು ತೆಳುವಾದರೆ ಒಡೆಯುತ್ತವೆ; ಉಂಡೆಗೆ ಅಂಗಿಯಂತೆ ಹತ್ತಬೇಕು.
+# sunnundalu | Andhra | s | 1 10 15 8 | dry | B78A4E
+T Sunnundalu (urad laddu) | సున్నుండలు | सुन्नुंडलु (उड़द लड्डू) | சுன்னுண்டலு (உளுந்து லட்டு) | ಸುನ್ನುಂಡಲು (ಉದ್ದಿನ ಉಂಡೆ)
+= urad 300 g; jaggery 250 g; ghee 120 g; cardamom 4 pc
+roast urad @11l
+powder urad -
+! Pound the jaggery and mix it into the flour with the cardamom until there are no lumps. | బెల్లం దంచి, యాలకులతో కలిపి పిండిలో ఉండలు లేకుండా కలపండి. | गुड़ कूटकर इलायची के साथ आटे में बिना गाँठ मिलाएँ। | வெல்லத்தைப் பொடித்து, ஏலக்காயுடன் மாவில் கட்டியின்றிக் கலக்கவும். | ಬೆಲ್ಲ ಕುಟ್ಟಿ, ಏಲಕ್ಕಿಯೊಂದಿಗೆ ಹಿಟ್ಟಿಗೆ ಗಂಟಿಲ್ಲದೆ ಬೆರೆಸಿ.
+! Pour in the hot melted ghee little by little until a fistful holds its shape. | వేడి నెయ్యి కొంచెం కొంచెంగా పోస్తూ, పిడికిట్లో ఉండ నిలిచే వరకు కలపండి. | गरम पिघला घी थोड़ा-थोड़ा डालें, जब तक मुट्ठी में लड्डू न बँध जाए। | சூடான உருக்கிய நெய்யைச் சிறிது சிறிதாக ஊற்றி, கைப்பிடியில் உருண்டை நிற்கும் வரை கலக்கவும். | ಬಿಸಿ ಕರಗಿದ ತುಪ್ಪವನ್ನು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪವಾಗಿ ಹಾಕಿ, ಮುಷ್ಟಿಯಲ್ಲಿ ಉಂಡೆ ನಿಲ್ಲುವವರೆಗೆ ಬೆರೆಸಿ.
+laddu
+* week
+* The first gift in every box sent to a daughter's house. | అత్తారింటికి పంపే డబ్బాలో మొదటిది ఇదే. | बेटी के घर भेजे हर डिब्बे की पहली सौगात। | மகள் வீட்டுக்கு அனுப்பும் டப்பாவில் முதல் பலகாரம். | ಮಗಳ ಮನೆಗೆ ಕಳಿಸುವ ಡಬ್ಬಿಯ ಮೊದಲ ತಿಂಡಿ.
+# kakinada_kaja | Andhra | s | 3 30 25 8 | dry | C98B33
+T Kakinada kaja | కాకినాడ కాజా | काकीनाडा काजा | காக்கிநாடா காஜா | ಕಾಕಿನಾಡ ಕಾಜಾ
+= maida 300 g; besan 1 tbsp; ghee 4 tbsp; baking_soda 0.1 tsp; sugar 350 g; cardamom 4 pc; oil 300 ml; salt 0.1 tsp
+stiff maida,besan,ghee,baking_soda,salt ~1h
+! Roll out thin, brush with ghee and dust with maida, roll up tightly and cut into two-inch pieces. Press each one lightly. | పల్చగా ఒత్తి, నెయ్యి రాసి మైదా చల్లి, గట్టిగా చుట్టి రెండు అంగుళాల ముక్కలు కోసి కొంచెం నొక్కండి. | पतला बेलकर घी लगाएँ, मैदा छिड़कें, कसकर लपेटें और दो इंच के टुकड़े काटकर हल्का दबाएँ। | மெல்லியதாகத் தேய்த்து, நெய் தடவி மைதா தூவி, இறுக்கிச் சுருட்டி இரண்டு அங்குலத் துண்டுகளாக்கி லேசாக அழுத்தவும். | ತೆಳ್ಳಗೆ ಲಟ್ಟಿಸಿ, ತುಪ್ಪ ಸವರಿ ಮೈದಾ ಉದುರಿಸಿ, ಬಿಗಿಯಾಗಿ ಸುತ್ತಿ ಎರಡು ಇಂಚಿನ ತುಂಡು ಮಾಡಿ ಸ್ವಲ್ಪ ಒತ್ತಿ.
+deepsoft oil @13l
+syrup sugar,cardamom ^1 @7m
+insyrup ~10
+* Bite carefully: the good ones are full of syrup inside. | జాగ్రత్తగా కొరకండి: మంచి కాజాలో లోపలంతా పాకమే. | संभलकर काटें: अच्छे काजे के अंदर चाशनी भरी होती है। | கவனமாகக் கடிக்கவும்: நல்ல காஜாவின் உள்ளே பாகு நிறைந்திருக்கும். | ಜೋಪಾನವಾಗಿ ಕಚ್ಚಿ: ಒಳ್ಳೆಯ ಕಾಜಾದೊಳಗೆ ಪಾಕ ತುಂಬಿರುತ್ತದೆ.
+# jantikalu | Andhra | s | 2 15 25 10 | dry | D29A3C
+T Jantikalu (Andhra murukulu) | జంతికలు | जंतिकलु (आंध्र चकली) | ஜந்திகலு (ஆந்திர முறுக்கு) | ಜಂತಿಕಲು
+= rice_flour 400 g; besan 150 g; butter 50 g; ajwain 1.5 tsp; sesame 1 tbsp; chilli_powder 1.5 tsp; hing 0.1 tsp; oil 300 ml; salt 1.5 tsp
+mix rice_flour,besan,ajwain,sesame,chilli_powder,hing,salt
+! Rub in the hot butter, then knead with water to a dough that is soft but not sticky. | వేడి వెన్న కలిపి, నీళ్ళతో అంటుకోని మెత్తటి పిండి పిసకండి. | गरम मक्खन मसलें, फिर पानी से नरम पर न चिपकने वाला आटा गूँधें। | சூடான வெண்ணெயைப் பிசிறி, நீர் சேர்த்து ஒட்டாத மென்மையான மாவாகப் பிசையவும். | ಬಿಸಿ ಬೆಣ್ಣೆ ಉಜ್ಜಿ, ನೀರು ಹಾಕಿ ಅಂಟದ ಮೃದು ಹಿಟ್ಟು ನಾದಿ.
+press oil @5l
+cool
+* week
+# ragi_sangati | Andhra | ld | 2 5 25 4 | dry | 6E3F33
+T Ragi sangati (Rayalaseema) | రాగి సంగటి | रागी संगटी (रायलसीमा) | ராகி சங்கட்டி (களி) | ರಾಗಿ ಸಂಗಟಿ
+= ragi 250 g; rice 120 g; ghee 2 tbsp; salt 1 tsp
+! Cook the rice with the salt in seven cups of water until very soft. @15l | బియ్యం ఉప్పుతో ఏడు కప్పుల నీళ్ళలో బాగా మెత్తగా ఉడికించండి. | चावल को नमक के साथ सात कप पानी में बहुत नरम होने तक पकाएँ। | அரிசியை உப்புடன் ஏழு கப் நீரில் நன்கு குழைய வேக வைக்கவும். | ಅಕ್ಕಿಯನ್ನು ಉಪ್ಪಿನೊಂದಿಗೆ ಏಳು ಕಪ್ ನೀರಿನಲ್ಲಿ ತುಂಬಾ ಮೃದುವಾಗಿ ಬೇಯಿಸಿ.
+! Heap the ragi flour in the middle, don't stir, cover and leave on a low flame. @5l | మధ్యలో రాగి పిండి కుప్పగా వేసి, కలపకుండా మూతపెట్టి సన్నని మంటపై ఉంచండి. | बीच में रागी के आटे का ढेर लगाएँ, चलाएँ नहीं, ढककर धीमी आँच पर रखें। | நடுவில் ராகி மாவைக் குவித்து, கிளறாமல் மூடி சிறு தீயில் வைக்கவும். | ನಡುವೆ ರಾಗಿ ಹಿಟ್ಟು ಗುಡ್ಡೆ ಹಾಕಿ, ಕಲಕದೆ ಮುಚ್ಚಿ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬಿಡಿ.
+! Now beat it hard with a wooden stick until smooth, and shape into balls with ghee on your hands. | ఇప్పుడు తెడ్డుతో గట్టిగా గెలికి, చేతులకు నెయ్యి రాసుకుని ముద్దలు చేయండి. | अब लकड़ी के डंडे से ज़ोर से घोटें और हाथों पर घी लगाकर गोले बनाएँ। | இப்போது மரக் குச்சியால் வலுவாகக் கிண்டி, கையில் நெய் தடவி உருண்டைகளாக்கவும். | ಈಗ ಮರದ ಕೋಲಿನಿಂದ ಜೋರಾಗಿ ತಿರುವಿ, ಕೈಗೆ ತುಪ್ಪ ಸವರಿ ಮುದ್ದೆ ಕಟ್ಟಿ.
+serve chickencurry,pchutney
+* Swallow it, don't chew it. Rayalaseema people will correct you gently, once. | నమలకండి, మింగండి. రాయలసీమ వాళ్ళు ఒకసారి ప్రేమగా చెప్తారు. | चबाएँ नहीं, निगलें। रायलसीमा वाले एक बार प्यार से बता देंगे। | மெல்ல வேண்டாம், விழுங்கவும். ராயலசீமைக்காரர்கள் ஒருமுறை அன்பாகச் சொல்வார்கள். | ಅಗಿಯಬೇಡಿ, ನುಂಗಿ. ರಾಯಲಸೀಮೆಯವರು ಒಮ್ಮೆ ಪ್ರೀತಿಯಿಂದ ಹೇಳುತ್ತಾರೆ.

@@ -1,13 +1,73 @@
-node_modules
-.env
-backend/firebase-key.json
-backend/.env
-frontend/.env
-build
-dist
-.DS_Store
-.vscode
-backend/node_modules
-frontend/node_modules
+# Miscellaneous
+*.class
 *.log
-.vercel
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Pictures of the pages, made by design_samples/look_test.dart
+/design_samples/out/
+
+# Names the Firebase project for the login; see README.
+/config/firebase.json
+
+# Finished pictures before they are looked at and moved to assets/dishes
+/tool/photos/out/
+/tool/photos/work/
+
+# Paths of one particular PC
+local.properties
+
+# The server on this PC
+/server/node_modules/
+/server/.wrangler/
+/server/.dev.vars*
+
+# The key of the owner page of the server
+/config/owner-key.txt
+
+# The web version, put next to the server by tool/web/pack.dart
+/server/public/*
+!/server/public/_worker.js
+!/server/public/_routes.json
+!/server/public/_headers
+!/server/public/_redirects

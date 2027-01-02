@@ -1,0 +1,218 @@
+# rogan_josh | Kashmiri | ld | 2 15 60 5 | curry | A3230F
+T Rogan josh | రోగన్ జోష్ | रोगन जोश | ரோகன் ஜோஷ் | ರೋಗನ್ ಜೋಶ್
+= mutton 800 g; curd 200 g; chilli_powder 1.5 tbsp; fennel 1.5 tbsp; dry_ginger 2 tsp; hing 0.25 tsp; clove 5 pc; cardamom 5 pc; cinnamon 1 pc; bay_leaf 2 pc; cumin 1 tsp; saffron 0.1 g ?; mustard_oil 6 tbsp; salt 2 tsp
+powder fennel,dry_ginger
+! Heat the mustard oil until it smokes, cool it a little, then add the hing, cloves, cardamom, cinnamon, bay leaf and cumin. @3h | ఆవనూనె పొగ వచ్చే వరకు కాచి, కొంచెం చల్లారాక ఇంగువ, లవంగం, యాలకులు, దాల్చినచెక్క, బిర్యానీ ఆకు, జీలకర్ర వేయండి. | सरसों तेल को धुआँ आने तक गरम करें, थोड़ा ठंडा करके हींग, लौंग, इलायची, दालचीनी, तेजपत्ता और जीरा डालें। | கடுகு எண்ணெயைப் புகையும் வரை காய்ச்சி, சிறிது ஆறியதும் பெருங்காயம், கிராம்பு, ஏலக்காய், பட்டை, பிரிஞ்சி இலை, சீரகம் சேர்க்கவும். | ಸಾಸಿವೆ ಎಣ್ಣೆಯನ್ನು ಹೊಗೆ ಬರುವವರೆಗೆ ಕಾಯಿಸಿ, ಸ್ವಲ್ಪ ಆರಿದ ಮೇಲೆ ಇಂಗು, ಲವಂಗ, ಏಲಕ್ಕಿ, ಚಕ್ಕೆ, ಪಲಾವ್ ಎಲೆ, ಜೀರಿಗೆ ಹಾಕಿ.
+sear mutton @11h
+! Stir the chilli powder into half a cup of water and add it. Fry until the oil turns red. @3m | కారం అరకప్పు నీళ్ళలో కలిపి పోసి, నూనె ఎర్రబడే వరకు వేయించండి. | लाल मिर्च को आधे कप पानी में घोलकर डालें और तेल लाल होने तक भूनें। | மிளகாய்த்தூளை அரை கப் நீரில் கரைத்து ஊற்றி, எண்ணெய் சிவக்கும் வரை வதக்கவும். | ಖಾರದ ಪುಡಿಯನ್ನು ಅರ್ಧ ಕಪ್ ನೀರಿನಲ್ಲಿ ಕಲಸಿ ಹಾಕಿ, ಎಣ್ಣೆ ಕೆಂಪಾಗುವವರೆಗೆ ಹುರಿಯಿರಿ.
+curdcook curd @6l
+add gpowder,salt
+boilin hotwater ^2.5
+meat @38l
+serve rice,haak
+* No onion, no garlic, no tomato. The red is Kashmiri chilli, the body is curd. | ఉల్లి, వెల్లుల్లి, టమాటా ఏవీ లేవు. ఎరుపు కాశ్మీరీ మిర్చి, చిక్కదనం పెరుగు. | न प्याज़, न लहसुन, न टमाटर। लाली कश्मीरी मिर्च की, गाढ़ापन दही का। | வெங்காயம், பூண்டு, தக்காளி எதுவும் இல்லை. சிவப்பு காஷ்மீரி மிளகாய், கெட்டி தயிர். | ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿ, ಟೊಮೆಟೊ ಯಾವುದೂ ಇಲ್ಲ. ಕೆಂಪು ಕಾಶ್ಮೀರಿ ಮೆಣಸಿನದು, ಗಟ್ಟಿತನ ಮೊಸರಿನದು.
+# yakhni | Kashmiri | ld | 2 15 55 5 | curry | F0E4CF
+T Mutton yakhni | మటన్ యఖ్నీ | मटन यखनी | மட்டன் யக்னி | ಮಟನ್ ಯಖ್ನಿ
+= mutton 750 g; curd 500 g; fennel 1.5 tbsp; dry_ginger 1.5 tsp; cardamom 8 pc; clove 5 pc; cinnamon 1 pc; bay_leaf 2 pc; rice_flour 1 tbsp; mint 5 g; ghee 4 tbsp; salt 2 tsp
+powder fennel,dry_ginger
+pressure mutton,clove,cinnamon,bay_leaf,salt ^4/4 @15m
+! Whisk the curd with the rice flour until smooth and cook it in a wide pan, stirring in one direction, until it boils. @11l | పెరుగు, బియ్యప్పిండి నున్నగా గిలకొట్టి, వెడల్పు గిన్నెలో ఒకే దిశలో కలుపుతూ మరిగించండి. | दही को चावल के आटे के साथ चिकना फेंटें और चौड़े बर्तन में एक ही दिशा में चलाते हुए उबाल लाएँ। | தயிரை அரிசி மாவுடன் மிருதுவாக அடித்து, அகலப் பாத்திரத்தில் ஒரே திசையில் கிளறியபடி கொதிக்க விடவும். | ಮೊಸರನ್ನು ಅಕ್ಕಿ ಹಿಟ್ಟಿನೊಂದಿಗೆ ನುಣುಪಾಗಿ ಕಲಕಿ, ಅಗಲ ಪಾತ್ರೆಯಲ್ಲಿ ಒಂದೇ ದಿಕ್ಕಿಗೆ ಕಲಕುತ್ತಾ ಕುದಿಸಿ.
+add mutton,gpowder,cardamom
+! Pour in the broth and simmer until white and silky. @17l | మటన్ నీళ్ళు పోసి తెల్లగా పట్టులా అయ్యే వరకు ఉడికించండి. | शोरबा डालें और सफ़ेद, रेशमी होने तक पकाएँ। | சாற்றை ஊற்றி, வெள்ளையாகப் பட்டுப் போலாகும் வரை கொதிக்க விடவும். | ಮಾಂಸದ ನೀರು ಹಾಕಿ, ಬಿಳಿಯಾಗಿ ರೇಷ್ಮೆಯಂತಾಗುವವರೆಗೆ ಕುದಿಸಿ.
+pour ghee > mint
+serve rice
+* Stop stirring too early and the curd splits. This is not the time to check your phone. | ముందే కలపడం ఆపితే పెరుగు విరుగుతుంది. ఫోన్ చూసే సమయం కాదు. | चलाना जल्दी रोका तो दही फट जाएगा। यह फ़ोन देखने का समय नहीं है। | கிளறுவதை நிறுத்தினால் தயிர் திரியும். ஃபோன் பார்க்கும் நேரம் அல்ல. | ಕಲಕುವುದನ್ನು ಬೇಗ ನಿಲ್ಲಿಸಿದರೆ ಮೊಸರು ಒಡೆಯುತ್ತದೆ. ಫೋನ್ ನೋಡುವ ಸಮಯವಲ್ಲ.
+# gushtaba | Kashmiri | ld | 3 40 50 5 | curry | EFE6D5
+T Gushtaba | గుష్తాబా | गुश्ताबा | குஷ்தாபா | ಗುಷ್ತಾಬಾ
+= mutton 700 g; ghee 5 tbsp; curd 600 g; fennel 1 tbsp; dry_ginger 1.5 tsp; cardamom 8 pc; clove 4 pc; onion 2 pc; garlic 5 pc; mint 5 g; salt 2 tsp
+! Pound the boneless mutton with two spoons of ghee, half the cardamom and a little salt to a smooth sticky paste. A mixer on ice-cold meat works too. | ఎముకల్లేని మటన్‌ను రెండు చెంచాల నెయ్యి, సగం యాలకులు, కొంచెం ఉప్పుతో జిగట ముద్దగా దంచండి. చల్లటి మాంసం మిక్సీలో కూడా అవుతుంది. | बिना हड्डी के मटन को दो चम्मच घी, आधी इलायची और थोड़े नमक के साथ चिकना, चिपचिपा होने तक कूटें। बर्फ़ जैसे ठंडे गोश्त पर मिक्सी भी चलेगी। | எலும்பில்லா மட்டனை இரண்டு ஸ்பூன் நெய், பாதி ஏலக்காய், சிறிது உப்புடன் ஒட்டும் விழுதாக இடிக்கவும். குளிர்ந்த இறைச்சியை மிக்ஸியிலும் அரைக்கலாம். | ಮೂಳೆಯಿಲ್ಲದ ಮಟನ್ ಅನ್ನು ಎರಡು ಚಮಚ ತುಪ್ಪ, ಅರ್ಧ ಏಲಕ್ಕಿ, ಸ್ವಲ್ಪ ಉಪ್ಪಿನೊಂದಿಗೆ ಅಂಟು ಮುದ್ದೆಯಾಗಿ ಕುಟ್ಟಿ. ತಣ್ಣನೆಯ ಮಾಂಸವನ್ನು ಮಿಕ್ಸಿಯಲ್ಲೂ ಮಾಡಬಹುದು.
+! Shape balls as big as a small orange with wet hands. | తడి చేతులతో చిన్న నారింజ సైజు ఉండలు చేయండి. | गीले हाथों से छोटे संतरे जितने गोले बनाएँ। | ஈரக் கையால் சிறிய ஆரஞ்சு அளவு உருண்டைகள் பிடிக்கவும். | ಒದ್ದೆ ಕೈಯಿಂದ ಸಣ್ಣ ಕಿತ್ತಳೆ ಗಾತ್ರದ ಉಂಡೆ ಮಾಡಿ.
+! Boil them in salted water with the cloves until they have doubled and feel springy. @18m | లవంగం వేసిన ఉప్పు నీళ్ళలో రెట్టింపు అయి స్పాంజిలా అయ్యే వరకు ఉడికించండి. | लौंग वाले नमकीन पानी में दुगना और लचीला होने तक उबालें। | கிராம்பு சேர்த்த உப்பு நீரில் இரட்டிப்பாகிப் பஞ்சு போலாகும் வரை வேக வைக்கவும். | ಲವಂಗ ಹಾಕಿದ ಉಪ್ಪು ನೀರಿನಲ್ಲಿ ಎರಡು ಪಟ್ಟಾಗಿ ಸ್ಪಂಜಿನಂತಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Fry the sliced onions and garlic brown in the rest of the ghee and grind them smooth. @9m | ఉల్లి, వెల్లుల్లి మిగతా నెయ్యిలో ఎర్రగా వేయించి మెత్తగా రుబ్బండి. | कटा प्याज़ और लहसुन बचे घी में भूरा तलकर बारीक पीसें। | வெங்காயம், பூண்டை மீதி நெய்யில் பழுப்பாக வறுத்து நைசாக அரைக்கவும். | ಈರುಳ್ಳಿ, ಬೆಳ್ಳುಳ್ಳಿಯನ್ನು ಉಳಿದ ತುಪ್ಪದಲ್ಲಿ ಕಂದಾಗುವಂತೆ ಹುರಿದು ನುಣ್ಣಗೆ ರುಬ್ಬಿ.
+! Bring the whisked curd to a boil, stirring all the time, add the onion paste, fennel powder, dry ginger powder and the rest of the cardamom, then the balls with two cups of their broth. Simmer. @22l | గిలకొట్టిన పెరుగు కలుపుతూ మరిగించి, ఉల్లి ముద్ద, సోంపు పొడి, శొంఠి పొడి, మిగతా యాలకులు, తర్వాత ఉండలు, రెండు కప్పుల వాటి నీళ్ళు వేసి ఉడికించండి. | फेंटा दही लगातार चलाते हुए उबालें, प्याज़ का पेस्ट, सौंफ पाउडर, सोंठ और बची इलायची डालें, फिर गोले और उनका दो कप शोरबा। धीमा पकाएँ। | அடித்த தயிரைக் கிளறியபடி கொதிக்க வைத்து, வெங்காய விழுது, சோம்புப் பொடி, சுக்குப் பொடி, மீதி ஏலக்காய், பிறகு உருண்டைகள், அவற்றின் இரண்டு கப் நீர் சேர்த்து வேக வைக்கவும். | ಕಲಕಿದ ಮೊಸರನ್ನು ಬಿಡದೆ ತಿರುವುತ್ತಾ ಕುದಿಸಿ, ಈರುಳ್ಳಿ ಮಸಾಲೆ, ಸೋಂಪು ಪುಡಿ, ಒಣಶುಂಠಿ ಪುಡಿ, ಉಳಿದ ಏಲಕ್ಕಿ, ನಂತರ ಉಂಡೆ, ಅದರ ಎರಡು ಕಪ್ ನೀರು ಹಾಕಿ ಬೇಯಿಸಿ.
+finish mint
+serve rice
+* The last dish of the thirty-six-course wazwan. After gushtaba, nobody asks for more. | ముప్పై ఆరు వంటకాల వాజ్వాన్‌లో చివరిది. దీని తర్వాత ఎవరూ ఇంకా అడగరు. | छत्तीस व्यंजनों वाले वाज़वान की आखिरी डिश। गुश्ताबे के बाद कोई और नहीं माँगता। | முப்பத்தாறு உணவு கொண்ட வாஸ்வானின் கடைசி. இதற்குப் பின் யாரும் மேலும் கேட்பதில்லை. | ಮೂವತ್ತಾರು ಖಾದ್ಯಗಳ ವಾಜ್ವಾನ್‌ನ ಕೊನೆಯದು. ಇದರ ನಂತರ ಯಾರೂ ಇನ್ನೂ ಬೇಕೆನ್ನುವುದಿಲ್ಲ.
+# rista | Kashmiri | ld | 3 40 45 5 | curry | 9B1C10
+T Rista (meatballs in red gravy) | రిస్తా | रिस्ता | ரிஸ்தா | ರಿಸ್ತಾ
+= mutton 700 g; ghee 5 tbsp; chilli_powder 1.5 tbsp; turmeric 0.5 tsp; fennel 1 tbsp; dry_ginger 1.5 tsp; onion 3 pc; garlic 6 pc; cardamom 6 pc; clove 5 pc; cinnamon 1 pc; saffron 0.1 g; salt 2 tsp
+! Pound the boneless mutton with half the ghee, half the cardamom and a little salt to a smooth paste and shape walnut-size balls. | ఎముకల్లేని మటన్‌ను సగం నెయ్యి, సగం యాలకులు, కొంచెం ఉప్పుతో మెత్తగా దంచి, చిన్న ఉండలు చేయండి. | बिना हड्डी के मटन को आधे घी, आधी इलायची और थोड़े नमक के साथ बारीक कूटकर अखरोट जितने गोले बनाएँ। | எலும்பில்லா மட்டனைப் பாதி நெய், பாதி ஏலக்காய், சிறிது உப்புடன் நைசாக இடித்து, சிறு உருண்டைகள் பிடிக்கவும். | ಮೂಳೆಯಿಲ್ಲದ ಮಟನ್ ಅನ್ನು ಅರ್ಧ ತುಪ್ಪ, ಅರ್ಧ ಏಲಕ್ಕಿ, ಸ್ವಲ್ಪ ಉಪ್ಪಿನೊಂದಿಗೆ ನುಣ್ಣಗೆ ಕುಟ್ಟಿ, ಸಣ್ಣ ಉಂಡೆ ಮಾಡಿ.
+onion ghee,onion,garlic @9m
+powder fennel,dry_ginger -
+! Add the cloves, cinnamon, the rest of the cardamom, the chilli powder stirred in water, turmeric and the ground powder. @3l | లవంగం, దాల్చినచెక్క, మిగతా యాలకులు, నీళ్ళలో కలిపిన కారం, పసుపు, ఆ పొడి వేయండి. | लौंग, दालचीनी, बची इलायची, पानी में घुली लाल मिर्च, हल्दी और पिसा मसाला डालें। | கிராம்பு, பட்டை, மீதி ஏலக்காய், நீரில் கரைத்த மிளகாய்த்தூள், மஞ்சள், அரைத்த பொடி சேர்க்கவும். | ಲವಂಗ, ಚಕ್ಕೆ, ಉಳಿದ ಏಲಕ್ಕಿ, ನೀರಿನಲ್ಲಿ ಕಲಸಿದ ಖಾರ, ಅರಿಶಿನ, ಪುಡಿ ಮಾಡಿದ ಮಸಾಲೆ ಹಾಕಿ.
+! Pour in four cups of water, bring to a boil, drop in the balls and simmer until they are springy. @28l | నాలుగు కప్పుల నీళ్ళు పోసి మరిగించి, ఉండలు వేసి స్పాంజిలా అయ్యే వరకు ఉడికించండి. | चार कप पानी डालकर उबालें, गोले डालें और लचीले होने तक पकाएँ। | நான்கு கப் நீர் ஊற்றிக் கொதித்ததும் உருண்டைகளைப் போட்டுப் பஞ்சு போலாகும் வரை வேக வைக்கவும். | ನಾಲ್ಕು ಕಪ್ ನೀರು ಹಾಕಿ ಕುದಿಸಿ, ಉಂಡೆ ಹಾಕಿ ಸ್ಪಂಜಿನಂತಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish saffron
+serve rice
+* A good rista jumps back when you press it with a finger. | మంచి రిస్తాను వేలితో నొక్కితే తిరిగి ఉబ్బుతుంది. | अच्छा रिस्ता उँगली से दबाने पर उछलकर लौट आता है। | நல்ல ரிஸ்தாவை விரலால் அழுத்தினால் மீண்டும் எழும்பும். | ಒಳ್ಳೆಯ ರಿಸ್ತಾ ಬೆರಳಿನಿಂದ ಒತ್ತಿದರೆ ಮತ್ತೆ ಪುಟಿಯುತ್ತದೆ.
+# tabak_maaz | Kashmiri | ld | 2 10 55 4 | dry | 9A5624
+T Tabak maaz (crisp lamb ribs) | తబక్ మాజ్ | तबक माज़ | தபக் மாஸ் | ತಬಕ್ ಮಾಜ್
+= mutton 700 g; milk 300 ml; fennel 1 tbsp; dry_ginger 1.5 tsp; turmeric 0.5 tsp; cardamom 5 pc; clove 4 pc; cinnamon 1 pc; garlic 5 pc; ghee 6 tbsp; salt 1.75 tsp
+! Ask for ribs in flat squares. Simmer the mutton in the milk and three cups of water with the fennel, dry ginger, turmeric, cardamom, cloves, cinnamon, garlic and salt until tender. @40l | చదరపు పక్కటెముక ముక్కలు తీసుకోండి. మటన్‌ను పాలు, మూడు కప్పుల నీళ్ళు, సోంపు, శొంఠి, పసుపు, యాలకులు, లవంగం, దాల్చినచెక్క, వెల్లుల్లి, ఉప్పుతో మెత్తబడే వరకు ఉడికించండి. | पसलियों के चौकोर टुकड़े लें। मटन को दूध, तीन कप पानी, सौंफ, सोंठ, हल्दी, इलायची, लौंग, दालचीनी, लहसुन और नमक के साथ नरम होने तक पकाएँ। | விலா எலும்பைச் சதுரத் துண்டுகளாக வாங்கவும். மட்டனைப் பால், மூன்று கப் நீர், சோம்பு, சுக்கு, மஞ்சள், ஏலக்காய், கிராம்பு, பட்டை, பூண்டு, உப்புடன் மென்மையாகும் வரை வேக வைக்கவும். | ಪಕ್ಕೆಲುಬಿನ ಚೌಕ ತುಂಡು ತೆಗೆದುಕೊಳ್ಳಿ. ಮಟನ್ ಅನ್ನು ಹಾಲು, ಮೂರು ಕಪ್ ನೀರು, ಸೋಂಪು, ಒಣಶುಂಠಿ, ಅರಿಶಿನ, ಏಲಕ್ಕಿ, ಲವಂಗ, ಚಕ್ಕೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಉಪ್ಪಿನೊಂದಿಗೆ ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+! Lift the ribs out and dry them well. | ముక్కలు తీసి బాగా ఆరబెట్టండి. | टुकड़े निकालकर अच्छी तरह सुखाएँ। | துண்டுகளை எடுத்து நன்றாக உலர்த்தவும். | ತುಂಡುಗಳನ್ನು ತೆಗೆದು ಚೆನ್ನಾಗಿ ಒಣಗಿಸಿ.
+panfry ghee @12m
+serve rice
+* Soft inside, crackling outside. Eat it at once; it waits for nobody. | లోపల మెత్తగా, బయట కరకరలాడుతూ. వెంటనే తినండి. | अंदर नरम, बाहर कुरकुरा। तुरंत खाएँ, यह किसी का इंतज़ार नहीं करता। | உள்ளே மென்மை, வெளியே மொறுமொறுப்பு. உடனே சாப்பிடவும். | ಒಳಗೆ ಮೃದು, ಹೊರಗೆ ಗರಿಗರಿ. ತಕ್ಷಣ ತಿನ್ನಿ.
+# aab_gosht | Kashmiri | ld | 2 10 70 5 | curry | F2E9DC
+T Aab gosht (mutton in milk) | ఆబ్ గోష్త్ (పాలలో మటన్) | आब गोश्त | ஆப் கோஷ்த் (பாலில் மட்டன்) | ಆಬ್ ಗೋಷ್ತ್ (ಹಾಲಿನಲ್ಲಿ ಮಟನ್)
+= mutton 750 g; milk 1 l; fennel 1 tbsp; dry_ginger 1 tsp; cardamom 8 pc; clove 4 pc; cinnamon 1 pc; pepper 1 tsp; garlic 5 pc; onion 1 pc; ghee 3 tbsp; saffron 0.1 g ?; salt 1.75 tsp
+pressure mutton,fennel,dry_ginger,garlic,clove,cinnamon,salt ^3/4 @15m
+! Boil the milk down to half with the cardamom, stirring. @23l | పాలు యాలకులతో కలుపుతూ సగానికి మరిగించండి. | दूध को इलायची के साथ चलाते हुए आधा होने तक उबालें। | பாலை ஏலக்காயுடன் கிளறியபடி பாதியாகும் வரை காய்ச்சவும். | ಹಾಲನ್ನು ಏಲಕ್ಕಿಯೊಂದಿಗೆ ಕಲಕುತ್ತಾ ಅರ್ಧವಾಗುವವರೆಗೆ ಕಾಯಿಸಿ.
+brown ghee > onion @7m
+! Strain two cups of the mutton broth into the milk, add the mutton, browned onion and pepper and simmer. @16l | రెండు కప్పుల మటన్ నీళ్ళు వడకట్టి పాలలో పోసి, మటన్, వేయించిన ఉల్లి, మిరియాలు వేసి ఉడికించండి. | दो कप मटन का शोरबा छानकर दूध में डालें, मटन, भूरा प्याज़ और काली मिर्च डालकर पकाएँ। | இரண்டு கப் மட்டன் சாற்றைப் பாலில் வடிகட்டி, மட்டன், வறுத்த வெங்காயம், மிளகு சேர்த்து வேக வைக்கவும். | ಎರಡು ಕಪ್ ಮಟನ್ ನೀರನ್ನು ಹಾಲಿಗೆ ಸೋಸಿ, ಮಟನ್, ಹುರಿದ ಈರುಳ್ಳಿ, ಮೆಣಸು ಹಾಕಿ ಬೇಯಿಸಿ.
+serve rice
+* The broth must be warm when it meets the milk, or the milk curdles. | మటన్ నీళ్ళు వేడిగా ఉండాలి, లేదంటే పాలు విరుగుతాయి. | शोरबा गरम होना चाहिए, नहीं तो दूध फट जाएगा। | சாறு சூடாக இருக்க வேண்டும், இல்லையெனில் பால் திரியும். | ಮಾಂಸದ ನೀರು ಬಿಸಿಯಾಗಿರಲಿ, ಇಲ್ಲದಿದ್ದರೆ ಹಾಲು ಒಡೆಯುತ್ತದೆ.
+# dum_olav | Kashmiri | ld | 2 20 40 4 | curry | A32E12
+T Kashmiri dum aloo (dum olav) | కాశ్మీరీ దమ్ ఆలూ | कश्मीरी दम आलू | காஷ்மீரி தம் ஆலு | ಕಾಶ್ಮೀರಿ ದಮ್ ಆಲೂ
+= potato 7 pc; curd 250 g; chilli_powder 1 tbsp; fennel 1 tbsp; dry_ginger 1.5 tsp; cumin 1 tsp; clove 4 pc; cardamom 4 pc; cinnamon 1 pc; hing 0.1 tsp; mustard_oil 200 ml; salt 1.75 tsp
+boil potato @9m
+! Peel, prick deeply all over with a toothpick and fry slowly in the mustard oil until reddish brown. Save three spoons of the oil. @13m | తొక్క తీసి, పుల్లతో అంతా గుచ్చి, ఆవనూనెలో నెమ్మదిగా ఎర్రగా వేయించండి. మూడు చెంచాల నూనె ఉంచండి. | छीलें, टूथपिक से चारों ओर गहरा गोदें और सरसों तेल में धीरे-धीरे लाल-भूरा तलें। तीन चम्मच तेल बचाएँ। | தோலுரித்து, குச்சியால் ஆழமாகக் குத்தி, கடுகு எண்ணெயில் மெதுவாகச் சிவக்க வறுக்கவும். மூன்று ஸ்பூன் எண்ணெயை வைக்கவும். | ಸಿಪ್ಪೆ ತೆಗೆದು, ಕಡ್ಡಿಯಿಂದ ಆಳವಾಗಿ ಚುಚ್ಚಿ, ಸಾಸಿವೆ ಎಣ್ಣೆಯಲ್ಲಿ ನಿಧಾನವಾಗಿ ಕೆಂಪಗೆ ಹುರಿಯಿರಿ. ಮೂರು ಚಮಚ ಎಣ್ಣೆ ಉಳಿಸಿ.
+powder fennel,dry_ginger
+temper mustard_oil > cumin,clove,cardamom,cinnamon,hing
+! Off the flame stir in the chilli powder with a little water, then the whisked curd, and cook, stirring, until it boils. @5l | దించి కారం కొంచెం నీళ్ళతో, తర్వాత గిలకొట్టిన పెరుగు కలిపి, కలుపుతూ మరిగించండి. | आँच से हटाकर लाल मिर्च थोड़े पानी के साथ, फिर फेंटा दही मिलाएँ और चलाते हुए उबाल लाएँ। | இறக்கி, மிளகாய்த்தூளைச் சிறிது நீருடன், பிறகு அடித்த தயிரைச் சேர்த்து, கிளறியபடி கொதிக்க விடவும். | ಇಳಿಸಿ ಖಾರದ ಪುಡಿಯನ್ನು ಸ್ವಲ್ಪ ನೀರಿನೊಂದಿಗೆ, ನಂತರ ಕಲಕಿದ ಮೊಸರು ಹಾಕಿ, ತಿರುವುತ್ತಾ ಕುದಿಸಿ.
+boilin hotwater,potato,gpowder,salt ^1.5
+dum @16l
+serve rice,roti
+* The holes are the road for the gravy. Prick each one at least twenty times. | రంధ్రాలే గ్రేవీ దారి. ఒక్కోదాన్ని కనీసం ఇరవైసార్లు గుచ్చండి. | छेद ही ग्रेवी का रास्ता हैं। हर आलू को कम से कम बीस बार गोदें। | துளைகளே குழம்பின் வழி. ஒவ்வொன்றையும் இருபது முறையாவது குத்தவும். | ತೂತುಗಳೇ ರಸದ ದಾರಿ. ಒಂದೊಂದನ್ನೂ ಇಪ್ಪತ್ತು ಬಾರಿಯಾದರೂ ಚುಚ್ಚಿ.
+# lyodur_tschaman | Kashmiri | ld | 1 10 25 4 | curry | EBC04A
+T Lyodur tschaman (yellow paneer) | ల్యోదుర్ చమన్ (పసుపు పనీర్) | ल्योदुर चमन (पीला पनीर) | லியோதுர் சமன் (மஞ்சள் பனீர்) | ಲ್ಯೊದುರ್ ಚಮನ್ (ಹಳದಿ ಪನೀರ್)
+= paneer 400 g; milk 300 ml; turmeric 1 tsp; fennel 1 tbsp; dry_ginger 1 tsp; cumin 0.5 tsp; cardamom 5 pc; clove 3 pc; bay_leaf 1 pc; hing 0.1 tsp; mustard_oil 5 tbsp; salt 1.25 tsp
+powder fennel,dry_ginger
+aside mustard_oil > paneer
+! Drop the paneer straight into hot water with the turmeric and salt, so that it stays soft. | పనీర్‌ను వెంటనే పసుపు, ఉప్పు వేసిన వేడి నీళ్ళలో వేయండి, మెత్తగా ఉంటుంది. | पनीर को सीधे हल्दी और नमक वाले गरम पानी में डालें, ताकि नरम रहे। | பனீரை உடனே மஞ்சள், உப்பு கலந்த சுடுநீரில் போடவும், மென்மையாக இருக்கும். | ಪನೀರ್ ಅನ್ನು ತಕ್ಷಣ ಅರಿಶಿನ, ಉಪ್ಪು ಹಾಕಿದ ಬಿಸಿನೀರಿಗೆ ಹಾಕಿ, ಮೃದುವಾಗಿರುತ್ತದೆ.
+temper mustard_oil > cumin,clove,cardamom,bay_leaf,hing -
+! Pour in the paneer with its yellow water and the ground powder and boil. @9m | పనీర్‌ను పసుపు నీళ్ళతో, ఆ పొడితో వేసి మరిగించండి. | पनीर को पीले पानी और पिसे मसाले के साथ डालकर उबालें। | பனீரை மஞ்சள் நீருடன், அரைத்த பொடி சேர்த்துக் கொதிக்க விடவும். | ಪನೀರ್ ಅನ್ನು ಹಳದಿ ನೀರು, ಪುಡಿಯೊಂದಿಗೆ ಹಾಕಿ ಕುದಿಸಿ.
+milk milk
+simmer @8l
+serve rice
+* kids
+# ruwangan_tschaman | Kashmiri | ld | 1 10 25 4 | curry | C03A1C
+T Ruwangan tschaman (tomato paneer) | రువాంగన్ చమన్ (టమాటా పనీర్) | रुवांगन चमन (टमाटर पनीर) | ருவாங்கன் சமன் (தக்காளி பனீர்) | ರುವಾಂಗನ್ ಚಮನ್ (ಟೊಮೆಟೊ ಪನೀರ್)
+= paneer 400 g; tomato 7 pc; chilli_powder 2 tsp; turmeric 0.5 tsp; fennel 2 tsp; dry_ginger 1 tsp; cumin 0.5 tsp; clove 4 pc; cardamom 3 pc; hing 0.1 tsp; sugar 0.5 tsp; mustard_oil 5 tbsp; coriander 10 g; salt 1.5 tsp
+powder fennel,dry_ginger
+aside mustard_oil > paneer
+temper mustard_oil > cumin,clove,cardamom,hing -
+tomato tomato,salt @11m
+spice chilli_powder,turmeric,gpowder,sugar
+boilin hotwater ^1
+back paneer @7l
+finish coriander
+serve rice,roti
+* season
+# nadru_yakhni | Kashmiri | ld | 2 15 35 4 | curry | EEE3CC
+T Nadru yakhni (lotus stem in yogurt) | నద్రూ యఖ్నీ (తామర తూడు) | नदरू यखनी (कमल ककड़ी) | நத்ரு யக்னி (தாமரைத் தண்டு) | ನದ್ರು ಯಖ್ನಿ (ತಾವರೆ ದಂಟು)
+= lotus_stem 400 g; curd 450 g; rice_flour 1 tbsp; fennel 1 tbsp; dry_ginger 1 tsp; cardamom 6 pc; clove 4 pc; bay_leaf 1 pc; cumin 0.5 tsp; mint 5 g; ghee 3 tbsp; salt 1.5 tsp
+! Scrape the lotus stem, cut slanting slices and wash the mud out of every hole. | తామర తూడు గీకి, ఏటవాలు ముక్కలు కోసి, ప్రతి రంధ్రంలో మట్టి పోయేలా కడగండి. | कमल ककड़ी खुरचें, तिरछे टुकड़े काटें और हर छेद की मिट्टी धो डालें। | தாமரைத் தண்டைச் சுரண்டி, சாய்வாக நறுக்கி, ஒவ்வொரு துளையின் சேற்றையும் கழுவவும். | ತಾವರೆ ದಂಟನ್ನು ಕೆರೆದು, ಓರೆಯಾಗಿ ಕತ್ತರಿಸಿ, ಪ್ರತಿ ತೂತಿನ ಮಣ್ಣು ತೊಳೆಯಿರಿ.
+pressure lotus_stem,salt ^2/3 @12m
+powder fennel,dry_ginger -
+! Whisk the curd with the rice flour and bring it to a boil in a wide pan, stirring in one direction. @8l | పెరుగు, బియ్యప్పిండి గిలకొట్టి, వెడల్పు గిన్నెలో ఒకే దిశలో కలుపుతూ మరిగించండి. | दही को चावल के आटे के साथ फेंटें और चौड़े बर्तन में एक दिशा में चलाते हुए उबालें। | தயிரை அரிசி மாவுடன் அடித்து, அகலப் பாத்திரத்தில் ஒரே திசையில் கிளறிக் கொதிக்க விடவும். | ಮೊಸರನ್ನು ಅಕ್ಕಿ ಹಿಟ್ಟಿನೊಂದಿಗೆ ಕಲಕಿ, ಅಗಲ ಪಾತ್ರೆಯಲ್ಲಿ ಒಂದೇ ದಿಕ್ಕಿಗೆ ತಿರುವುತ್ತಾ ಕುದಿಸಿ.
+add lotus_stem,gpowder,cardamom
+simmer @11l
+pour ghee > cumin,clove,bay_leaf,mint
+serve rice
+* Good nadru snaps, then trails fine threads. Limp ones have waited too long. | మంచి నద్రూ విరిస్తే పట్టున విరిగి సన్నని పోగులు వస్తాయి. | अच्छा नदरू चटककर टूटता है और महीन रेशे छोड़ता है। | நல்ல நத்ரு சட்டென்று உடைந்து, மெல்லிய இழை விடும். | ಒಳ್ಳೆಯ ನದ್ರು ಪಟ್ಟನೆ ಮುರಿದು, ಸಣ್ಣ ಎಳೆ ಬಿಡುತ್ತದೆ.
+# nadru_monj | Kashmiri | s | 1 15 15 4 | dry | C77A2C
+T Nadru monj (lotus stem fritters) | నద్రూ మోంజ్ | नदरू मोंज | நத்ரு மோஞ்ச் | ನದ್ರು ಮೋಂಜ್
+= lotus_stem 350 g; rice_flour 100 g; besan 50 g; chilli_powder 1.5 tsp; cumin 1 tsp; turmeric 0.25 tsp; ajwain 0.25 tsp; mustard_oil 250 ml; salt 1.25 tsp
+! Scrape and wash the lotus stem and cut it into sticks as long as a finger. | తామర తూడు గీకి కడిగి, వేలి పొడవు ముక్కలు కోయండి. | कमल ककड़ी खुरचकर धोएँ और उँगली जितने लंबे टुकड़े काटें। | தாமரைத் தண்டைச் சுரண்டிக் கழுவி, விரல் நீளக் குச்சிகளாக நறுக்கவும். | ತಾವರೆ ದಂಟನ್ನು ಕೆರೆದು ತೊಳೆದು, ಬೆರಳುದ್ದದ ಕಡ್ಡಿಗಳಾಗಿ ಕತ್ತರಿಸಿ.
+batter rice_flour,besan,chilli_powder,cumin,turmeric,ajwain,salt
+dip lotus_stem
+deepfry mustard_oil @10m
+serve radishc,tea
+* Bought in paper cones outside every shrine in Srinagar. | శ్రీనగర్‌లో ప్రతి దర్గా బయట కాగితపు పొట్లాల్లో అమ్ముతారు. | श्रीनगर की हर दरगाह के बाहर कागज़ की पुड़िया में मिलता है। | ஸ்ரீநகரின் ஒவ்வொரு தர்கா வெளியிலும் காகிதப் பொட்டலத்தில் விற்பார்கள். | ಶ್ರೀನಗರದ ಪ್ರತಿ ದರ್ಗಾ ಹೊರಗೆ ಕಾಗದದ ಪೊಟ್ಟಣದಲ್ಲಿ ಮಾರುತ್ತಾರೆ.
+# haak | Kashmiri | ld | 1 5 15 4 | soup | 3E6B2C
+T Haak (Kashmiri collard greens) | హాక్ | हाक साग | ஹாக் கீரை | ಹಾಕ್ ಸೊಪ್ಪು
+= collard 500 g; mustard_oil 3 tbsp; hing 0.1 tsp; red_chilli 4 pc; green_chilli 2 pc; garlic 3 pc; salt 1.25 tsp
+! Wash the collard leaves and keep them whole; pull off only the thick stalks. | హాక్ ఆకులు కడిగి మొత్తంగా ఉంచండి; మందపు కాడలు మాత్రం తీయండి. | हाक के पत्ते धोकर साबुत रखें; सिर्फ़ मोटे डंठल निकालें। | ஹாக் இலைகளைக் கழுவி முழுதாக வைக்கவும்; தடித்த காம்பை மட்டும் நீக்கவும். | ಹಾಕ್ ಎಲೆ ತೊಳೆದು ಇಡಿಯಾಗಿ ಇಡಿ; ದಪ್ಪ ದಂಟು ಮಾತ್ರ ತೆಗೆಯಿರಿ.
+! Heat the mustard oil until it smokes, add the hing, garlic and three cups of water with the salt. @5h | ఆవనూనె పొగ వచ్చే వరకు కాచి, ఇంగువ, వెల్లుల్లి, ఉప్పు వేసిన మూడు కప్పుల నీళ్ళు పోయండి. | सरसों तेल को धुआँ आने तक गरम करें, हींग, लहसुन और नमक के साथ तीन कप पानी डालें। | கடுகு எண்ணெயைப் புகையும் வரை காய்ச்சி, பெருங்காயம், பூண்டு, உப்பு சேர்த்த மூன்று கப் நீர் ஊற்றவும். | ಸಾಸಿವೆ ಎಣ್ಣೆಯನ್ನು ಹೊಗೆ ಬರುವವರೆಗೆ ಕಾಯಿಸಿ, ಇಂಗು, ಬೆಳ್ಳುಳ್ಳಿ, ಉಪ್ಪು ಹಾಕಿದ ಮೂರು ಕಪ್ ನೀರು ಹಾಕಿ.
+! At a full boil push in the leaves with the red chillies and green chillies and cook without a lid, so that they stay green. @9h | బాగా మరిగాక ఆకులు, ఎండుమిర్చి, పచ్చిమిర్చి వేసి మూత లేకుండా ఉడికించండి, పచ్చగా ఉంటాయి. | तेज़ उबाल पर पत्ते, सूखी और हरी मिर्च डालें और बिना ढके पकाएँ, ताकि हरे रहें। | நன்கு கொதிக்கும்போது இலை, காய்ந்த, பச்சை மிளகாய் சேர்த்து மூடாமல் வேக வைக்கவும், பச்சையாகவே இருக்கும். | ಚೆನ್ನಾಗಿ ಕುದಿಯುವಾಗ ಎಲೆ, ಒಣ, ಹಸಿಮೆಣಸು ಹಾಕಿ ಮುಚ್ಚದೆ ಬೇಯಿಸಿ, ಹಸಿರಾಗಿಯೇ ಇರುತ್ತದೆ.
+serve rice
+* Haak-batta, greens and rice, is how a Kashmiri says home. | హాక్-బత్తా, అంటే ఆకుకూర-అన్నం, కాశ్మీరీలకు ఇల్లు. | हाक-बत्ता, यानी साग-चावल, कश्मीरी के लिए घर है। | ஹாக்-பத்தா, கீரையும் சோறும், காஷ்மீரிக்கு வீடு. | ಹಾಕ್-ಬತ್ತಾ, ಸೊಪ್ಪು ಅನ್ನ, ಕಾಶ್ಮೀರಿಗೆ ಮನೆ.
+# monj_haak | Kashmiri | ld | 1 10 20 4 | soup | 9DB07A
+T Monj haak (kohlrabi with leaves) | మోంజ్ హాక్ (నూల్‌కోల్) | मोंज हाक (गांठ गोभी) | மோஞ்ச் ஹாக் (நூல்கோல்) | ಮೋಂಜ್ ಹಾಕ್ (ನವಿಲುಕೋಸು)
+= kohlrabi 600 g; collard 100 g; mustard_oil 3 tbsp; hing 0.1 tsp; clove 2 pc; red_chilli 3 pc; green_chilli 2 pc; turmeric 0.25 tsp ?; salt 1.25 tsp
+! Peel the kohlrabi and slice it into half moons. Keep the tender leaves with the collard. | నూల్‌కోల్ తొక్క తీసి అర్ధచంద్రాకారంగా కోయండి. లేత ఆకులు హాక్‌తో ఉంచండి. | गांठ गोभी छीलकर आधे चाँद जैसे काटें। नरम पत्ते हाक के साथ रखें। | நூல்கோலைத் தோலுரித்துப் பிறை வடிவில் நறுக்கவும். இளம் இலைகளை ஹாக்குடன் வைக்கவும். | ನವಿಲುಕೋಸು ಸಿಪ್ಪೆ ತೆಗೆದು ಅರ್ಧಚಂದ್ರವಾಗಿ ಕತ್ತರಿಸಿ. ಎಳೆ ಎಲೆಗಳನ್ನು ಹಾಕ್ ಜೊತೆ ಇಡಿ.
+temper mustard_oil > hing,clove,red_chilli
+fry kohlrabi @5m
+boilin hotwater,collard,green_chilli,salt ^3
+veg @13m
+serve rice
+* lowoil
+# gogji_razma | Kashmiri | ld | 1 15 40 5 | curry | 7E2C18
+T Gogji razma (rajma with turnip) | గోగ్జీ రాజ్మా | गोगजी राजमा (शलगम) | கோக்ஜி ராஜ்மா | ಗೋಗ್ಜಿ ರಾಜ್ಮಾ
+= rajma 200 g; turnip 300 g; chilli_powder 2 tsp; fennel 1.5 tsp; dry_ginger 1 tsp; cumin 1 tsp; clove 3 pc; hing 0.1 tsp; garam_masala 0.5 tsp; mustard_oil 4 tbsp; coriander 10 g; salt 1.75 tsp
+soak rajma ~9h
+pressure rajma,salt ^4/6 @22m
+powder fennel,dry_ginger -
+big turnip
+aside mustard_oil > turnip
+temper mustard_oil > cumin,clove,hing -
+spice chilli_powder,gpowder
+! Add the rajma with its water and the turnips and cook until both are soft. @15l | రాజ్మా నీళ్ళతో, టర్నిప్ వేసి రెండూ మెత్తబడే వరకు ఉడికించండి. | राजमा पानी समेत और शलगम डालकर दोनों नरम होने तक पकाएँ। | ராஜ்மாவை நீருடன், டர்னிப் சேர்த்து, இரண்டும் மென்மையாகும் வரை வேக வைக்கவும். | ರಾಜ್ಮಾವನ್ನು ನೀರಿನೊಂದಿಗೆ, ಟರ್ನಿಪ್ ಹಾಕಿ ಎರಡೂ ಮೃದುವಾಗುವವರೆಗೆ ಬೇಯಿಸಿ.
+finish garam_masala,coriander
+serve rice
+* nextday
+# modur_pulav | Kashmiri | ls | 1 10 30 5 | rice | F0C452
+T Modur pulav (sweet saffron rice) | మోదుర్ పులావ్ | मोदुर पुलाव | மோதுர் புலாவ் | ಮೋದುರ್ ಪುಲಾವ್
+= rice 300 g; sugar 150 g; milk 150 ml; saffron 0.2 g; ghee 5 tbsp; cashew 30 g; almond 30 g; raisin 30 g; coconut 0.1 pc; cardamom 5 pc; clove 4 pc; cinnamon 1 pc; bay_leaf 1 pc
+soak rice ~30
+! Soak the saffron in the warm milk. Fry the cashews, almonds, raisins and coconut slices in half the ghee. @4l | కుంకుమపువ్వు వెచ్చటి పాలలో నానబెట్టండి. జీడిపప్పు, బాదం, ఎండుద్రాక్ష, కొబ్బరి ముక్కలు సగం నెయ్యిలో వేయించండి. | केसर को गुनगुने दूध में भिगोएँ। काजू, बादाम, किशमिश और नारियल के टुकड़े आधे घी में तलें। | குங்குமப்பூவை வெதுவெதுப்பான பாலில் ஊற வைக்கவும். முந்திரி, பாதாம், திராட்சை, தேங்காயைப் பாதி நெய்யில் வறுக்கவும். | ಕೇಸರಿಯನ್ನು ಬೆಚ್ಚಗಿನ ಹಾಲಿನಲ್ಲಿ ನೆನೆಸಿ. ಗೋಡಂಬಿ, ಬಾದಾಮಿ, ಒಣದ್ರಾಕ್ಷಿ, ತೆಂಗಿನ ಚೂರನ್ನು ಅರ್ಧ ತುಪ್ಪದಲ್ಲಿ ಹುರಿಯಿರಿ.
+! Boil the rice in plenty of water until almost done and drain. @7h | బియ్యాన్ని ఎక్కువ నీళ్ళలో దాదాపు ఉడికించి వంచండి. | चावल को खूब पानी में लगभग पकाकर निथारें। | அரிசியை நிறைய நீரில் கிட்டத்தட்ட வேக வைத்து வடிக்கவும். | ಅಕ್ಕಿಯನ್ನು ಸಾಕಷ್ಟು ನೀರಿನಲ್ಲಿ ಬಹುತೇಕ ಬೇಯಿಸಿ ಬಸಿಯಿರಿ.
+temper ghee > cardamom,clove,cinnamon,bay_leaf -
+! Add the sugar with half a cup of water and let it melt, fold in the rice, saffron milk and nuts. @4l | పంచదార అరకప్పు నీళ్ళతో కరిగించి, అన్నం, కుంకుమపువ్వు పాలు, గింజలు కలపండి. | चीनी आधे कप पानी के साथ पिघलाएँ, फिर चावल, केसर दूध और मेवे मिलाएँ। | சர்க்கரையை அரை கப் நீருடன் கரைத்து, சாதம், குங்குமப்பூப் பால், பருப்புகளைக் கலக்கவும். | ಸಕ್ಕರೆಯನ್ನು ಅರ್ಧ ಕಪ್ ನೀರಿನಲ್ಲಿ ಕರಗಿಸಿ, ಅನ್ನ, ಕೇಸರಿ ಹಾಲು, ಬೀಜಗಳನ್ನು ಬೆರೆಸಿ.
+dum @12l
+* Real saffron stains slowly and smells of honey. If the milk turns red at once, it was paint. | అసలు కుంకుమపువ్వు నెమ్మదిగా రంగు ఇస్తుంది. వెంటనే ఎర్రబడితే అది రంగు. | असली केसर धीरे रंग छोड़ता है। दूध तुरंत लाल हो जाए तो वह रंग था। | அசல் குங்குமப்பூ மெதுவாக நிறம் தரும். உடனே சிவந்தால் அது சாயம். | ನಿಜವಾದ ಕೇಸರಿ ನಿಧಾನವಾಗಿ ಬಣ್ಣ ಬಿಡುತ್ತದೆ. ತಕ್ಷಣ ಕೆಂಪಾದರೆ ಅದು ಬಣ್ಣ.
+# yakhni_pulav | Kashmiri | ld | 2 20 50 5 | rice | E8D6B0
+T Kashmiri yakhni pulav | కాశ్మీరీ యఖ్నీ పులావ్ | कश्मीरी यखनी पुलाव | காஷ்மீரி யக்னி புலாவ் | ಕಾಶ್ಮೀರಿ ಯಖ್ನಿ ಪುಲಾವ್
+= mutton 600 g; rice 400 g; curd 100 g; onion 3 pc; fennel 1 tbsp; dry_ginger 1 tsp; coriander_seed 1 tbsp; clove 5 pc; cardamom 5 pc; cinnamon 1 pc; bay_leaf 2 pc; garlic 6 pc; ghee 5 tbsp; salt 2.25 tsp
+! Tie the fennel, coriander seeds, dry ginger and garlic in a cloth. Pressure cook with the mutton, salt and six cups of water. @18m | సోంపు, ధనియాలు, శొంఠి, వెల్లుల్లి గుడ్డలో కట్టి, మటన్, ఉప్పు, ఆరు కప్పుల నీళ్ళతో కుక్కర్‌లో ఉడికించండి. | सौंफ, साबुत धनिया, सोंठ और लहसुन कपड़े में बाँधें। मटन, नमक और छह कप पानी के साथ कुकर में पकाएँ। | சோம்பு, மல்லி விதை, சுக்கு, பூண்டைத் துணியில் கட்டி, மட்டன், உப்பு, ஆறு கப் நீருடன் குக்கரில் வேக வைக்கவும். | ಸೋಂಪು, ಧನಿಯಾ, ಒಣಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿಯನ್ನು ಬಟ್ಟೆಯಲ್ಲಿ ಕಟ್ಟಿ, ಮಟನ್, ಉಪ್ಪು, ಆರು ಕಪ್ ನೀರಿನೊಂದಿಗೆ ಕುಕ್ಕರ್‌ನಲ್ಲಿ ಬೇಯಿಸಿ.
+soak rice ~20
+temper ghee > clove,cardamom,cinnamon,bay_leaf -
+onion onion @8m
+! Add the drained mutton and curd and fry until the curd dries. @5m | మటన్ ముక్కలు, పెరుగు వేసి పెరుగు ఆరే వరకు వేయించండి. | निथारा मटन और दही डालकर दही सूखने तक भूनें। | வடித்த மட்டன், தயிர் சேர்த்து, தயிர் வற்றும் வரை வதக்கவும். | ಬಸಿದ ಮಟನ್, ಮೊಸರು ಹಾಕಿ, ಮೊಸರು ಆರುವವರೆಗೆ ಹುರಿಯಿರಿ.
+! Add the rice and four cups of the strained broth, cover and cook on a low flame until dry. @16l | బియ్యం, నాలుగు కప్పుల వడకట్టిన నీళ్ళు పోసి, మూతపెట్టి ఇగిరే వరకు ఉడికించండి. | चावल और चार कप छना शोरबा डालें, ढककर धीमी आँच पर सूखने तक पकाएँ। | அரிசி, நான்கு கப் வடிகட்டிய சாறு சேர்த்து மூடி, வற்றும் வரை சிறு தீயில் வேக வைக்கவும். | ಅಕ್ಕಿ, ನಾಲ್ಕು ಕಪ್ ಸೋಸಿದ ರಸ ಹಾಕಿ ಮುಚ್ಚಿ, ಆರುವವರೆಗೆ ಸಣ್ಣ ಉರಿಯಲ್ಲಿ ಬೇಯಿಸಿ.
+rest ~10
+serve raita,radishc
+* season
+# muj_chetin | Kashmiri | ld | 1 10 0 4 | bowl | F1EEE6
+T Muj chetin (radish yogurt chutney) | ముజ్ చెటిన్ (ముల్లంగి పెరుగు) | मुज चेटिन (मूली रायता) | முஜ் செட்டின் (முள்ளங்கித் தயிர்) | ಮುಜ್ ಚೆಟಿನ್ (ಮೂಲಂಗಿ ಮೊಸರು)
+= radish 2 pc; curd 250 g; green_chilli 2 pc; mint 5 g; cumin 0.5 tsp; chilli_powder 0.25 tsp; salt 0.75 tsp
+grate radish
+squeeze radish
+! Whisk the curd with the crushed green chillies, mint, cumin and salt and fold in the radish. | పెరుగులో దంచిన పచ్చిమిర్చి, పుదీనా, జీలకర్ర, ఉప్పు గిలకొట్టి ముల్లంగి కలపండి. | दही को कुटी हरी मिर्च, पुदीना, जीरा और नमक के साथ फेंटें और मूली मिलाएँ। | தயிரை இடித்த பச்சை மிளகாய், புதினா, சீரகம், உப்புடன் அடித்து முள்ளங்கி கலக்கவும். | ಮೊಸರನ್ನು ಜಜ್ಜಿದ ಹಸಿಮೆಣಸು, ಪುದೀನ, ಜೀರಿಗೆ, ಉಪ್ಪಿನೊಂದಿಗೆ ಕಲಕಿ ಮೂಲಂಗಿ ಬೆರೆಸಿ.
+top chilli_powder
+servecool pulao,rice
+* Squeeze the radish well, or the chutney is soup within the hour. | ముల్లంగి బాగా పిండండి, లేదంటే గంటలో నీళ్ళవుతుంది. | मूली अच्छी तरह निचोड़ें, नहीं तो घंटे भर में पानी हो जाएगी। | முள்ளங்கியை நன்றாகப் பிழியவும், இல்லையெனில் நீர்த்துவிடும். | ಮೂಲಂಗಿಯನ್ನು ಚೆನ್ನಾಗಿ ಹಿಂಡಿ, ಇಲ್ಲದಿದ್ದರೆ ನೀರಾಗುತ್ತದೆ.
+# kahwa | Kashmiri | bs | 1 2 10 3 | glass | D9A02E
+T Kashmiri kahwa | కాశ్మీరీ కహ్వా | कश्मीरी कहवा | காஷ்மீரி கஹ்வா | ಕಾಶ್ಮೀರಿ ಕಹ್ವಾ
+= tea 2 tsp; saffron 0.1 g; cardamom 4 pc; cinnamon 1 pc; clove 2 pc; almond 20 g; honey 2 tbsp
+! Boil four cups of water with the crushed cardamom, cinnamon, cloves and half the saffron. @6m | నాలుగు కప్పుల నీళ్ళు దంచిన యాలకులు, దాల్చినచెక్క, లవంగం, సగం కుంకుమపువ్వుతో మరిగించండి. | चार कप पानी को कुटी इलायची, दालचीनी, लौंग और आधे केसर के साथ उबालें। | நான்கு கப் நீரை இடித்த ஏலக்காய், பட்டை, கிராம்பு, பாதி குங்குமப்பூவுடன் கொதிக்க விடவும். | ನಾಲ್ಕು ಕಪ್ ನೀರನ್ನು ಜಜ್ಜಿದ ಏಲಕ್ಕಿ, ಚಕ್ಕೆ, ಲವಂಗ, ಅರ್ಧ ಕೇಸರಿಯೊಂದಿಗೆ ಕುದಿಸಿ.
+! Switch off, add green tea leaves and cover for two minutes. ~2 | దించి గ్రీన్ టీ ఆకులు వేసి రెండు నిమిషాలు మూతపెట్టండి. | आँच बंद करें, हरी चाय की पत्ती डालें और दो मिनट ढकें। | அணைத்து, பச்சைத் தேயிலை சேர்த்து இரண்டு நிமிடம் மூடவும். | ಆರಿಸಿ, ಹಸಿರು ಚಹಾ ಎಲೆ ಹಾಕಿ ಎರಡು ನಿಮಿಷ ಮುಚ್ಚಿ.
+! Strain over the chopped almonds, the rest of the saffron and the honey. | తరిగిన బాదం, మిగతా కుంకుమపువ్వు, తేనె ఉన్న కప్పుల్లోకి వడకట్టండి. | कटे बादाम, बचे केसर और शहद पर छानें। | நறுக்கிய பாதாம், மீதிக் குங்குமப்பூ, தேன் மேல் வடிகட்டவும். | ಹೆಚ್ಚಿದ ಬಾದಾಮಿ, ಉಳಿದ ಕೇಸರಿ, ಜೇನಿನ ಮೇಲೆ ಸೋಸಿ.
+* Never boil the green leaves. Bitter kahwa makes a sad guest. | గ్రీన్ టీ ఆకులను మరిగించకండి, చేదవుతుంది. | हरी पत्ती कभी न उबालें। कड़वा कहवा मेहमान को उदास करता है। | பச்சைத் தேயிலையைக் கொதிக்க விட வேண்டாம், கசக்கும். | ಹಸಿರು ಎಲೆಯನ್ನು ಕುದಿಸಬೇಡಿ, ಕಹಿಯಾಗುತ್ತದೆ.
+# noon_chai | Kashmiri | bs | 2 2 30 4 | glass | E3A7A0
+T Noon chai (pink salt tea) | నూన్ చాయ్ (గులాబీ ఉప్పు టీ) | नून चाय (गुलाबी नमकीन चाय) | நூன் சாய் (உப்புத் தேநீர்) | ನೂನ್ ಚಾಯ್ (ಉಪ್ಪಿನ ಚಹಾ)
+= tea 1.5 tbsp; baking_soda 0.25 tsp; milk 400 ml; cardamom 3 pc; almond 10 g; cream 2 tbsp ?; salt 0.75 tsp
+! Boil the tea leaves with the baking soda in two cups of water until it is dark red and nearly half is gone. @18m | టీ ఆకులను సోడా వేసిన రెండు కప్పుల నీళ్ళలో ముదురు ఎరుపు రంగు వచ్చి దాదాపు సగమయ్యే వరకు మరిగించండి. | चाय की पत्ती को खाने के सोडे के साथ दो कप पानी में गहरा लाल और लगभग आधा होने तक उबालें। | தேயிலையைச் சமையல் சோடாவுடன் இரண்டு கப் நீரில் அடர் சிவப்பாகிப் பாதியாகும் வரை கொதிக்க விடவும். | ಚಹಾ ಎಲೆಯನ್ನು ಅಡುಗೆ ಸೋಡಾದೊಂದಿಗೆ ಎರಡು ಕಪ್ ನೀರಿನಲ್ಲಿ ಗಾಢ ಕೆಂಪಾಗಿ ಅರ್ಧವಾಗುವವರೆಗೆ ಕುದಿಸಿ.
+! Pour in a cup of ice-cold water from high up and beat it with the ladle for two minutes. The air makes the colour. | ఎత్తు నుండి కప్పు చల్లటి నీళ్ళు పోసి, రెండు నిమిషాలు గరిటెతో కొట్టండి. గాలి వల్లే రంగు వస్తుంది. | ऊँचाई से एक कप बर्फ़ीला पानी डालें और दो मिनट कलछी से फेंटें। हवा से ही रंग आता है। | உயரத்திலிருந்து ஒரு கப் குளிர்ந்த நீர் ஊற்றி, இரண்டு நிமிடம் கரண்டியால் அடிக்கவும். காற்றால்தான் நிறம் வரும். | ಎತ್ತರದಿಂದ ಒಂದು ಕಪ್ ತಣ್ಣೀರು ಹಾಕಿ, ಎರಡು ನಿಮಿಷ ಸೌಟಿನಿಂದ ಕಲಕಿ. ಗಾಳಿಯಿಂದಲೇ ಬಣ್ಣ ಬರುತ್ತದೆ.
+milk milk,cardamom,salt @7l
+top almond
+serve bread
+* Salty and pink, with crisp bread from the kandur. The first cup is strange, the second is a habit. | ఉప్పగా, గులాబీ రంగులో. మొదటి కప్పు వింత, రెండోది అలవాటు. | नमकीन और गुलाबी, कांदुर की रोटी के साथ। पहला प्याला अजीब, दूसरा आदत। | உப்பாக, இளஞ்சிவப்பாக. முதல் கோப்பை விசித்திரம், இரண்டாவது பழக்கம். | ಉಪ್ಪಾಗಿ, ಗುಲಾಬಿಯಾಗಿ. ಮೊದಲ ಕಪ್ ವಿಚಿತ್ರ, ಎರಡನೆಯದು ಅಭ್ಯಾಸ.
+# shufta | Kashmiri | s | 1 15 15 6 | bowl | B8782E
+T Shufta (nuts in saffron syrup) | షుఫ్తా | शुफ़्ता | ஷுஃப்தா | ಶುಫ್ತಾ
+= almond 60 g; cashew 60 g; raisin 50 g; dates 60 g; coconut 0.3 pc; paneer 100 g; sugar 120 g; saffron 0.1 g; cardamom 4 pc; pepper 0.25 tsp; dry_ginger 0.25 tsp; ghee 3 tbsp
+softsoak almond,raisin,dates ~15
+! Fry the paneer cubes and coconut slices in the ghee until golden, then the cashews and almonds. @6m | పనీర్, కొబ్బరి ముక్కలు నెయ్యిలో ఎర్రగా వేయించి, తర్వాత జీడిపప్పు, బాదం వేయించండి. | पनीर और नारियल के टुकड़े घी में सुनहरे तलें, फिर काजू और बादाम। | பனீர், தேங்காய்த் துண்டுகளை நெய்யில் பொன்னிறமாக வறுத்து, பிறகு முந்திரி, பாதாம் வறுக்கவும். | ಪನೀರ್, ತೆಂಗಿನ ಚೂರನ್ನು ತುಪ್ಪದಲ್ಲಿ ಹೊಂಬಣ್ಣಕ್ಕೆ ಹುರಿದು, ನಂತರ ಗೋಡಂಬಿ, ಬಾದಾಮಿ ಹುರಿಯಿರಿ.
+syrup sugar,saffron,cardamom,pepper,dry_ginger ^0.75 @5m
+! Stir in everything with the raisins and dates and cook until each piece shines. @4l | ఎండుద్రాక్ష, ఖర్జూరంతో సహా అన్నీ వేసి, ఒక్కో ముక్క మెరిసే వరకు కలపండి. | किशमिश और खजूर समेत सब कुछ डालें और हर टुकड़ा चमकने तक पकाएँ। | திராட்சை, பேரீச்சையுடன் எல்லாவற்றையும் சேர்த்து, ஒவ்வொரு துண்டும் பளபளக்கும் வரை கிளறவும். | ಒಣದ್ರಾಕ್ಷಿ, ಖರ್ಜೂರ ಸೇರಿಸಿ ಎಲ್ಲವನ್ನೂ ಹಾಕಿ, ಪ್ರತಿ ತುಂಡು ಹೊಳೆಯುವವರೆಗೆ ಬೇಯಿಸಿ.
+* week
+# phirni | Kashmiri | s | 1 10 25 5 | bowl | F6EEDC
+T Kashmiri phirni | కాశ్మీరీ ఫిర్నీ | कश्मीरी फिरनी | காஷ்மீரி பிர்னி | ಕಾಶ್ಮೀರಿ ಫಿರ್ನಿ
+= milk 1 l; rava 60 g; sugar 110 g; saffron 0.1 g; cardamom 4 pc; almond 20 g; cashew 15 g; coconut 0.05 pc ?
+milk milk @7m
+! Rain in the rava while whisking, so that no lumps form. | ఉండలు కట్టకుండా గిలకొడుతూ రవ్వ చల్లండి. | फेंटते हुए रवा छिड़ककर डालें, ताकि गुठली न बने। | கட்டி இல்லாமல் அடித்தபடியே ரவையைத் தூவவும். | ಗಂಟಾಗದಂತೆ ಕಲಕುತ್ತಾ ರವೆ ಉದುರಿಸಿ.
+sweeten sugar,saffron,cardamom
+reduce milk @15l
+top almond,cashew
+chill ~2h
+* clay

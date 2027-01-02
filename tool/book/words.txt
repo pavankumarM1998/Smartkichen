@@ -1,0 +1,129 @@
+# Words inside steps: key | English | Telugu | Hindi | Tamil | Kannada
+# An ingredient that is not here is called what the shop calls it. An empty
+# column also falls back to the shop name.
+onion | onions | ఉల్లిపాయలు | | |
+shallot | small onions | | | |
+tomato | tomatoes | టమాటాలు | | |
+potato | potatoes | బంగాళాదుంపలు | | |
+brinjal | brinjals | వంకాయలు | | |
+okra | okra | బెండకాయలు | | |
+carrot | carrots | క్యారెట్లు | | |
+green_chilli | green chillies | పచ్చిమిర్చి | | |
+red_chilli | dry red chillies | | साबुत लाल मिर्च | |
+curry_leaf | curry leaves | | | |
+coriander | coriander leaves | | | |
+drumstick | drumsticks | మునక్కాయలు | | |
+mushroom | mushrooms | | | |
+raw_banana | raw bananas | అరటికాయలు | | |
+banana | bananas | అరటిపండ్లు | | |
+lemon | lemon juice | నిమ్మరసం | नींबू का रस | எலுமிச்சைச் சாறு | ನಿಂಬೆರಸ
+egg | eggs | గుడ్లు | अंडे | |
+rava | rava | | | |
+sabudana | sago | | | |
+cardamom | cardamom | | | |
+cream | cream | | | |
+oil | oil | నూనె | तेल | எண்ணெய் | ಎಣ್ಣೆ
+hing | hing | | | |
+salt | salt | | | |
+coconut | grated coconut | పచ్చికొబ్బరి తురుము | कसा नारियल | தேங்காய்த் துருவல் | ತೆಂಗಿನ ತುರಿ
+papad | papads | | | |
+peanut | peanuts | | | |
+taro | taro roots | చేమదుంపలు | | |
+milk | milk | | | |
+tea | tea powder | | | |
+# Things that are not in the ingredient list
+gg | ginger and garlic | అల్లం, వెల్లుల్లి | अदरक-लहसुन | இஞ்சி, பூண்டு | ಶುಂಠಿ, ಬೆಳ್ಳುಳ್ಳಿ
+ggpaste | crushed ginger and garlic | దంచిన అల్లం వెల్లుల్లి | कुटा अदरक-लहसुन | இடித்த இஞ்சி பூண்டு | ಜಜ್ಜಿದ ಶುಂಠಿ ಬೆಳ್ಳುಳ್ಳಿ
+gpaste | crushed ginger | దంచిన అల్లం | कुटा अदरक | இடித்த இஞ்சி | ಜಜ್ಜಿದ ಶುಂಠಿ
+garlicp | crushed garlic | దంచిన వెల్లుల్లి | कुटा लहसुन | இடித்த பூண்டு | ಜಜ್ಜಿದ ಬೆಳ್ಳುಳ್ಳಿ
+ground | ground paste | రుబ్బిన ముద్ద | पिसा पेस्ट | அரைத்த விழுது | ರುಬ್ಬಿದ ಮಸಾಲೆ
+gpowder | ground powder | దంచిన పొడి | पिसा मसाला | அரைத்த பொடி | ಮಾಡಿದ ಪುಡಿ
+hotwater | hot water | వేడి నీళ్ళు | गरम पानी | வெந்நீர் | ಬಿಸಿನೀರು
+hotmilk | hot milk | వేడి పాలు | गरम दूध | சூடான பால் | ಬಿಸಿ ಹಾಲು
+veg | cut vegetables | కోసిన కూరముక్కలు | कटी सब्ज़ियाँ | நறுக்கிய காய்கறிகள் | ಹೆಚ್ಚಿದ ತರಕಾರಿ
+cdal | cooked dal | ఉడికిన పప్పు | पकी दाल | வெந்த பருப்பு | ಬೆಂದ ಬೇಳೆ
+crice | cooked rice | వండిన అన్నం | पका चावल | வெந்த சாதம் | ಬೆಂದ ಅನ್ನ
+filling | filling | పూర్ణం | भरावन | பூரணம் | ಹೂರಣ
+dumplings | dumplings | ఉండలు | गोलियाँ | உருண்டைகள் | ಉಂಡೆಗಳು
+syrupw | warm syrup | వెచ్చటి పాకం | गुनगुनी चाशनी | வெதுவெதுப்பான பாகு | ಬೆಚ್ಚಗಿನ ಪಾಕ
+jagsyrup | jaggery syrup | బెల్లం పాకం | गुड़ का शीरा | வெல்லப் பாகு | ಬೆಲ್ಲದ ಪಾಕ
+nutsw | fried nuts | వేయించిన పప్పులు | तले मेवे | வறுத்த முந்திரி, திராட்சை | ಹುರಿದ ಬೀಜಗಳು
+whey | dal water | పప్పు కట్టు | दाल का पानी | பருப்புத் தண்ணீர் | ಬೇಳೆ ಕಟ್ಟು
+# Served with
+w_rice | rice | అన్నం | चावल | சாதம் | ಅನ್ನ
+w_ghee | ghee | నెయ్యి | घी | நெய் | ತುಪ್ಪ
+w_roti | roti | రొట్టె | रोटी | சப்பாத்தி | ರೊಟ್ಟಿ
+w_jowar | jowar roti | జొన్న రొట్టె | ज्वार की रोटी | சோள ரொட்டி | ಜೋಳದ ರೊಟ್ಟಿ
+w_bajra | bajra roti | సజ్జ రొట్టె | बाजरे की रोटी | கம்பு ரொட்டி | ಸಜ್ಜೆ ರೊಟ್ಟಿ
+w_makki | makki roti | మొక్కజొన్న రొట్టె | मक्के की रोटी | மக்காச்சோள ரொட்டி | ಮೆಕ್ಕೆಜೋಳದ ರೊಟ್ಟಿ
+w_ragi | ragi mudde | రాగి సంగటి | रागी मुद्दा | கேழ்வரகுக் களி | ರಾಗಿ ಮುದ್ದೆ
+w_curd | curd | పెరుగు | दही | தயிர் | ಮೊಸರು
+w_pickle | pickle | ఆవకాయ | अचार | ஊறுகாய் | ಉಪ್ಪಿನಕಾಯಿ
+w_papad | papad | అప్పడం | पापड़ | அப்பளம் | ಹಪ್ಪಳ
+w_onion | raw onion | పచ్చి ఉల్లిపాయ | कच्चा प्याज़ | பச்சை வெங்காயம் | ಹಸಿ ಈರುಳ್ಳಿ
+w_lemon | a piece of lemon | నిమ్మ చెక్క | नींबू की फाँक | எலுமிச்சைத் துண்டு | ನಿಂಬೆ ಹೋಳು
+w_chutney | coconut chutney | కొబ్బరి చట్నీ | नारियल चटनी | தேங்காய்ச் சட்னி | ಕಾಯಿ ಚಟ್ನಿ
+w_gchutney | green chutney | పచ్చి చట్నీ | हरी चटनी | பச்சைச் சட்னி | ಹಸಿರು ಚಟ್ನಿ
+w_pchutney | peanut chutney | పల్లీ చట్నీ | मूंगफली की चटनी | வேர்க்கடலைச் சட்னி | ಕಡಲೆಕಾಯಿ ಚಟ್ನಿ
+w_ichutney | sweet tamarind chutney | తియ్యటి చింతపండు చట్నీ | मीठी इमली की चटनी | இனிப்புப் புளிச் சட்னி | ಸಿಹಿ ಹುಣಸೆ ಚಟ್ನಿ
+w_sambar | sambar | సాంబారు | सांभर | சாம்பார் | ಸಾಂಬಾರ್
+w_rasam | rasam | చారు | रसम | ரசம் | ಸಾರು
+w_dosa | dosa | దోశ | डोसा | தோசை | ದೋಸೆ
+w_idli | idli | ఇడ్లీ | इडली | இட்லி | ಇಡ್ಲಿ
+w_poori | poori | పూరీ | पूरी | பூரி | ಪೂರಿ
+w_pav | pav | పావ్ | पाव | பாவ் | ಪಾವ್
+w_tea | tea | టీ | चाय | டீ | ಚಹಾ
+w_milk | hot milk | వేడి పాలు | गरम दूध | சூடான பால் | ಬಿಸಿ ಹಾಲು
+w_raita | onion raita | పెరుగు పచ్చడి | प्याज़ का रायता | வெங்காயப் பச்சடி | ಈರುಳ್ಳಿ ಮೊಸರು ಬಜ್ಜಿ
+w_puttu | puttu | పుట్టు | पुट्टु | புட்டு | ಪುಟ್ಟು
+w_appam | appam | అప్పం | अप्पम | ஆப்பம் | ಅಪ್ಪಂ
+w_kappa | boiled tapioca | ఉడికించిన కర్ర పెండలం | उबला कसावा | வேக வைத்த கப்பை | ಬೇಯಿಸಿದ ಮರಗೆಣಸು
+w_luchi | luchi | లూచీ | लूची | லூச்சி | ಲೂಚಿ
+w_litti | litti | లిట్టి | लिट्टी | லிட்டி | ಲಿಟ್ಟಿ
+w_chokha | chokha | చోఖా | चोखा | சோக்கா | ಚೋಖಾ
+w_bati | bati | బాటీ | बाटी | பாட்டி | ಬಾಟಿ
+w_neer | neer dosa | నీర్ దోశ | नीर डोसा | நீர் தோசை | ನೀರ್ ದೋಸೆ
+w_kadubu | kadubu | కడుబు | कडुबु | கடுபு | ಕಡುಬು
+w_garlic | garlic chutney | వెల్లుల్లి కారం | लहसुन की चटनी | பூண்டுச் சட்னி | ಬೆಳ್ಳುಳ್ಳಿ ಚಟ್ನಿ
+w_jag | jaggery | బెల్లం | गुड़ | வெல்லம் | ಬೆಲ್ಲ
+w_fish | fried fish | వేయించిన చేప | तली मछली | வறுத்த மீன் | ಕರಿದ ಮೀನು
+w_chickencurry | chicken curry | కోడి కూర | चिकन करी | கோழிக் குழம்பு | ಕೋಳಿ ಸಾರು
+w_muttoncurry | mutton curry | మటన్ కూర | मटन करी | மட்டன் குழம்பு | ಮಟನ್ ಸಾರು
+w_bread | bread | బ్రెడ్ | ब्रेड | பிரெட் | ಬ್ರೆಡ್
+w_kulcha | kulcha | కుల్చా | कुलचा | குல்ச்சா | ಕುಲ್ಚಾ
+w_dal | dal | పప్పు | दाल | பருப்பு | ಬೇಳೆ ಸಾರು
+w_dahi | thick curd | గడ్డ పెరుగు | गाढ़ा दही | கெட்டித் தயிர் | ಗಟ್ಟಿ ಮೊಸರು
+w_chaas | buttermilk | మజ్జిగ | छाछ | மோர் | ಮಜ್ಜಿಗೆ
+w_akki | akki roti | అక్కి రొట్టె | अक्की रोटी | அக்கி ரொட்டி | ಅಕ್ಕಿ ರೊಟ್ಟಿ
+w_sagu | vegetable sagu | సాగు | सागु | சாகு | ಸಾಗು
+w_mbajji | chilli bajji | మిరపకాయ బజ్జీ | मिर्ची भज्जी | மிளகாய் பஜ்ஜி | ಮೆಣಸಿನಕಾಯಿ ಬಜ್ಜಿ
+w_brinjal | brinjal gravy | వంకాయ కూర | बैंगन की तरी | கத்திரிக்காய் கிரேவி | ಬದನೆಕಾಯಿ ಗ್ರೇವಿ
+w_parotta | parotta | పరోటా | परोट्टा | பரோட்டா | ಪರೋಟಾ
+w_gjdal | Gujarati dal | గుజరాతీ దాల్ | गुजराती दाल | குஜராத்தி தால் | ಗುಜರಾತಿ ದಾಲ್
+w_vade | Malvani vade | మాల్వణీ వడే | मालवणी वडे | மால்வாணி வடே | ಮಾಲ್ವಣಿ ವಡೆ
+w_solkadhi | sol kadhi | సోల్ కడ్హీ | सोलकढ़ी | சோல் கடி | ಸೋಲ್ ಕಢಿ
+w_poi | poi bread | పోయి రొట్టె | पोई | போய் ரொட்டி | ಪೋಯಿ ರೊಟ್ಟಿ
+w_coconutc | coconut chutney | కొబ్బరి చట్నీ | नारियल चटनी | தேங்காய்ச் சட்னி | ತೆಂಗಿನ ಚಟ್ನಿ
+w_aloordom | aloor dom | ఆలూర్ దోమ్ | आलूर दोम | ஆலூர் தோம் | ಆಲೂರ್ ದೋಮ್
+w_cholar | cholar dal | చోలార్ దాల్ | छोलार दाल | சோலார் தால் | ಛೋಲಾರ್ ದಾಲ್
+w_biulidal | urad dal | మినపపప్పు | उड़द दाल | உளுந்துப் பருப்பு | ಉದ್ದಿನ ಬೇಳೆ ದಾಲ್
+w_labra | labra | లాబ్‌డా | लाबड़ा | லாப்ரா | ಲಾಬ್ರಾ
+w_tchutney | tomato chutney | టమాటా చట్నీ | टमाटर चटनी | தக்காளிச் சட்னி | ಟೊಮೆಟೊ ಚಟ್ನಿ
+w_khichuri | khichuri | ఖిచురి | खिचुड़ी | கிச்சுரி | ಖಿಚುರಿ
+w_dalma | dalma | దాల్మా | दालमा | தால்மா | ದಾಲ್ಮಾ
+w_pakhala | pakhala | పఖాళ | पखाल | பகாள | ಪಖಾಳ
+w_sagabhaja | fried greens | ఆకుకూర వేపుడు | साग भाजा | கீரை வறுவல் | ಸೊಪ್ಪಿನ ಪಲ್ಯ
+w_badichura | crushed badi | వడియాల పొడి | बड़ी चूरा | வடகப் பொடி | ಸಂಡಿಗೆ ಪುಡಿ
+w_ghuguni | ghuguni | ఘుగుని | घुगुनी | குகுனி | ಘುಗುನಿ
+w_chura | crisp poha | వేయించిన అటుకులు | भुना चूड़ा | வறுத்த அவல் | ಹುರಿದ ಅವಲಕ್ಕಿ
+w_paratha | paratha | పరాఠా | पराठा | பராத்தா | ಪರೋಟಾ
+w_haak | haak greens | హాక్ ఆకుకూర | हाक साग | ஹாக் கீரை | ಹಾಕ್ ಸೊಪ್ಪು
+w_radishc | radish chutney | ముల్లంగి చట్నీ | मूली चटनी | முள்ளங்கிச் சட்னி | ಮೂಲಂಗಿ ಚಟ್ನಿ
+w_pulao | pulao | పులావ్ | पुलाव | புலாவ் | ಪುಲಾವ್
+w_jalebi | hot jalebi | వేడి జిలేబీ | गरम जलेबी | சூடான ஜிலேபி | ಬಿಸಿ ಜಿಲೇಬಿ
+w_laddus | churma laddu | చుర్మా లడ్డూ | चूरमा लड्डू | சுர்மா லட்டு | ಚುರ್ಮಾ ಲಡ್ಡು
+w_poha | poha | పోహా | पोहा | போஹா | ಪೋಹಾ
+w_greens | boiled greens | ఉడికించిన ఆకుకూర | उबला साग | வேக வைத்த கீரை | ಬೇಯಿಸಿದ ಸೊಪ್ಪು
+w_sag | sarson ka saag | సర్సోం సాగ్ | सरसों का साग | கடுகுக் கீரை | ಸಾಸಿವೆ ಸೊಪ್ಪು
+w_chole | chole | ఛోలే | छोले | சோலே | ಛೋಲೆ
+w_aloosabzi | aloo sabzi | ఆలూ కూర | आलू की सब्ज़ी | உருளைக் குழம்பு | ಆಲೂ ಸಾರು
